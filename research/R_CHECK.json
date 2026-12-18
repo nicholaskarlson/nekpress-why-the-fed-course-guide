@@ -1,0 +1,11 @@
+{
+ "checked": "2026-12-18",
+ "match": true,
+ "numbers": 37,
+ "numbers_sha256": "8f910ab1fe66d0b681ad5aa63031b91526334386a8fb76b2082114f0fce99307",
+ "r_code_sha256": {
+  "bank_stress.R": "5cb8de609531ab8321274c13990744432b5b10d65bd3607edafb17cfa68c569b",
+  "run_model.R": "12c9008c0dfd45979b2db20c62de80b35c532270b040c7676f499b1135318b26"
+ },
+ "r_version": "R scripting front-end version 4.1.2 (2021-11-01)"
+}

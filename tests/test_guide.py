@@ -89,4 +89,10 @@ def test_release_passes_when_everything_is_done():
     g["pages_status"] = {k: "checked" for k in g["pages_status"]}
     for c in g["checks"].values():
         c["status"] = "done"
-    assert release_check.release_problems(g) == []
+    assert release_check.release_problems(g, r_problems=[]) == []
+
+
+def test_release_lists_r_problems():
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    found = release_check.release_problems(g, r_problems=["the numbers changed"])
+    assert "R check: the numbers changed" in found

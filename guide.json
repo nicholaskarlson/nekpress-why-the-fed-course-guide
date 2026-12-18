@@ -135,10 +135,6 @@
   "blind_test": {
    "status": "pending",
    "note": "Two readers of different views read Modules 0 and 1 and the schools page; neither can tell which school the author favors."
-  },
-  "r_scripts_run": {
-   "status": "pending",
-   "note": "Run code/r/*.R and confirm the R numbers match build/numbers.json (CI does this)."
   }
  }
 }

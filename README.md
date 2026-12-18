@@ -16,14 +16,17 @@ reading.
 ## Build
 
 Needs Python 3.10+, pandoc, and XeLaTeX with TeX Gyre Pagella for the PDF.
-R is optional (the R programs must print the same numbers as the Python
-ones; CI checks this).
+R runs on your own machine, never on GitHub: `make check` runs the R
+programs when R is installed and records the match in
+`research/R_CHECK.json`. CI does not install R; it checks that the record
+matches the numbers and the R code being pushed, so a change to either
+needs one local `make check` before it is pushed.
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate
 pip install pytest ruff
 make all          # numbers, checks, PDF and HTML in build/
-make r-check      # if R is installed
+make r-check      # R alone (make check already runs it)
 make release-check   # lists what is left before v1.0
 ```
 

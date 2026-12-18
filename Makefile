@@ -1,10 +1,17 @@
 # NEKpress course guide: Why the Fed Was Built.
-# make all      numbers, checks, PDF and HTML
+# make all      numbers, checks (R too, if installed), PDF and HTML
+# make r-check  run the R programs and update research/R_CHECK.json
 # make release-check   what is left before v1.0 (fails while a draft)
+#
+# R runs on this machine only. CI never installs R; it checks that
+# research/R_CHECK.json matches the numbers and R code being pushed.
 
 PY ?= python3
 PANDOC ?= pandoc
 OUT := build/why-the-fed-course-guide
+
+# Newer pandoc deprecates --mathml in favour of --math-method=mathml.
+MATHML := $(shell $(PANDOC) --help 2>/dev/null | grep -q -- '--math-method' && echo --math-method=mathml || echo --mathml)
 
 PANDOC_COMMON := build/guide.md --from=markdown --toc --toc-depth=1 \
 	--lua-filter=latex/further.lua
@@ -21,6 +28,7 @@ render: numbers
 
 check: render
 	$(PY) scripts/check_guide.py
+	$(PY) scripts/r_check.py
 	ruff check .
 	$(PY) -m pytest -q
 
@@ -35,15 +43,13 @@ pdf: render
 	@echo "$(OUT).pdf"
 
 html: render
-	$(PANDOC) $(PANDOC_COMMON) --standalone --embed-resources --mathml \
+	$(PANDOC) $(PANDOC_COMMON) --standalone --embed-resources $(MATHML) \
 	  --css=css/guide.css --metadata=pagetitle:"Why the Fed Was Built: Course Guide" \
 	  -o $(OUT).html
 	@echo "$(OUT).html"
 
 r-check: numbers
-	Rscript code/r/run_model.R > build/r_numbers.txt
-	Rscript code/r/bank_stress.R >> build/r_numbers.txt
-	$(PY) -m pytest -q tests/test_r_parity.py
+	$(PY) scripts/r_check.py
 
 release-check:
 	$(PY) scripts/release_check.py

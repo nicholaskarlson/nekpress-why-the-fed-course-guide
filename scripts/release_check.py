@@ -13,6 +13,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
 
 
 def version_number(version: str) -> float:
@@ -20,7 +21,8 @@ def version_number(version: str) -> float:
     return float(m.group(1)) if m else 0.0
 
 
-def release_problems(g: dict) -> list[str]:
+def release_problems(g: dict, r_problems: list[str] | None = None) -> list[str]:
+    """Everything left before release. r_problems defaults to the committed R record's."""
     out: list[str] = []
     if version_number(g["version"]) < 1.0 or "draft" in g["version"].lower():
         out.append(f"version is {g['version']!r}; a release needs 1.0 or later, not a draft")
@@ -33,6 +35,11 @@ def release_problems(g: dict) -> list[str]:
     for name, check in g.get("checks", {}).items():
         if check.get("status") != "done":
             out.append(f"check {name} is {check.get('status')!r}: {check.get('note', '')}")
+    if r_problems is None:
+        import r_check
+
+        r_problems = r_check.record_problems()
+    out += [f"R check: {p}" for p in r_problems]
     if not g.get("doi"):
         out.append("no DOI: reserve one on Zenodo and put it in guide.json, CITATION.cff and the book")
     return out
