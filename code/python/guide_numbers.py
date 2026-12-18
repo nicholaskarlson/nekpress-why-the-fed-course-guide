@@ -14,13 +14,14 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
-import clearing  # noqa: E402
-import reserves  # noqa: E402
-
 import bank_stress  # noqa: E402
+import central_bank  # noqa: E402
+import clearing  # noqa: E402
+import regulation  # noqa: E402
+import reserves  # noqa: E402
 import run_model  # noqa: E402
 
-MODULES = (run_model, bank_stress, reserves, clearing)
+MODULES = (run_model, bank_stress, reserves, clearing, central_bank, regulation)
 
 
 def all_numbers() -> dict[str, str]:

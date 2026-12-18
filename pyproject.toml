@@ -16,7 +16,7 @@ target-version = "py310"
 select = ["E", "F", "W", "I"]
 
 [tool.ruff.lint.isort]
-known-first-party = ["bank_stress", "run_model", "guide_numbers", "render", "check_guide", "release_check"]
+known-first-party = ["bank_stress", "central_bank", "check_guide", "clearing", "guide_data", "guide_numbers", "r_check", "regulation", "release_check", "render", "reserves", "run_model"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

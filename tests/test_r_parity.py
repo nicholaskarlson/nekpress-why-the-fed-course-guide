@@ -8,8 +8,8 @@ import os
 import shutil
 
 import pytest
-import r_check
 
+import r_check
 from guide_numbers import all_numbers
 
 

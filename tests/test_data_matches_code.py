@@ -4,10 +4,9 @@ a source, and the figures the book's ledger already holds agree with it."""
 import csv
 from pathlib import Path
 
+import bank_stress
 import reserves
 from guide_data import load, load_dates
-
-import bank_stress
 
 DATA = Path(__file__).resolve().parents[1] / "data"
 
@@ -63,3 +62,15 @@ def test_every_row_has_a_key_and_a_source():
             assert row["source"].strip(), f"{path.name}: row without a source"
             if "value" in row or "date" in row:
                 assert row.get("key", "").strip(), f"{path.name}: row without a key"
+
+
+def test_boe_rates_rise_in_order():
+    rated = [r for r in rows("m04_boe_1907.csv") if r["rate_pct"]]
+    rates = [float(r["rate_pct"]) for r in rated[:4]]
+    assert rates == sorted(rates) == [4.5, 5.5, 6.0, 7.0]
+
+
+def test_governance_codes_are_known():
+    for row in rows("m05_governance.csv"):
+        assert row["code"] in {"capture", "mixed", "public"}
+        assert row["document"] in {"plan", "law"}

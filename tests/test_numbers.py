@@ -1,9 +1,10 @@
 """Anchor values: if a change to the code moves one of these, the text moves too."""
 
-import clearing
-import reserves
-
 import bank_stress
+import central_bank
+import clearing
+import regulation
+import reserves
 import run_model
 from guide_numbers import all_numbers
 
@@ -51,7 +52,7 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 def test_no_duplicate_keys():
     numbers = all_numbers()
-    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3"}
+    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5"}
 
 
 def test_module0_sensitivity():
@@ -87,3 +88,24 @@ def test_module3_anchors():
 
 def test_netting_sums_to_zero():
     assert abs(sum(clearing.net_positions().values())) < 1e-9
+
+
+def test_module4_anchors():
+    n = central_bank.numbers()
+    assert (n["m4.to_customer"], n["m4.calm"], n["m4.panic"]) == ("$9,850", "$9,875", "$9,825")
+    assert (n["m4.extra_45"], n["m4.extra_70"], n["m4.ship_cost"]) == ("125", "750", "500")
+    assert (n["m4.fall_m"], n["m4.rise_dec_m"], n["m4.rise_jan_m"]) == ("3.0", "5.4", "9.8")
+    assert n["m4.days_at_45"] == "77"
+
+
+def test_module5_tallies():
+    n = regulation.numbers()
+    assert (n["m5.plan_capture"], n["m5.plan_mixed"], n["m5.plan_public"]) == ("3", "1", "0")
+    assert (n["m5.law_capture"], n["m5.law_mixed"], n["m5.law_public"]) == ("1", "1", "2")
+    assert n["m5.law_recoded_capture"] == n["m5.law_recoded_public"] == "2"
+    assert n["m5.gap_aldrich"] == "2 months" and n["m5.gap_warburg"] == "18 years"
+
+
+def test_every_feature_coded_once_per_document():
+    for doc in ("plan", "law"):
+        assert sum(regulation.tally(doc).values()) == 4

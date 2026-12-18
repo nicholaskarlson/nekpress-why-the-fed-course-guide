@@ -20,3 +20,7 @@ millions <- function(x) paste0("$", formatC(x / 1e6, format = "f", digits = 1, b
 pct <- function(x, places = 1) sprintf(paste0("%.", places, "f"), x * 100)
 
 print_numbers <- function(out) cat(paste0(names(out), "=", out), sep = "\n")
+
+load_rows <- function(root, name) {
+  read.csv(file.path(root, "data", name), stringsAsFactors = FALSE, colClasses = "character")
+}

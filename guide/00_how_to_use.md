@@ -133,8 +133,8 @@ record.
 
 ## This draft
 
-Version {{guide.version}}. Modules 0 to 3 are drafted, and every
+Version {{guide.version}}. Modules 0 to 5 are drafted, and every
 quotation in them has been read on the page it comes from. The page on
 schools of thought is drafted; each summary is still to be checked
-against the works it cites. Modules 4 to 13 follow the plan at the end
+against the works it cites. Modules 6 to 13 follow the plan at the end
 of the guide.

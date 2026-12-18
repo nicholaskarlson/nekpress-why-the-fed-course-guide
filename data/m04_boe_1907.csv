@@ -1,0 +1,7 @@
+key,date,rate_pct,bullion_thousand_gbp,reserve_proportion_pct,source,pages,note
+aug15,1907-08-15,4.5,,,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,rate raised to 4 1/2 per cent
+oct31,1907-10-31,5.5,31700,39.9,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,"rate raised to 5 1/2; bullion printed as 31,700 with a small m (thousands of pounds)"
+nov04,1907-11-04,6,,,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,raised by the governor
+nov07,1907-11-07,7,28700,35.2,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,raised by the court of directors
+dec11,1907-12-11,,34100,47,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,rate not stated for this date
+jan_end,1908-01-31,4,38500,56.6,"National Monetary Commission, Interviews on the Banking and Currency Systems (S. Doc. 405, 1910), Bank of England answers",p. 27,"""at the end of January""; the rate ""gradually reduced to 4 per cent""; 31 January used for counting days"

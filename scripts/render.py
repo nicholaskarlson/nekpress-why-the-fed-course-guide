@@ -7,6 +7,7 @@ the text can never print a number the code did not compute.
 
 from __future__ import annotations
 
+import csv
 import json
 import re
 import sys
@@ -36,6 +37,17 @@ def plan_rows(guide: dict) -> str:
     return "\n".join(rows)
 
 
+def source_lists() -> dict[str, str]:
+    """Bulleted lists of sources by kind, from research/SOURCES.csv."""
+    with (ROOT / "research" / "SOURCES.csv").open(encoding="utf-8", newline="") as fh:
+        rows = list(csv.DictReader(fh))
+    out = {}
+    for kind in ("record", "modern", "cited"):
+        items = [f"- {r['display']}" for r in rows if r["kind"] == kind]
+        out[f"guide.sources_{kind}"] = "\n".join(items)
+    return out
+
+
 def values(guide: dict) -> dict[str, str]:
     numbers_path = ROOT / "build" / "numbers.json"
     if not numbers_path.exists():
@@ -43,6 +55,7 @@ def values(guide: dict) -> dict[str, str]:
     vals = json.loads(numbers_path.read_text(encoding="utf-8"))
     vals["guide.version"] = guide["version"]
     vals["guide.plan_rows"] = plan_rows(guide)
+    vals.update(source_lists())
     return vals
 
 

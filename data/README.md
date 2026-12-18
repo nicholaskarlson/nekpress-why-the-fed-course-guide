@@ -4,8 +4,9 @@ Small files, one row per figure, each with its source and pages. Where a
 figure was first read for the book, the book's ledger row is given
 (`EH1-...`, in the book's `research/FACTS_LEDGER.csv`).
 
-Files read by the programs have a `key` column, a `value` column (or a
-`date` column) and a `unit`. The programs look figures up by key, never
+Files read by the programs have a `key` column and either a `value`
+column with a `unit`, or several named columns of values (read row by
+row). The programs look figures up by key, never
 by row number, so a row can be added without breaking them
 (`code/python/guide_data.py`, `code/r/guide_data.R`).
 
@@ -18,6 +19,9 @@ by row number, so a row can be added without breaking them
 | `m02_reserves_1907.csv` | 2 | The Comptroller's count of national bank reserves, 22 August 1907, and the Treasury's deposits |
 | `m03_clearing_1907.csv` | 3 | New York's loan certificates, 1907–08, and Andrew's national figures |
 | `m03_dates_1907.csv` | 3 | The dates in the New York committee's report |
+| `m04_boe_1907.csv` | 4 | The Bank of England's rate, gold and reserve proportion, autumn 1907, from its answers to the commission |
+| `m05_governance.csv` | 5 | Four features of the 1912 plan and the 1913 law, each coded by the theory of regulation it fits |
+| `m05_accounts.csv` | 5 | The accounts of the meeting on the island, with their dates |
 
 The tests check that the files reproduce the figures their sources print
 (for example, the Comptroller's own 26.18 and 25.46 per cent). Licence:

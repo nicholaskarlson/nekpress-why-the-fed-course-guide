@@ -1,0 +1,9 @@
+key,document,feature,description,code,source,pages
+plan_drafted,plan,drafted_by,"a senator and five others, three from New York banking houses, in a private week in 1910",capture,Warburg (1930); Forbes (1917); book Chapter 5,Warburg vol. 1 pp. 58-60; Forbes pp. 398-399
+plan_owners,plan,owners,"only national banks could buy stock, 20 per cent of their capital",capture,"Aldrich, Suggested Plan, revised ed. (1911)",p. 6
+plan_directors,plan,district_directors,"local associations' directors all elected by member banks: three-fifths one vote per bank, two-fifths by stock",capture,"National Monetary Commission, Report (S. Doc. 243, 1912)",p. 11
+plan_board,plan,top_board,a national board of forty-six with government officers and district members for interests other than banking; the President to choose the governor from the board's list,mixed,"National Monetary Commission, Report (S. Doc. 243, 1912)",pp. 12-13
+law_drafted,law,drafted_by,"committees of the House and Senate, reporting to Congress",public,House Report 69 (1913); book Chapters 6-7,H. Rept. 69
+law_owners,law,owners,"member banks subscribe the stock, 6 per cent of capital and surplus",capture,"Federal Reserve Act, 23 December 1913, 38 Stat. 251",section 2
+law_directors,law,district_directors,"nine directors: six elected by member banks, three appointed by the Federal Reserve Board",mixed,"Federal Reserve Act, 23 December 1913, 38 Stat. 251","section 4, 38 Stat. 255-256"
+law_board,law,top_board,"seven members: the Secretary of the Treasury, the Comptroller of the Currency and five appointed by the President with the Senate's consent",public,"Federal Reserve Act, 23 December 1913, 38 Stat. 251","section 10, 38 Stat. 260"

@@ -38,3 +38,9 @@ def millions(x: float) -> str:
 def pct(x: float, places: int = 1) -> str:
     """A share as a per-cent figure: 0.45741 -> '45.7'."""
     return f"{x * 100:.{places}f}"
+
+
+def load_rows(name: str) -> list[dict[str, str]]:
+    """Every row of data/<name>, as text, for files with several columns of values."""
+    with (DATA / name).open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh))
