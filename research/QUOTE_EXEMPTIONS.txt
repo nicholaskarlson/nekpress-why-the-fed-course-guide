@@ -1,0 +1,13 @@
+# Quoted strings that are titles or the guide's own headings, not quotations.
+On the records
+How Sure, and How We Decide
+then and now
+Schools of Thought on Money and Banking
+Where to read each school
+The Map on the Table
+When a Trust Closed
+Bank Runs, Deposit Insurance, and Liquidity,
+The Theory of Economic Regulation,
+Substitutes for Cash in the Panic of 1907,
+Systemic Banking Crises Database: 1970–2025,
+The Transmission of the Financial Crisis in 1907: An Empirical Investigation,

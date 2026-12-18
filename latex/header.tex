@@ -1,0 +1,15 @@
+% NEKpress course guide: LaTeX additions loaded by pandoc (-H latex/header.tex).
+\IfFontExistsTF{TeX Gyre Pagella Math}{\setmathfont{TeX Gyre Pagella Math}}{}
+\usepackage{xurl}
+\usepackage{titlesec}
+\newcommand{\sectionbreak}{\clearpage}
+\usepackage[most]{tcolorbox}
+\definecolor{nekink}{RGB}{38,52,74}
+\definecolor{nekpaper}{RGB}{244,241,234}
+\newtcolorbox{nekfurther}{%
+  enhanced, breakable, colback=nekpaper, colframe=nekink,
+  boxrule=0.6pt, arc=1pt, left=8pt, right=8pt, top=6pt, bottom=6pt,
+  before skip=10pt, after skip=10pt}
+\usepackage{booktabs}
+\setlength{\emergencystretch}{2em}
+\AtBeginDocument{\hyphenation{Knickerbocker Minneapolis}}

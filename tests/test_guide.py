@@ -1,0 +1,92 @@
+"""The guide renders with every value filled, passes its checks, and is not
+called a release while it is a draft."""
+
+import json
+from pathlib import Path
+
+import pytest
+
+import check_guide
+import release_check
+import render
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+@pytest.fixture(autouse=True, scope="module")
+def numbers_built():
+    import guide_numbers as nums
+
+    target = ROOT / "build" / "numbers.json"
+    target.parent.mkdir(exist_ok=True)
+    target.write_text(json.dumps(nums.all_numbers()), encoding="utf-8")
+
+
+def test_render_fills_every_key():
+    text = render.render()
+    assert "{{" not in text
+    assert "40.9 per cent" in text
+    assert "$56,667" in text
+    assert "Version 0.1 (draft)" in text
+
+
+def test_missing_key_stops_the_build():
+    with pytest.raises(SystemExit):
+        render.fill("cash {{m9.nothing}}", {}, "test")
+
+
+def test_note_cited_twice_stops_the_build():
+    text = "One.[^x] Two.[^x]\n\n[^x]: A note.\n"
+    with pytest.raises(SystemExit):
+        render.check_note_labels({"a.md": text})
+
+
+def test_guide_checks_pass():
+    assert check_guide.problems() == []
+
+
+def test_unread_quotation_is_caught(tmp_path, monkeypatch):
+    fake = ROOT / "guide" / "zz_test_tmp.md"
+    monkeypatch.setattr(check_guide, "guide_json", lambda: _with_front(fake.name))
+    fake.write_text('# T\n\nHe wrote "these words were never read on any page."\n', encoding="utf-8")
+    try:
+        found = check_guide.problems()
+    finally:
+        fake.unlink()
+    assert any("quotation not in a PAGE_CHECKS file" in p for p in found)
+
+
+def test_camp_label_is_caught(monkeypatch):
+    fake = ROOT / "guide" / "zz_test_tmp.md"
+    monkeypatch.setattr(check_guide, "guide_json", lambda: _with_front(fake.name))
+    fake.write_text("# T\n\nA libertarian would say so.\n", encoding="utf-8")
+    try:
+        found = check_guide.problems()
+    finally:
+        fake.unlink()
+    assert any("libertarian" in p for p in found)
+
+
+def _with_front(name):
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    g["front"] = g["front"] + [name]
+    return g
+
+
+def test_release_blocked_while_draft():
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    found = release_check.release_problems(g)
+    assert any("draft" in p for p in found)
+    assert any("DOI" in p for p in found)
+
+
+def test_release_passes_when_everything_is_done():
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    g["version"] = "1.0"
+    g["doi"] = "10.5281/zenodo.0000000"
+    for m in g["modules"]:
+        m["status"] = "checked"
+    g["pages_status"] = {k: "checked" for k in g["pages_status"]}
+    for c in g["checks"].values():
+        c["status"] = "done"
+    assert release_check.release_problems(g) == []

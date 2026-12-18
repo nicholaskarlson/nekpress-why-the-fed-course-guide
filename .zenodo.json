@@ -1,0 +1,13 @@
+{
+  "title": "Why the Fed Was Built: Course Guide. Theory, Data and Debates",
+  "upload_type": "lesson",
+  "description": "A free course guide to Why the Fed Was Built (NEKpress Economics Series): one module for each part of the book, each with a model, an exercise on the records of 1907–1914, a dated then-and-now, how each school of thought reads the evidence, answers and open assignments. Includes the data and the Python and R programs behind every number.",
+  "creators": [
+    {"name": "Karlson, Nicholas Elliott"}
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": ["Federal Reserve", "banking panics", "Panic of 1907", "bank runs", "economic history", "course guide"],
+  "communities": [{"identifier": "nekpress-research"}],
+  "notes": "The book cites this guide by its concept DOI, which always resolves to the latest version."
+}

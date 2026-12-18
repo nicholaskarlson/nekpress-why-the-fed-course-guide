@@ -1,0 +1,116 @@
+"""Assemble the guide's parts into build/guide.md and fill in every {{key}}.
+
+Numbers come from build/numbers.json (written by code/python/guide_numbers.py);
+guide.* keys come from guide.json. A key with no value stops the build, so
+the text can never print a number the code did not compute.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+KEY = re.compile(r"\{\{([a-z0-9_.]+)\}\}", re.IGNORECASE)
+NOTE_DEF = re.compile(r"^\[\^([^\]]+)\]:", re.MULTILINE)
+
+
+def load_guide() -> dict:
+    return json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+
+
+def part_files(guide: dict) -> list[Path]:
+    names = list(guide["front"])
+    names += [m["file"] for m in guide["modules"] if m.get("file")]
+    names += list(guide["back"])
+    return [ROOT / "guide" / n for n in names]
+
+
+def plan_rows(guide: dict) -> str:
+    rows = []
+    for m in guide["modules"]:
+        status = "in this draft" if m.get("file") else "*planned*"
+        rows.append(f"| {m['number']} | {m['book_part']} | {m['title']} | {status} |")
+    return "\n".join(rows)
+
+
+def values(guide: dict) -> dict[str, str]:
+    numbers_path = ROOT / "build" / "numbers.json"
+    if not numbers_path.exists():
+        raise SystemExit("build/numbers.json is missing: run `make numbers` first")
+    vals = json.loads(numbers_path.read_text(encoding="utf-8"))
+    vals["guide.version"] = guide["version"]
+    vals["guide.plan_rows"] = plan_rows(guide)
+    return vals
+
+
+def fill(text: str, vals: dict[str, str], where: str) -> str:
+    missing = sorted({k for k in KEY.findall(text) if k not in vals})
+    if missing:
+        raise SystemExit(f"{where}: no value for {', '.join(missing)}")
+    return KEY.sub(lambda m: vals[m.group(1)], text)
+
+
+NOTE_REF = re.compile(r"\[\^([^\]]+)\](?!:)")
+
+
+def check_note_labels(texts: dict[str, str]) -> None:
+    """Each note is defined once in the whole guide and cited exactly once.
+
+    Pandoc prints a note again for every reference to it, so a second
+    citation needs its own short-form note.
+    """
+    seen: dict[str, str] = {}
+    for name, text in texts.items():
+        defined = NOTE_DEF.findall(text)
+        for label in defined:
+            if label in seen:
+                raise SystemExit(f"footnote [^{label}] defined in both {seen[label]} and {name}")
+            seen[label] = name
+        refs = NOTE_REF.findall(text)
+        for label in set(refs) | set(defined):
+            n = refs.count(label)
+            if n != 1:
+                raise SystemExit(f"{name}: footnote [^{label}] is cited {n} times; cite each note once")
+
+
+def metadata(guide: dict) -> str:
+    def q(s: str) -> str:
+        return json.dumps(s, ensure_ascii=False)
+
+    return "\n".join(
+        [
+            "---",
+            f"title: {q(guide['title'])}",
+            f"subtitle: {q(guide['subtitle'])}",
+            f"author: {q(guide['author'])}",
+            f"date: {q('Version ' + guide['version'])}",
+            "lang: en-US",
+            "---",
+            "",
+        ]
+    )
+
+
+def render() -> str:
+    guide = load_guide()
+    vals = values(guide)
+    texts = {p.name: p.read_text(encoding="utf-8") for p in part_files(guide)}
+    check_note_labels(texts)
+    parts = [fill(text, vals, name).rstrip() + "\n" for name, text in texts.items()]
+    return metadata(guide) + "\n" + "\n".join(parts)
+
+
+def main() -> int:
+    out = ROOT / "build" / "guide.md"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(render(), encoding="utf-8")
+    print(f"{out.relative_to(ROOT)} written")
+    print("NEKPRESS_GUIDE_RENDER_OK")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

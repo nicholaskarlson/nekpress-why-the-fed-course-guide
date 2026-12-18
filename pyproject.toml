@@ -1,0 +1,22 @@
+[project]
+name = "nekpress-why-the-fed-course-guide"
+version = "0.1.0"
+description = "Course guide for Why the Fed Was Built (NEKpress Economics Series)"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["bank_stress", "run_model", "guide_numbers", "render", "check_guide", "release_check"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

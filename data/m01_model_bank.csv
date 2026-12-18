@@ -1,0 +1,7 @@
+item,side,amount_usd,source
+cash in vault,asset,10000,book Ch 1 Economics box (made-up bank)
+balance with a Portland bank,asset,15000,book Ch 1 Economics box (made-up bank)
+loans to farmers and merchants,asset,95000,book Ch 1 Economics box (made-up bank)
+deposits,liability,100000,book Ch 1 Economics box (made-up bank)
+owners' equity,difference,20000,book Ch 1 Economics box (made-up bank)
+withdrawals asked in one day,scenario,20000,book Ch 1 Economics box (made-up bank)

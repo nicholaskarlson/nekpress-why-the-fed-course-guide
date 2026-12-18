@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as below."
+title: "Why the Fed Was Built: Course Guide. Theory, Data and Debates"
+version: "0.1 (draft)"
+authors:
+  - family-names: Karlson
+    given-names: Nicholas Elliott
+publisher:
+  name: NEKpress
+license: CC-BY-4.0
+keywords:
+  - Federal Reserve
+  - banking panics
+  - Panic of 1907
+  - bank runs
+  - economic history
+  - course guide
+# doi: add the Zenodo concept DOI here when it is reserved

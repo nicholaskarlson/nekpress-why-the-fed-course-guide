@@ -1,0 +1,59 @@
+# Why the Fed Was Built: Course Guide
+
+*Theory, Data and Debates* — the free companion to *Why the Fed Was Built:
+A Banking Panic, a Secret Meeting, and the Fight for America's Central
+Bank, 1907–1914* (NEKpress Economics Series).
+
+One module for each part of the book. Each module has the same six parts:
+learning goals; the model (with algebra in *Going further* boxes); an
+exercise on the records; a dated "then and now"; how each school of
+thought reads the evidence; and answers, open assignments and further
+reading.
+
+**Status:** version 0.1 (draft). Modules 0 and 1 are written; Modules
+2–12 and the epilogue's module are planned (see `docs/PLAN.md`).
+
+## Build
+
+Needs Python 3.10+, pandoc, and XeLaTeX with TeX Gyre Pagella for the PDF.
+R is optional (the R programs must print the same numbers as the Python
+ones; CI checks this).
+
+```sh
+python3 -m venv .venv && . .venv/bin/activate
+pip install pytest ruff
+make all          # numbers, checks, PDF and HTML in build/
+make r-check      # if R is installed
+make release-check   # lists what is left before v1.0
+```
+
+## How the numbers work
+
+The text never types a computed number. It writes `{{m1.wstar_30}}`, and
+`scripts/render.py` fills in the value that `code/python/guide_numbers.py`
+computed. A missing value stops the build.
+
+## Layout
+
+| Path | What |
+| --- | --- |
+| `guide/` | The text, one Markdown file per part |
+| `guide.json` | Title, version, the plan of modules, status and release checks |
+| `code/python`, `code/r` | The programs behind every number |
+| `data/` | Small CSV files, each row with its source |
+| `research/` | Source register and page checks (every quotation read on its page) |
+| `scripts/` | Render, checks, release gate |
+| `latex/`, `css/` | PDF and HTML styling |
+| `tests/` | Anchors, data–code agreement, R parity, rendering and checks |
+
+## Rules
+
+The series' rules apply: every claim cited; every quotation read on an
+image of its page; works of 1930 or earlier quoted, later works
+paraphrased; ideas named, not today's political camps; each school given
+its strongest case and a prediction the records could test.
+
+## Licence
+
+Text CC BY 4.0; code MIT; data CC BY 4.0; records of the time public
+domain. See `LICENSE`.
