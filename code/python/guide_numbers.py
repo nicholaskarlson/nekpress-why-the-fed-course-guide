@@ -14,13 +14,18 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
+import clearing  # noqa: E402
+import reserves  # noqa: E402
+
 import bank_stress  # noqa: E402
 import run_model  # noqa: E402
+
+MODULES = (run_model, bank_stress, reserves, clearing)
 
 
 def all_numbers() -> dict[str, str]:
     out: dict[str, str] = {}
-    for module in (run_model, bank_stress):
+    for module in MODULES:
         for key, value in module.numbers().items():
             if key in out:
                 raise SystemExit(f"duplicate key {key}")

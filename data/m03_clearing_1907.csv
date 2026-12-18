@@ -1,0 +1,17 @@
+key,value,unit,item,source,pages,book_ledger,note
+gross_issue,101060000,USD,"gross issue of loan certificates, New York, 1907-08","New York Clearing-House committee report, 7 April 1908, in Sprague, History of Crises (1910), Note J",p. 429,,a flow
+max_outstanding,88420000,USD,"maximum outstanding, 16 December 1907",same report,p. 429,,a stock
+certificates,3548,count,"certificates issued, $5,000 to $100,000",same report,pp. 429-430,,
+banks_took,32,banks,member banks that took out certificates,same report,pp. 429-430,,
+banks_members,52,banks,member banks of the association,same report,pp. 429-430,,
+largest_bank,17000000,USD,certificates taken by the largest single borrower,same report,pp. 429-430,,
+collateral,453000000,USD,collateral that passed through the committee,same report,pp. 429-430,,
+ltv_pct,75,per cent,"most a bank could receive, as a share of the market value pledged","Cannon, Clearing-House Methods and Practices (1910)",p. 118,,
+interest_pct,6,per cent a year,interest on loan certificates,"Cannon, Clearing-House Methods and Practices (1910)",p. 118,,
+chicago_cover_pct,133,per cent,"collateral behind Chicago clearinghouse checks, as a share of their face","Cannon, Clearing-House Methods and Practices (1910)",p. 123,,
+andrew_large,238000000,USD,"clearinghouse loan certificates of the large kind, national total (gross issues)","Andrew, Substitutes for Cash (1908)",p. 507,,
+andrew_definite,334000000,USD,emergency currency with definite figures,"Andrew, Substitutes for Cash (1908)","pp. 507, 515",,
+andrew_estimate,500000000,USD,Andrew's estimate of the total (above),"Andrew, Substitutes for Cash (1908)","pp. 507, 515",,
+andrew_cities_used,71,cities,cities that used substitutes for cash (at least),"Andrew, Substitutes for Cash (1908)","pp. 497, 501-502",,
+andrew_cities,145,cities,largest independent cities surveyed,"Andrew, Substitutes for Cash (1908)","pp. 497, 501-502",,
+andrew_cities_never,53,cities,cities whose banks never restricted payments or issued substitutes,"Andrew, Substitutes for Cash (1908)",p. 503,,

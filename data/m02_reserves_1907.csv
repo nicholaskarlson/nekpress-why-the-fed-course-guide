@@ -1,0 +1,18 @@
+key,value,unit,item,source,pages,book_ledger,note
+central_held,315549993,USD,"reserve held, national banks of New York, Chicago and St. Louis, 22 Aug 1907","Annual Report of the Comptroller of the Currency, 1907",p. 15,,
+central_liab,1205487206,USD,their liabilities,"Annual Report of the Comptroller of the Currency, 1907",p. 15,,
+rc_held,362346068,USD,"reserve held, national banks in other reserve cities","Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-070,
+rc_liab,1423433236,USD,their liabilities,"Annual Report of the Comptroller of the Currency, 1907",p. 15,,
+rc_with_central,165736796,USD,of which with central reserve correspondents,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-070,
+rc_redemption,6305035,USD,of which in the redemption fund,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-070,
+rc_cash,190304236,USD,of which specie and legal tenders in bank,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-070,"the three parts add to $1 less than the total, as printed"
+country_liab,2627164654,USD,liabilities of country banks,"Annual Report of the Comptroller of the Currency, 1907",p. 15,,
+country_required,394074698,USD,reserve required of country banks,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-114,
+country_cash_required_pct,40,per cent of reserve,share of country reserve required in lawful money in bank,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-114,
+country_cash_held_pct,50,per cent of reserve,share of country reserve held in specie and legal tender,"Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-114,
+report_central_pct,26.18,per cent,"average reserve held, central reserve cities, as printed","Annual Report of the Comptroller of the Currency, 1907",p. 15,,checked in code
+report_rc_pct,25.46,per cent,"average reserve held, other reserve cities, as printed","Annual Report of the Comptroller of the Currency, 1907",p. 15,,checked in code
+report_country_pct,16.88,per cent,"average reserve held, country banks, as printed","Annual Report of the Comptroller of the Currency, 1907",p. 15,,
+required_rc_pct,25,per cent,"reserve required, reserve city banks (half may be in central reserve cities)","Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-020,
+required_country_pct,15,per cent,"reserve required, country banks (two-fifths in bank)","Annual Report of the Comptroller of the Currency, 1907",p. 15,EH1-114,
+treasury_deposits,26000000,USD,Treasury deposits made weekly from 23 Aug 1907,"Annual Report of the Secretary of the Treasury, 1907",p. 52,EH1-108,

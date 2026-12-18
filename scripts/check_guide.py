@@ -1,12 +1,13 @@
 """Checks every part of the guide must pass before it is built.
 
-1. Each module has the six parts, in order, as its H2 headings.
+1. Each module has the seven parts, in order, as its H2 headings.
 2. Each module offers at least one open assignment.
 3. Every web address in the guide is listed in research/SOURCES.csv.
 4. No labels for today's political camps outside quotation marks
    (the series' rule "Name ideas, not tribes").
 5. Every file named in guide.json exists, and every module file is named.
-6. Every quotation of five words or more is recorded in a research/PAGE_CHECKS
+6. Work the numbers names its files and shows both Python and R.
+7. Every quotation of five words or more is recorded in a research/PAGE_CHECKS
    file (it was read on its page) or listed in research/QUOTE_EXEMPTIONS.txt
    (a title or heading, not a quotation).
 """
@@ -21,10 +22,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
-SIX_PARTS = [
+SEVEN_PARTS = [
     "Learning goals",
     "The model",
     "On the records",
+    "Work the numbers",
     "Then and now",
     "How each school reads it",
     "Answers and further reading",
@@ -96,10 +98,16 @@ def problems() -> list[str]:
         text = path.read_text(encoding="utf-8")
         if path.name in module_files:
             heads = h2(text)
-            if heads != SIX_PARTS:
-                out.append(f"{path.name}: H2 headings are {heads}, expected {SIX_PARTS}")
+            if heads != SEVEN_PARTS:
+                out.append(f"{path.name}: H2 headings are {heads}, expected {SEVEN_PARTS}")
             if "Open assignments" not in text:
                 out.append(f"{path.name}: no open assignments")
+            work = text.split("## Work the numbers", 1)[-1].split("\n## ", 1)[0]
+            for lang in ("python", "r"):
+                if f"```{lang}\n" not in work:
+                    out.append(f"{path.name}: Work the numbers has no {lang} code")
+            if "**Files.**" not in work:
+                out.append(f"{path.name}: Work the numbers does not name its files")
         for url in URL.findall(text):
             if url not in urls:
                 out.append(f"{path.name}: {url} is not in research/SOURCES.csv")

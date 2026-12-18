@@ -1,11 +1,14 @@
 {
  "checked": "2026-12-18",
  "match": true,
- "numbers": 37,
- "numbers_sha256": "8f910ab1fe66d0b681ad5aa63031b91526334386a8fb76b2082114f0fce99307",
+ "numbers": 99,
+ "numbers_sha256": "01cb9d977861afcc837f4b1296588a2dd3f1f10569747f6044de8b034a60c813",
  "r_code_sha256": {
-  "bank_stress.R": "5cb8de609531ab8321274c13990744432b5b10d65bd3607edafb17cfa68c569b",
-  "run_model.R": "12c9008c0dfd45979b2db20c62de80b35c532270b040c7676f499b1135318b26"
+  "bank_stress.R": "bfd2f92d22339d7ac683db9b66fc9e4cf27eb3eb9411e7b00ca73b7be9586b63",
+  "clearing.R": "0b5ab0d92eb886d0d0de92e61b0511f8c1fe9ebcf3531364737f6649c0a8652f",
+  "guide_data.R": "00338ea0a7408b2ec1f3309d5233294f93c96e05848b5142cd59a01f094b8c2b",
+  "reserves.R": "23b3955ca7b1d322dd10bb6923e7df81613c00b5db2c01cf53a4709c1a6442c9",
+  "run_model.R": "f94047414bc249419946dda2e5233d277f72736bf4b2766cd06b248292a419ee"
  },
  "r_version": "R scripting front-end version 4.1.2 (2021-11-01)"
 }

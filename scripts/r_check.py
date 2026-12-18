@@ -27,7 +27,9 @@ sys.path.insert(0, str(ROOT / "code" / "python"))
 
 from guide_numbers import all_numbers  # noqa: E402
 
-R_SCRIPTS = ("run_model.R", "bank_stress.R")
+R_DIR = ROOT / "code" / "r"
+HELPERS = ("guide_data.R",)  # sourced by the module scripts, not run on their own
+R_SCRIPTS = tuple(sorted(p.name for p in R_DIR.glob("*.R") if p.name not in HELPERS))
 RECORD = ROOT / "research" / "R_CHECK.json"
 
 
@@ -38,8 +40,8 @@ def numbers_fingerprint(numbers: dict[str, str]) -> str:
 
 def r_code_fingerprints() -> dict[str, str]:
     out = {}
-    for name in R_SCRIPTS:
-        data = (ROOT / "code" / "r" / name).read_bytes().replace(b"\r\n", b"\n")
+    for name in sorted(p.name for p in R_DIR.glob("*.R")):
+        data = (R_DIR / name).read_bytes().replace(b"\r\n", b"\n")
         out[name] = hashlib.sha256(data).hexdigest()
     return out
 

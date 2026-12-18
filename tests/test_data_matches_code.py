@@ -1,7 +1,11 @@
-"""The data files and the programs' constants must give the same figures."""
+"""The data files are the programs' inputs: every row has a key, a value and
+a source, and the figures the book's ledger already holds agree with it."""
 
 import csv
 from pathlib import Path
+
+import reserves
+from guide_data import load, load_dates
 
 import bank_stress
 
@@ -22,22 +26,40 @@ def test_model_bank():
     assert amounts["owners' equity"] == bank_stress.EQUITY
 
 
-def test_knickerbocker():
-    r = rows("m01_knickerbocker.csv")
-    values = [int(x["value"]) for x in r]
-    assert values[0] == bank_stress.KNICK_CASH
-    assert values[1] == bank_stress.KNICK_MINUTES
-    assert values[2] == round(bank_stress.KNICK_CASH / bank_stress.KNICK_MINUTES)
-    assert values[3] == bank_stress.KNICK_DEPOSITS
+def test_knickerbocker_rate_matches_the_dispatch():
+    k = load("m01_knickerbocker.csv")
+    assert round(k["run_cash"] / k["run_minutes"]) == k["dispatch_rate"]
+    assert k["sprague_run_cash"] == k["run_cash"]
 
 
-def test_svb():
-    r = {x["item"]: int(x["value"]) for x in rows("m01_svb_2023.csv")}
-    assert r["deposit outflow, 9 March 2023"] == bank_stress.SVB_OUTFLOW_BN
-    assert r["share of deposit base"] == bank_stress.SVB_SHARE_PCT
+def test_comptroller_percentages_reproduced():
+    d = load("m02_reserves_1907.csv")
+    assert f"{d['central_held'] / d['central_liab'] * 100:.2f}" == f"{d['report_central_pct']:.2f}"
+    assert f"{d['rc_held'] / d['rc_liab'] * 100:.2f}" == f"{d['report_rc_pct']:.2f}"
+    assert round(d["country_required"] / d["country_liab"], 4) == d["required_country_pct"] / 100
 
 
-def test_every_row_has_a_source():
+def test_parts_of_the_reserve_as_printed():
+    d = load("m02_reserves_1907.csv")
+    parts = d["rc_with_central"] + d["rc_redemption"] + d["rc_cash"]
+    assert d["rc_held"] - parts == 1  # the report's parts add to $1 less than its total
+
+
+def test_made_up_bank_matches_the_book_box():
+    b = reserves.made_up_bank()
+    assert (b["required"], b["required_vault"], b["held"]) == (15_000, 6_000, 25_000)
+
+
+def test_stock_below_flow_and_days():
+    ny = load("m03_clearing_1907.csv")
+    dates = load_dates("m03_dates_1907.csv")
+    assert ny["max_outstanding"] < ny["gross_issue"]
+    assert (dates["final_cancellation"] - dates["first_issue"]).days == 154
+
+
+def test_every_row_has_a_key_and_a_source():
     for path in DATA.glob("*.csv"):
         for row in rows(path.name):
             assert row["source"].strip(), f"{path.name}: row without a source"
+            if "value" in row or "date" in row:
+                assert row.get("key", "").strip(), f"{path.name}: row without a key"

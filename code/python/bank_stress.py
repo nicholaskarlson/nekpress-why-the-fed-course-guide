@@ -10,6 +10,8 @@ Standard library only. Run:  python code/python/bank_stress.py
 
 from __future__ import annotations
 
+from guide_data import load, money
+
 DEPOSITS = 100_000
 VAULT = 10_000
 PORTLAND = 15_000
@@ -17,15 +19,10 @@ LOANS = 95_000
 EQUITY = VAULT + PORTLAND + LOANS - DEPOSITS  # 20,000
 DISCOUNTS = (0.10, 0.20, 0.30, 0.40, 0.50)
 
-# The Knickerbocker run, 22 October 1907 (Morning Oregonian, 23 October 1907, p. 1;
-# Sprague, History of Crises, 1910, p. 251). See data/m01_knickerbocker.csv.
-KNICK_CASH = 8_000_000
-KNICK_MINUTES = 180  # 9:30 to 12:30
-KNICK_DEPOSITS = 62_000_000
-
-# Silicon Valley Bank, 9 March 2023 (Board of Governors, Review, April 2023, p. 4).
-SVB_OUTFLOW_BN = 40  # "over $40 billion" in one day
-SVB_SHARE_PCT = 85  # outflow plus the $100 billion expected next day, "roughly 85 percent"
+# The Knickerbocker run (22 October 1907) and Silicon Valley Bank (9 March 2023)
+# come from the data files, each row with its source.
+KNICK = load("m01_knickerbocker.csv")
+SVB = load("m01_svb_2023.csv")
 
 
 def max_payable(d: float, portland_sent: bool = False) -> float:
@@ -53,10 +50,6 @@ def stress_table() -> list[dict[str, float]]:
     return rows
 
 
-def money(x: float) -> str:
-    return f"${x:,.0f}"
-
-
 def numbers() -> dict[str, str]:
     out = {
         "m1.deposits": money(DEPOSITS),
@@ -76,12 +69,23 @@ def numbers() -> dict[str, str]:
     out["m1.sold_20"] = money(sold)
     out["m1.loss_20"] = money(sold - 10_000)
     out["m1.equity_after_20"] = money(EQUITY - (sold - 10_000))
-    per_minute = KNICK_CASH / KNICK_MINUTES
-    out["m1.knick_per_minute"] = money(per_minute)
-    out["m1.knick_share_pct"] = f"{KNICK_CASH / KNICK_DEPOSITS * 100:.1f}"
-    out["m1.svb_outflow_bn"] = f"{SVB_OUTFLOW_BN}"
-    out["m1.svb_share_pct"] = f"{SVB_SHARE_PCT}"
+    out.update(knickerbocker())
+    out["m1.svb_outflow_bn"] = f"{SVB['outflow_9mar_bn']:.0f}"
+    out["m1.svb_share_pct"] = f"{SVB['share_pct']:.0f}"
+    # The discount at which running out of equity and running out of cash meet:
+    # VAULT + EQUITY (1 - d) / d = VAULT + LOANS (1 - d)  gives  d = EQUITY / LOANS.
+    out["m1.d_cross_pct"] = f"{EQUITY / LOANS * 100:.1f}"
     return out
+
+
+def knickerbocker() -> dict[str, str]:
+    """A rate and a share from the data file (Work the numbers)."""
+    per_minute = KNICK["run_cash"] / KNICK["run_minutes"]
+    share = KNICK["run_cash"] / KNICK["deposits"]
+    return {
+        "m1.knick_per_minute": money(per_minute),
+        "m1.knick_share_pct": f"{share * 100:.1f}",
+    }
 
 
 if __name__ == "__main__":

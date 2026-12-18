@@ -1,5 +1,8 @@
 """Anchor values: if a change to the code moves one of these, the text moves too."""
 
+import clearing
+import reserves
+
 import bank_stress
 import run_model
 from guide_numbers import all_numbers
@@ -47,4 +50,40 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 
 def test_no_duplicate_keys():
-    assert len(all_numbers()) == 37
+    numbers = all_numbers()
+    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3"}
+
+
+def test_module0_sensitivity():
+    n = run_model.numbers()
+    assert n["m0.fstar_L60"] == n["m0.fstar_pct"]
+    values = [float(n[f"m0.fstar_L{x}"]) for x in (50, 60, 70, 80, 90)]
+    assert values == sorted(values)  # a less costly fire sale makes a run harder to start
+    assert n["m0.fstar_R130"] == "34.2"
+
+
+def test_module1_crossing_discount():
+    n = bank_stress.numbers()
+    assert n["m1.d_cross_pct"] == "21.1"
+    d = bank_stress.EQUITY / bank_stress.LOANS
+    assert abs(bank_stress.insolvency_point(d) - bank_stress.max_payable(d)) < 1e-6
+
+
+def test_module2_anchors():
+    n = reserves.numbers()
+    assert n["m2.central_ratio_pct"] == n["m2.report_central_pct"] == "26.18"
+    assert n["m2.rc_ratio_pct"] == n["m2.report_rc_pct"] == "25.46"
+    assert n["m2.cash_total"] == "$12,344"
+    assert n["m2.per_thousand"] == "$156.25"
+    assert n["m2.parts_gap"] == "$1"
+
+
+def test_module3_anchors():
+    n = clearing.numbers()
+    assert (n["m3.gross"], n["m3.bilateral"], n["m3.multilateral"]) == ("$320,000", "$40,000", "$25,000")
+    assert n["m3.days_from_first"] == "154" and n["m3.days_from_printed"] == "152"
+    assert n["m3.ny_share_of_andrew_pct"] == "42.5"
+
+
+def test_netting_sums_to_zero():
+    assert abs(sum(clearing.net_positions().values())) < 1e-9

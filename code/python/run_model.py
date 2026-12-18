@@ -79,7 +79,21 @@ def numbers() -> dict[str, str]:
         "m0.run_paid": f"{int(run['paid_in_full'])}",
         "m0.run_partial": f"{run['available'] - int(run['paid_in_full']) * R1:.2f}",
         "m0.run_nothing": f"{N - int(run['paid_in_full']) - 1}",
+        **sensitivity(),
     }
+
+
+SENSITIVITY_L = (0.5, 0.6, 0.7, 0.8, 0.9)
+
+
+def sensitivity() -> dict[str, str]:
+    """How the run threshold moves with the assumptions (Work the numbers)."""
+    out = {}
+    for liq in SENSITIVITY_L:
+        out[f"m0.fstar_L{round(liq * 100)}"] = f"{run_threshold(liq=liq) * 100:.1f}"
+    out["m0.fstar_R130"] = f"{run_threshold(r=1.30) * 100:.1f}"
+    out["m0.good_patient_R130"] = f"{patient_payout(PI, r=1.30):.2f}"
+    return out
 
 
 if __name__ == "__main__":

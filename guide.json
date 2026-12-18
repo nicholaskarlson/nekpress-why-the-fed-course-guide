@@ -41,15 +41,15 @@
    "number": "2",
    "book_part": "2. The Money That Could Not Move",
    "title": "Reserves and an Inelastic Currency",
-   "file": null,
-   "status": "planned"
+   "file": "m02_reserves_and_an_inelastic_currency.md",
+   "status": "drafted"
   },
   {
    "number": "3",
    "book_part": "3. A Temporary Kind of Money",
    "title": "Private Money and the Clearinghouse",
-   "file": null,
-   "status": "planned"
+   "file": "m03_private_money_and_the_clearinghouse.md",
+   "status": "drafted"
   },
   {
    "number": "4",
@@ -134,7 +134,7 @@
   },
   "blind_test": {
    "status": "pending",
-   "note": "Two readers of different views read Modules 0 and 1 and the schools page; neither can tell which school the author favors."
+   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Fixes go in before v1.0; later readers write in through the public repository and the Zenodo community."
   }
  }
 }

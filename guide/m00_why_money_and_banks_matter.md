@@ -126,6 +126,68 @@ The prologue's evidence comes from three kinds of record: a writer of
    four things does his count measure? Why does a careful writer say
    "at least"?
 
+## Work the numbers
+
+**Files.** Programs: `code/python/run_model.py` and `code/r/run_model.R`.
+The model has no data file: its inputs are assumptions, set at the top of each
+program, and the programs print every number this module uses.
+
+**The idea: sensitivity.** A result that rests on an assumption should be
+shown across a range of that assumption, not at one value. The run
+threshold of {{m0.fstar_pct}} per cent rests on *L*, what a dollar of the
+project fetches if it is cut short. The programs recompute the threshold
+for five values of *L*:
+
+| What a dollar of the project fetches if cut short (*L*) | Run threshold (per cent of depositors) |
+| ---: | ---: |
+| $0.50 | {{m0.fstar_L50}} |
+| $0.60 | {{m0.fstar_L60}} |
+| $0.70 | {{m0.fstar_L70}} |
+| $0.80 | {{m0.fstar_L80}} |
+| $0.90 | {{m0.fstar_L90}} |
+
+The cheaper a fire sale, the more depositors must expect a run before it
+pays to join one. Nothing in the model sets *L*; markets do, and in a
+panic they set it low.
+
+**The code.** The programs find the threshold by bisection: try a share
+halfway between two bounds, keep the half where the answer lies, and
+repeat. Python, abridged:
+
+```python
+def run_threshold(n=N, pi=PI, r1=R1, r=R, liq=L):
+    lo, hi = pi, 0.999999
+    for _ in range(200):
+        mid = (lo + hi) / 2
+        if patient_payout(mid, n, pi, r1, r, liq) > r1:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+```
+
+The same in R:
+
+```r
+run_threshold <- function(R_ = R, L_ = L) {
+  lo <- PI; hi <- 0.999999
+  for (i in 1:200) {
+    mid <- (lo + hi) / 2
+    if (patient_payout(mid, R_, L_) > R1) lo <- mid else hi <- mid
+  }
+  (lo + hi) / 2
+}
+```
+
+**Check it.** The bisection and the formula in the *Going further* box
+must agree; a test in the repository checks that they do. When two ways
+of computing a number agree, a slip in either one is unlikely.
+
+**Try it.** Lower the project's return *R* from $1.50 to $1.30 and run
+the program again. What does a depositor who waits receive when no one
+panics, and where is the threshold now? (Answer: ${{m0.good_patient_R130}},
+and {{m0.fstar_R130}} per cent. A less profitable bank is easier to run.)
+
 ## Then and now
 
 Banking crises are not only history. Laeven and Valencia's update,

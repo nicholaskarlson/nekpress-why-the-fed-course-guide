@@ -6,14 +6,11 @@ the local record instead: tests/test_r_record.py.
 
 import os
 import shutil
-import subprocess
-from pathlib import Path
 
 import pytest
+import r_check
 
 from guide_numbers import all_numbers
-
-ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.mark.skipif(
@@ -21,14 +18,12 @@ ROOT = Path(__file__).resolve().parents[1]
     reason="R runs on Nick's machine, not here",
 )
 def test_r_matches_python():
-    out = {}
-    for script in ("run_model.R", "bank_stress.R"):
-        res = subprocess.run(
-            ["Rscript", str(ROOT / "code" / "r" / script)],
-            capture_output=True, text=True, check=True,
-        )
-        for line in res.stdout.splitlines():
-            if "=" in line:
-                key, value = line.split("=", 1)
-                out[key.strip()] = value.strip()
-    assert out == all_numbers()
+    assert r_check.run_r() == all_numbers()
+
+
+def test_every_r_module_has_a_python_twin():
+    from pathlib import Path
+
+    python_dir = Path(__file__).resolve().parents[1] / "code" / "python"
+    for name in r_check.R_SCRIPTS:
+        assert (python_dir / name.replace(".R", ".py")).exists(), name

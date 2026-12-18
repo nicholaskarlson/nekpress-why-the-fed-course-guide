@@ -1,6 +1,6 @@
-item,value,unit,source,pages,book_ledger,note
-"cash paid out in the run, 22 October 1907",8000000,USD,"Morning Oregonian, 23 October 1907, New York dispatch",p. 1,EH1-089,the figure the trust announced as cash on hand
-minutes of the run (9:30 to 12:30),180,minutes,"Morning Oregonian, 23 October 1907",p. 1,EH1-089,
-rate of payment,44444,USD a minute,"Morning Oregonian, 23 October 1907 (rate); division checked",p. 1,EH1-093,
-deposits,62000000,USD,"Sprague, History of Crises (1910)",p. 251,EH1-311,"""the third largest trust company in New York"""
-cash paid out in a run of three hours,8000000,USD,"Sprague, History of Crises (1910)",p. 252,,read for guide drop-in G1; not yet in the book ledger
+key,value,unit,item,source,pages,book_ledger,note
+run_cash,8000000,USD,"cash paid out in the run, 22 October 1907","Morning Oregonian, 23 October 1907, New York dispatch",p. 1,EH1-089,the figure the trust announced as cash on hand
+run_minutes,180,minutes,minutes of the run (9:30 to 12:30),"Morning Oregonian, 23 October 1907",p. 1,EH1-089,
+dispatch_rate,44444,USD a minute,rate of payment as the dispatch gave it,"Morning Oregonian, 23 October 1907",p. 1,EH1-093,the division is checked in code
+deposits,62000000,USD,deposits,"Sprague, History of Crises (1910)",p. 251,EH1-311,"""the third largest trust company in New York"""
+sprague_run_cash,8000000,USD,cash paid out in a run of three hours,"Sprague, History of Crises (1910)",p. 252,,read for guide drop-in G1; not yet in the book ledger

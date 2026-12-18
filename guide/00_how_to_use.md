@@ -4,8 +4,9 @@ This guide goes with *Why the Fed Was Built: A Banking Panic, a Secret
 Meeting, and the Fight for America's Central Bank, 1907–1914* (NEKpress,
 2027). The book tells the story from the records. The guide adds what a
 class or a curious reader may want next: the economic models in full,
-exercises built on the book's own records, the same questions asked of
-recent events, and the arguments of each school of economic thought.
+exercises built on the book's own records, the data and the code to work
+the numbers yourself, the same questions asked of recent events, and the
+arguments of each school of economic thought.
 
 The guide is free. Anyone may copy, adapt and share it, for any purpose,
 with credit (Creative Commons Attribution 4.0).
@@ -18,23 +19,29 @@ with credit (Creative Commons Attribution 4.0).
   *Going further*.
 - **American economic history.** Lean on the exercises built on the
   records ("On the records").
+- **Statistics and data analysis.** Use the part called "Work the
+  numbers": real figures from the records, with short programs in Python
+  and R, and one idea about data in each module.
 - **Readers on their own.** Read a module after its chapter; the answers
   are at the end of each module.
 
 ## How each module works
 
-Each module follows one part of the book and has six parts, always in
+Each module follows one part of the book and has seven parts, always in
 this order:
 
 1. **Learning goals.** What a reader should be able to do afterward.
 2. **The model.** The economics of the chapter in full, with numbers, and
    with algebra in the *Going further* boxes.
 3. **On the records.** An exercise on the documents the chapter quotes.
-4. **Then and now.** The same question asked of a recent event, from a
+4. **Work the numbers.** The module's data file and programs, one idea
+   about working with data, a check of the arithmetic, and a change to
+   try.
+5. **Then and now.** The same question asked of a recent event, from a
    dated and cited public source.
-5. **How each school reads it.** The same record seen through each
+6. **How each school reads it.** The same record seen through each
    school of thought, with the prediction each one makes.
-6. **Answers and further reading.** Answers to the chapter's positive
+7. **Answers and further reading.** Answers to the chapter's positive
    review questions, guidance for its normative one, open assignments
    with no key, and what to read next.
 
@@ -53,10 +60,32 @@ skipped without losing the thread.
 | 3 | Chapters 4 and 5 | 4 and 5 |
 | 4 | Chapters 6 and 7 | 6 and 7 |
 | 5 | Chapters 8 and 9 | 8 and 9 |
-| 6 | Chapters 10 to 12 and the epilogue | 10 to 12 and the epilogue |
+| 6 | Chapters 10 to 12 and the epilogue | 10 to 13 |
 
 For a semester, take one module a week beside the textbook, and use the
 open assignments as short papers.
+
+## With a principles textbook
+
+Every principles textbook covers the same topics in its own chapters.
+Pair each module with the chapters on its topic:
+
+| Module | Pair it with the chapters on |
+| --- | --- |
+| 0. Why Money and Banks Matter | money and the banking system; economic growth |
+| 1. Liquidity Is Not Solvency | money and the banking system; externalities |
+| 2. Reserves and an Inelastic Currency | the money supply and fractional-reserve banking; supply and demand |
+| 3. Private Money and the Clearinghouse | money and payments; stocks and flows in measuring the economy |
+| 4. What a Central Bank Does | the central bank and monetary policy |
+| 5. Two Theories of Regulation | government regulation; public choice |
+| 6. Ownership and Control | the firm; principal and agent |
+| 7. Who Should Supply the Money? | money growth and inflation; government finance |
+| 8. Central and Regional Decisions | the structure of the central bank; fiscal federalism |
+| 9. Seasonal Credit and the Farm | interest rates and credit markets; agriculture |
+| 10. Location and Market Areas | regional and urban economics |
+| 11. Networks and Correspondent Ties | network effects; banking |
+| 12. A Central Bank's Balance Sheet | the central bank's balance sheet and its tools |
+| 13. Monetary Policy, Then and Now | monetary policy; rules and discretion |
 
 ## Answers, and assignments without answers
 
@@ -91,12 +120,21 @@ sets out the schools.
 Every number the guide computes comes from a short program in the
 guide's repository, in both Python and R, and is filled into the text
 when the guide is built, so the text and the code cannot disagree. The
-data are small files in the repository's `data` folder, each row with its
-source.
+data are small files in the repository's `data` folder, each row with a
+name, a value, a unit and its source. The programs use only what comes
+with Python and with R; nothing else needs to be installed.
+
+## Corrections and suggestions
+
+The guide is published in versions, each with its own DOI, and improved
+as readers write in. Corrections, better sources and new exercises are
+welcome through the guide's public repository, linked from its Zenodo
+record.
 
 ## This draft
 
-Version {{guide.version}}. Modules 0 and 1 are drafted, and every
-quotation in them has been read on the page it comes from. The page on schools of thought is drafted; each
-summary is still to be checked against the works it cites. Modules 2 to
-12 and the epilogue's module follow the plan at the end of the guide.
+Version {{guide.version}}. Modules 0 to 3 are drafted, and every
+quotation in them has been read on the page it comes from. The page on
+schools of thought is drafted; each summary is still to be checked
+against the works it cites. Modules 4 to 13 follow the plan at the end
+of the guide.

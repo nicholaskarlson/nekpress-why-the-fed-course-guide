@@ -108,6 +108,55 @@ works by keeping the discount small for a bank that is solvent.
 4. **"Perfectly solvent."** The trust's officers said so during the run.
    What record, made later, could show whether they were right?
 
+## Work the numbers
+
+**Files.** In `data/`: `m01_knickerbocker.csv` and `m01_model_bank.csv`.
+Programs: `code/python/bank_stress.py` and `code/r/bank_stress.R`.
+
+**The idea: rates and shares.** A rate divides an amount by a length of
+time; a share divides a part by its whole. Both need a numerator and a
+denominator that describe the same thing at the same time. Each row of the
+data file gives one figure, its unit and its source, so you can see where
+each part of a ratio comes from:
+
+| Key | Value | Source |
+| --- | ---: | --- |
+| `run_cash` | $8,000,000 | *Morning Oregonian*, 23 October 1907, p. 1 |
+| `run_minutes` | 180 | the same dispatch: 9:30 to 12:30 |
+| `deposits` | $62,000,000 | Sprague, *History of Crises*, p. 251 |
+| `sprague_run_cash` | $8,000,000 | Sprague, *History of Crises*, p. 252 |
+
+**The code.** The programs read the file by key, never by row number, so
+adding a row cannot break them. Python:
+
+```python
+KNICK = load("m01_knickerbocker.csv")
+per_minute = KNICK["run_cash"] / KNICK["run_minutes"]
+share = KNICK["run_cash"] / KNICK["deposits"]
+```
+
+R:
+
+```r
+KNICK <- load_data(root, "m01_knickerbocker.csv")
+per_minute <- KNICK[["run_cash"]] / KNICK[["run_minutes"]]
+share <- KNICK[["run_cash"]] / KNICK[["deposits"]]
+```
+
+**Check it.** Eight million divided by 180 is 44,444.44. The dispatch
+printed {{m1.knick_per_minute}}: it dropped the cents, as the programs do.
+A figure printed in a source can be checked by redoing its arithmetic;
+the repository's tests redo this one.
+
+**Try it.** At what discount does the made-up bank run out of equity at
+the same withdrawal at which it runs out of loans to sell? Set the two
+expressions for *W* in the stress table equal and solve. (Answer: the
+discount equals equity divided by loans, $20,000 ÷ $95,000, or
+{{m1.d_cross_pct}} per cent. Below it, the bank runs out of cash first and
+is illiquid but solvent; above it, a big enough run makes it insolvent
+first. That is why the table's verdict changes between the 20 and 30 per
+cent rows.)
+
 ## Then and now
 
 In 2023 the Board of Governors reviewed its own supervision of Silicon

@@ -4,14 +4,15 @@
 A Banking Panic, a Secret Meeting, and the Fight for America's Central
 Bank, 1907–1914* (NEKpress Economics Series).
 
-One module for each part of the book. Each module has the same six parts:
-learning goals; the model (with algebra in *Going further* boxes); an
-exercise on the records; a dated "then and now"; how each school of
-thought reads the evidence; and answers, open assignments and further
-reading.
+One module for each part of the book. Each module has the same seven
+parts: learning goals; the model (with algebra in *Going further* boxes);
+an exercise on the records; "Work the numbers" (the module's data and its
+Python and R programs, one idea about working with data, a check and a
+change to try); a dated "then and now"; how each school of thought reads
+the evidence; and answers, open assignments and further reading.
 
-**Status:** version 0.1 (draft). Modules 0 and 1 are written; Modules
-2–12 and the epilogue's module are planned (see `docs/PLAN.md`).
+**Status:** version 0.1 (draft). Modules 0–3 are written; Modules
+4–13 are planned (see `docs/PLAN.md`).
 
 ## Build
 
