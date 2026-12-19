@@ -1,0 +1,4 @@
+key,dividend_pct,surplus_cap_pct,surplus_share_pct,excess_us_pct,excess_banks_pct,excess_depositors_pct,source,pages,note
+house,5,20,50,60,40,0,"House Report No. 69 (9 Sep 1913), the bill as reported, section 7",pp. 115-116; example pp. 37-38,banks' 40 per cent shared by average balances
+senate,6,40,50,50,0,50,"House Report No. 163 (22 Dec 1913), Senate column of section 7",p. 51,the depositors' half held by the United States as trustee for depositors in failed member banks
+law,6,40,50,100,0,0,"Federal Reserve Act, Public Law 43, section 7",pp. 8-9,the United States' share paid as a franchise tax

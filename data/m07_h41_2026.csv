@@ -1,0 +1,9 @@
+key,value,unit,item,source,pages,book_ledger,note
+notes_outstanding,2847687,USD millions,Federal Reserve notes outstanding,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+not_collateralized,372784,USD millions,"notes held by Reserve Banks, not subject to collateralization","Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+to_collateralize,2474903,USD millions,notes to be collateralized,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+collateral,2474903,USD millions,collateral held against the notes,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+gold_certificates,11037,USD millions,of which the gold certificate account,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+sdr_certificates,15200,USD millions,of which the special drawing rights certificate account,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+securities,2448666,USD millions,"of which Treasury, agency debt and mortgage-backed securities pledged","Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,
+other_assets,0,USD millions,of which other assets pledged,"Board of Governors, H.4.1 Factors Affecting Reserve Balances, release of 17 December 2026, table 7 (Wednesday, 16 December 2026)",table 7,,

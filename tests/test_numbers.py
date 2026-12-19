@@ -3,6 +3,8 @@
 import bank_stress
 import central_bank
 import clearing
+import note_issue
+import ownership
 import regulation
 import reserves
 import run_model
@@ -52,7 +54,7 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 def test_no_duplicate_keys():
     numbers = all_numbers()
-    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5"}
+    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5", "m6", "m7"}
 
 
 def test_module0_sensitivity():
@@ -109,3 +111,27 @@ def test_module5_tallies():
 def test_every_feature_coded_once_per_document():
     for doc in ("plan", "law"):
         assert sum(regulation.tally(doc).values()) == 4
+
+
+def test_module6_reproduces_the_house_committee():
+    n = ownership.numbers()
+    # House Report No. 69, pp. 37-38: $5,000,000, $2,000,000, then $1,200,000 and $800,000.
+    assert (n["m6.house_dividend"], n["m6.house_surplus"]) == ("$5,000,000", "$2,000,000")
+    assert (n["m6.house_us"], n["m6.house_banks"]) == ("$1,200,000", "$800,000")
+    assert n["m6.law_small_dividend"] == "$180" and n["m6.house_small_dividend"] == "$150"
+
+
+def test_module6_every_dollar_accounted_for():
+    for v in ownership.RULES:
+        for full in (False, True):
+            parts = ownership.split(v, 9_000_000, surplus_full=full)
+            assert abs(sum(parts.values()) - 9_000_000) < 1e-6
+
+
+def test_module7_rules_and_paths():
+    n = note_issue.numbers()
+    assert n["m7.gold"] == "$400,000" and n["m7.notes_per_gold"] == "2.50"
+    assert n["m7.rb_p10"] == "1.210"  # under real bills each shock stays
+    assert float(n["m7.fx_p10"]) < 1.01  # with a fixed stock of notes prices come back
+    assert n["m7.vote_house_final_pct"] == "83.2" and n["m7.house_final_members"] == "434"
+    assert n["m7.h41_parts_gap"] == "0"

@@ -74,3 +74,25 @@ def test_governance_codes_are_known():
     for row in rows("m05_governance.csv"):
         assert row["code"] in {"capture", "mixed", "public"}
         assert row["document"] in {"plan", "law"}
+
+
+def test_earnings_rules_divide_the_whole_excess():
+    for row in rows("m06_earnings_rules.csv"):
+        parts = sum(float(row[k]) for k in ("excess_us_pct", "excess_banks_pct", "excess_depositors_pct"))
+        assert parts == 100, row["key"]
+    house = {r["key"]: r for r in rows("m06_earnings_rules.csv")}["house"]
+    assert (house["dividend_pct"], house["excess_us_pct"], house["excess_banks_pct"]) == ("5", "60", "40")
+
+
+def test_votes_as_printed():
+    v = {r["key"]: r for r in rows("m07_votes_1913.csv")}
+    final = v["house_final"]
+    assert (final["yeas"], final["nays"], final["not_voting"]) == ("298", "60", "76")
+    assert (v["house_sept"]["yeas"], v["senate_dec19"]["nays"]) == ("287", "34")
+
+
+def test_h41_table_adds_up():
+    h = load("m07_h41_2026.csv")
+    assert h["notes_outstanding"] - h["not_collateralized"] == h["to_collateralize"] == h["collateral"]
+    parts = h["gold_certificates"] + h["sdr_certificates"] + h["securities"] + h["other_assets"]
+    assert parts == h["collateral"]

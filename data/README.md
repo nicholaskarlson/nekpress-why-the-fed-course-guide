@@ -22,6 +22,9 @@ by row number, so a row can be added without breaking them
 | `m04_boe_1907.csv` | 4 | The Bank of England's rate, gold and reserve proportion, autumn 1907, from its answers to the commission |
 | `m05_governance.csv` | 5 | Four features of the 1912 plan and the 1913 law, each coded by the theory of regulation it fits |
 | `m05_accounts.csv` | 5 | The accounts of the meeting on the island, with their dates |
+| `m06_earnings_rules.csv` | 6 | Section 7 in three versions (House bill, Senate bill, the law): dividend, surplus and the division of the rest |
+| `m07_votes_1913.csv` | 7 | The three votes on the bill, 1913: Glass's two counts and the *Congressional Record*'s final count |
+| `m07_h41_2026.csv` | 7 | Collateral held against Federal Reserve notes, H.4.1 table 7, Wednesday 16 December 2026 (millions of dollars) |
 
 The tests check that the files reproduce the figures their sources print
 (for example, the Comptroller's own 26.18 and 25.46 per cent). Licence:
