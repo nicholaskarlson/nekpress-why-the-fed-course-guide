@@ -10,6 +10,8 @@
 7. Every quotation of five words or more is recorded in a research/PAGE_CHECKS
    file (it was read on its page) or listed in research/QUOTE_EXEMPTIONS.txt
    (a title or heading, not a quotation).
+8. No source's display text in research/SOURCES.csv has a doubled quotation
+   mark, which prints as two pairs on the sources page (drop-in G5).
 """
 
 from __future__ import annotations
@@ -93,6 +95,10 @@ def problems() -> list[str]:
         if path.name not in named:
             out.append(f"guide/{path.name} is not named in guide.json")
     urls = registered_urls()
+    with (ROOT / "research" / "SOURCES.csv").open(encoding="utf-8", newline="") as fh:
+        for row in csv.DictReader(fh):
+            if '""' in row.get("display", ""):
+                out.append(f"research/SOURCES.csv: {row['id']} display has a doubled quotation mark")
     checks, exempt = receipts()
     for path in sorted((ROOT / "guide").glob("*.md")):
         text = path.read_text(encoding="utf-8")

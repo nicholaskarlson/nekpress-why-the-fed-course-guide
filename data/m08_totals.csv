@@ -1,0 +1,10 @@
+key,value,unit,source,pages
+resources_1914,277844,thousands of dollars,"First Annual Report (1914), Exhibit K, system total, 31 December 1914",p. 196
+capital_1914,18051,thousands of dollars,"First Annual Report (1914), Exhibit K, system total, 31 December 1914",p. 197
+assets_2026,6749679,millions of dollars,"H.4.1, 17 December 2026, table 6, total, 16 December 2026",table 6
+capital_2026,41147,millions of dollars,"H.4.1, 17 December 2026, table 6, total, 16 December 2026",table 6
+proposed_low,5,per cent,First Annual Report (1914): Reserve Banks' proposed rates for 90-day paper,p. 10
+proposed_high,7,per cent,First Annual Report (1914): Reserve Banks' proposed rates for 90-day paper,p. 10
+fixed_low,5.5,per cent,First Annual Report (1914): rates the Board fixed,p. 10
+fixed_high,6.5,per cent,First Annual Report (1914): rates the Board fixed,p. 10
+primary_2026,4.25,per cent,"frbdiscountwindow.org, Current Discount Rates, all twelve districts, effective 10 December 2026",read 19 December 2026

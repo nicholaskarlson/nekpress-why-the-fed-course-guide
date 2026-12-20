@@ -96,3 +96,33 @@ def test_h41_table_adds_up():
     assert h["notes_outstanding"] - h["not_collateralized"] == h["to_collateralize"] == h["collateral"]
     parts = h["gold_certificates"] + h["sdr_certificates"] + h["securities"] + h["other_assets"]
     assert parts == h["collateral"]
+
+
+def test_reserve_banks_add_to_the_printed_totals():
+    banks = rows("m08_reserve_banks.csv")
+    totals = load("m08_totals.csv")
+    assert len(banks) == 12
+    assert sum(int(b["resources_1914"]) for b in banks) == totals["resources_1914"]  # Exhibit K, 277,844
+    assert sum(int(b["capital_1914"]) for b in banks) == totals["capital_1914"]  # Exhibit K, 18,051
+    assert abs(sum(int(b["assets_2026"]) for b in banks) - totals["assets_2026"]) <= 2  # H.4.1: rounding
+    assert abs(sum(int(b["capital_2026"]) for b in banks) - totals["capital_2026"]) <= 2
+
+
+def test_discount_rates_as_printed():
+    rates = {r["key"]: r for r in rows("m08_discount_rates_1914.csv")}
+    assert set(rates) == {r["key"] for r in rows("m08_reserve_banks.csv")}
+    allowed = {"5", "5.5", "6", "6.5"}
+    for r in rates.values():
+        assert {r["r90_nov16"], r["r90_jan1"], r["farm_nov16"], r["farm_jan1"]} <= allowed
+    assert rates["new_york"]["r90_jan1"] == "5" and rates["minneapolis"]["r90_nov16"] == "6.5"
+    assert rates["cleveland"]["r90_changes"] == "0" and rates["atlanta"]["r90_changes"] == "2"
+
+
+def test_seasonal_credit_is_weekly_and_ends_with_the_h41_figure():
+    import datetime as dt
+
+    weeks = rows("m09_seasonal_credit.csv")
+    dates = [dt.date.fromisoformat(w["date"]) for w in weeks]
+    assert all((b - a).days == 7 for a, b in zip(dates, dates[1:]))
+    assert all(float(w["value"]) >= 0 for w in weeks)
+    assert weeks[-1]["date"] == "2026-12-16" and weeks[-1]["value"] == "12"  # H.4.1 table 1, Wednesday level

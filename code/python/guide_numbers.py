@@ -17,13 +17,26 @@ sys.path.insert(0, str(HERE))
 import bank_stress  # noqa: E402
 import central_bank  # noqa: E402
 import clearing  # noqa: E402
+import districts  # noqa: E402
+import farm_credit  # noqa: E402
 import note_issue  # noqa: E402
 import ownership  # noqa: E402
 import regulation  # noqa: E402
 import reserves  # noqa: E402
 import run_model  # noqa: E402
 
-MODULES = (run_model, bank_stress, reserves, clearing, central_bank, regulation, ownership, note_issue)
+MODULES = (
+    run_model,
+    bank_stress,
+    reserves,
+    clearing,
+    central_bank,
+    regulation,
+    ownership,
+    note_issue,
+    districts,
+    farm_credit,
+)
 
 
 def all_numbers() -> dict[str, str]:

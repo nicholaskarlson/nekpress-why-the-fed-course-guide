@@ -25,6 +25,11 @@ by row number, so a row can be added without breaking them
 | `m06_earnings_rules.csv` | 6 | Section 7 in three versions (House bill, Senate bill, the law): dividend, surplus and the division of the rest |
 | `m07_votes_1913.csv` | 7 | The three votes on the bill, 1913: Glass's two counts and the *Congressional Record*'s final count |
 | `m07_h41_2026.csv` | 7 | Collateral held against Federal Reserve notes, H.4.1 table 7, Wednesday 16 December 2026 (millions of dollars) |
+| `m08_discount_rates_1914.csv` | 8, 9 | Each Reserve Bank's discount rates on 16 November 1914 and 1 January 1915, for paper of over 60 to 90 days and for live-stock and agricultural paper (First Annual Report, Exhibit M) |
+| `m08_reserve_banks.csv` | 8, 9 | Each Reserve Bank's total resources and capital paid in, 31 December 1914 (thousands of dollars), and total assets and capital paid in, 16 December 2026 (millions of dollars) |
+| `m08_totals.csv` | 8 | The printed system totals for both dates; the Board's first rate decision of 1914; the primary credit rate in December 2026 |
+| `m09_farm_paper_1914.csv` | 9 | The Act's farm rules, Regulation No. 5's limit, the committee's guess, and today's seasonal credit terms |
+| `m09_seasonal_credit.csv` | 9 | The Federal Reserve's seasonal credit outstanding, every Wednesday from 3 January 2024 to 16 December 2026 (millions of dollars; FRED WLCFLSECL, from H.4.1) |
 
 The tests check that the files reproduce the figures their sources print
 (for example, the Comptroller's own 26.18 and 25.46 per cent). Licence:

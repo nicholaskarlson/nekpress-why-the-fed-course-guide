@@ -1,0 +1,12 @@
+key,value,unit,source,pages
+reg5_share,25,per cent of paid-in capital,"Regulation No. 5 (10 November 1914), First Annual Report (1914)",pp. 61-62
+ag_months,6,months,"Federal Reserve Act, § 13, 38 Stat. 264",38 Stat. 264
+ordinary_days,90,days,"Federal Reserve Act, § 13, 38 Stat. 264",38 Stat. 264
+land_years,5,years,"Federal Reserve Act, § 24, 38 Stat. 273",Public Law 43 p. 25
+land_share,50,per cent of actual value,"Federal Reserve Act, § 24, 38 Stat. 273",Public Law 43 p. 25
+house_land_months,12,months,"House Report No. 69, the bill, § 26",p. 128
+committee_guess,150000000,dollars,House Report No. 69: the most the committee guessed farm-land loans might reach,p. 73
+seasonal_months_2026,9,months,"frbdiscountwindow.org, Seasonal Credit Program (last updated 1 December 2025)",read 19 December 2026
+seasonal_deposits_cap,500,millions of dollars,"frbdiscountwindow.org, Seasonal Credit Program",read 19 December 2026
+seasonal_rate_2026,4.15,per cent,"frbdiscountwindow.org, home page, current seasonal credit rate",read 19 December 2026
+primary_rate_2026,4.25,per cent,"frbdiscountwindow.org, home page, current primary credit rate",read 19 December 2026

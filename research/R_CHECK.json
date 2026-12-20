@@ -1,12 +1,14 @@
 {
  "checked": "2026-12-19",
  "match": true,
- "numbers": 218,
- "numbers_sha256": "078a87c4665ccd3d7deed93897453956e04cd10446314c1f6255175402d39051",
+ "numbers": 320,
+ "numbers_sha256": "5c7c31b2153413c200a6ca6648bdcae42f069c5ff5ee637e8d71efd84316b10b",
  "r_code_sha256": {
   "bank_stress.R": "bfd2f92d22339d7ac683db9b66fc9e4cf27eb3eb9411e7b00ca73b7be9586b63",
   "central_bank.R": "043b1f9a36c68cde8df91b9a79f5a55519b2d693e73a04b9d3fa0c5dcb149d85",
   "clearing.R": "0b5ab0d92eb886d0d0de92e61b0511f8c1fe9ebcf3531364737f6649c0a8652f",
+  "districts.R": "1b34b8476185eaaaa48a157bf67a49641e31e9bb1a603a768b639587bf7b283e",
+  "farm_credit.R": "730c377748a2214d8578a8ee2358290be6519f52c0f06b0997edc4fb51e0fadf",
   "guide_data.R": "2220182755c641f40ed1877a946075b97dec1878ba1d4b7b213879e27fe6c331",
   "note_issue.R": "da64d630f67915bc753e55e6134658cd32020f745054296d322721add7fbe755",
   "ownership.R": "412e1a20d345d53a3a1164ab04b2fdfee8743aa96dee8a2f03acadf825f7ee25",

@@ -3,6 +3,8 @@
 import bank_stress
 import central_bank
 import clearing
+import districts
+import farm_credit
 import note_issue
 import ownership
 import regulation
@@ -54,7 +56,7 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 def test_no_duplicate_keys():
     numbers = all_numbers()
-    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5", "m6", "m7"}
+    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9"}
 
 
 def test_module0_sensitivity():
@@ -135,3 +137,29 @@ def test_module7_rules_and_paths():
     assert float(n["m7.fx_p10"]) < 1.01  # with a fixed stock of notes prices come back
     assert n["m7.vote_house_final_pct"] == "83.2" and n["m7.house_final_members"] == "434"
     assert n["m7.h41_parts_gap"] == "0"
+
+
+def test_module8_review_model_reproduces_the_board():
+    n = districts.numbers()
+    # First Annual Report, p. 10: proposals of 5 to 7 per cent, fixed at 5 1/2 to 6 1/2.
+    assert (n["m8.pull1_low"], n["m8.pull1_high"]) == ("5.50", "6.50")
+    assert (n["m8.pull0_low"], n["m8.pull0_high"]) == ("5.00", "7.00")
+
+
+def test_module8_rates_and_concentration():
+    n = districts.numbers()
+    assert (n["m8.r90_nov16_range"], n["m8.r90_jan1_range"]) == ("0.5", "1.0")
+    assert n["m8.r90_banks_changed"] == "10" and n["m8.r90_changes"] == "12"
+    assert n["m8.resources_1914_gap"] == "0" and n["m8.capital_1914_gap"] == "0"
+    assert int(n["m8.assets_2026_gap"]) <= 2 and int(n["m8.capital_2026_gap"]) <= 2
+    assert float(n["m8.assets_2026_eff"]) < float(n["m8.resources_1914_eff"]) < 12
+
+
+def test_module9_rules_paired_spreads_and_season():
+    n = farm_credit.numbers()
+    assert n["m9.reg5_total"] == "$4,512,750" and n["m9.reg5_minneapolis"] == "$203,500"
+    assert n["m9.spread_nov16_mean"] == "0.00" and n["m9.spread_jan1_positive"] == "7"
+    assert n["m9.farm_jan1_rates"] == "1"  # one rate for farm paper everywhere on 1 January 1915
+    assert n["m9.sc_peak_month"] == "September" and n["m9.sc_dec16"] == "12"
+    index = farm_credit.seasonal_index()
+    assert abs(sum(index) / 12 - 100) < 1e-9
