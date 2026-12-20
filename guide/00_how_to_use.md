@@ -128,12 +128,18 @@ with Python and with R; nothing else needs to be installed.
 
 The guide is published in versions, each with its own DOI, and improved
 as readers write in. Corrections, better sources and new exercises are
-welcome through the guide's public repository, linked from its Zenodo
-record.
+welcome through the guide's public repository on GitHub,
+<https://github.com/nicholaskarlson/nekpress-why-the-fed-course-guide>,
+which is linked from its Zenodo record. The schools of thought, and how
+widely each is taught and held, are discussed in a second repository,
+<https://github.com/nicholaskarlson/econ-ideas>; the page "How Widely Each
+School Is Taught and Held" explains what GitHub is and how to take
+part.
 
 ## This draft
 
 Version {{guide.version}}. All fourteen modules, 0 to 13, are drafted,
 and every quotation in them has been read on the page it comes from. The
 page on schools of thought is drafted; each summary is still to be
-checked against the works it cites.
+checked against the works it cites. The page on how widely each school
+is taught and held is a plan; its counts will come in a later version.

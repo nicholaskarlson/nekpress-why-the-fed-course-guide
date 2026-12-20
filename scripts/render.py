@@ -59,11 +59,22 @@ def values(guide: dict) -> dict[str, str]:
     return vals
 
 
+NEGATIVE = re.compile(r"^-(?=\d)")
+
+
+def typeset(value: str) -> str:
+    """Print a negative number with a true minus sign (U+2212), not a hyphen (drop-in G8c).
+
+    The programs print "-0.71"; numbers.json and the R check keep that form.
+    """
+    return NEGATIVE.sub("\u2212", value)
+
+
 def fill(text: str, vals: dict[str, str], where: str) -> str:
     missing = sorted({k for k in KEY.findall(text) if k not in vals})
     if missing:
         raise SystemExit(f"{where}: no value for {', '.join(missing)}")
-    return KEY.sub(lambda m: vals[m.group(1)], text)
+    return KEY.sub(lambda m: typeset(vals[m.group(1)]), text)
 
 
 NOTE_REF = re.compile(r"\[\^([^\]]+)\](?!:)")

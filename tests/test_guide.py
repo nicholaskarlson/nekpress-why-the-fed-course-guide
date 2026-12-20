@@ -30,6 +30,10 @@ def test_render_fills_every_key():
     assert "Version 0.1 (draft)" in text
 
 
+def test_negative_numbers_print_a_true_minus_sign():
+    assert render.fill("{{a}} and {{b}}", {"a": "-0.71", "b": "2024-01-03"}, "test") == "\u22120.71 and 2024-01-03"
+
+
 def test_missing_key_stops_the_build():
     with pytest.raises(SystemExit):
         render.fill("cash {{m9.nothing}}", {}, "test")

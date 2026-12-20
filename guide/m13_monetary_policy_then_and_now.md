@@ -229,6 +229,16 @@ long-term interest rates.[^m13j] The committee has judged that inflation of
 price index for personal consumption expenditures, is most consistent
 with its mandate.[^m13k]
 
+The kind of model behind such decisions was honored in 2026. On 12
+October the Royal Swedish Academy of Sciences awarded the prize in
+economic sciences to Robert E. Hall and Michael Woodford "for
+microeconomic foundations of macroeconomic stabilisation." In the
+Academy's account, the Keynesian models of the 1970s seemed to fail
+during the oil crises, and the laureates rebuilt the models on the
+forward-looking decisions of households and firms instead of on
+statistical links between totals; the Academy wrote that central banks
+and governments now use models built on that foundation.[^m13l]
+
 1. In 1914 the Reserve Banks' main price was a discount rate for
    commercial paper, set "with a view of accommodating commerce and
    business." In 2026 it is a target range for a rate at which banks lend
@@ -240,6 +250,10 @@ with its mandate.[^m13k]
 3. The goal for inflation is a number the committee chose, not one
    written in the law. Using the epilogue's normative question, give one
    argument for writing such a number into law and one against.
+4. The Academy credits the laureates' models with reviving
+   stabilisation policy. Using the lag model above, what would the
+   school that would "follow a rule" want to see before agreeing that
+   judgment now does better than a rule?
 
 ## How each school reads it
 
@@ -392,3 +406,7 @@ readings on the page "Schools of Thought on Money and Banking".
   inflation of 2 percent over the longer run?," FAQ, page last updated 22
   August 2025, read 20 December 2026,
   <https://www.federalreserve.gov/faqs/economy_14400.htm>.
+
+[^m13l]: Royal Swedish Academy of Sciences, press release, Prize in
+  Economic Sciences 2026, 12 October 2026, read 20 December 2026,
+  <https://www.nobelprize.org/prizes/economic-sciences/2026/press-release/>.

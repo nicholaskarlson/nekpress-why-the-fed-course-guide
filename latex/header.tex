@@ -12,4 +12,12 @@
   before skip=10pt, after skip=10pt}
 \usepackage{booktabs}
 \setlength{\emergencystretch}{2em}
+% Drop-in G8c: give each long table a running foot equal to its last foot (the bottom rule).
+% Without one, a table whose rows end at the foot of a page can leave its header alone at the
+% top of the next page, with no rows under it (seen on p. 57 of the G8 build).
+\usepackage{etoolbox}
+\makeatletter
+\pretocmd\LT@start{\ifvoid\LT@foot\setbox\LT@foot\copy\LT@lastfoot\fi}{}%
+  {\typeout{NEKpress: longtable foot patch not applied}}
+\makeatother
 \AtBeginDocument{\hyphenation{Knickerbocker Minneapolis}}

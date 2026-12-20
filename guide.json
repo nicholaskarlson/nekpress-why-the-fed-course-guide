@@ -17,7 +17,8 @@
  "doi": "",
  "front": [
   "00_how_to_use.md",
-  "01_schools.md"
+  "01_schools.md",
+  "02_taught_and_held.md"
  ],
  "back": [
   "99_sources.md"

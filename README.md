@@ -15,6 +15,12 @@ the evidence; and answers, open assignments and further reading.
 written; the schools page check and the blind reads come next (see
 `docs/PLAN.md`).
 
+**Taking part:** errors in the guide go to this repository's Issues.
+Discussion of the schools of thought, and of how widely each is taught
+and held, is in a second repository,
+[econ-ideas](https://github.com/nicholaskarlson/econ-ideas), which holds
+the plan, the codebook, the data and the programs for that work.
+
 ## Build
 
 Needs Python 3.10+, pandoc, and XeLaTeX with TeX Gyre Pagella for the PDF.

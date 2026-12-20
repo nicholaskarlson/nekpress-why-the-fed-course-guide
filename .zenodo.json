@@ -8,6 +8,6 @@
   "license": "cc-by-4.0",
   "language": "eng",
   "keywords": ["Federal Reserve", "banking panics", "Panic of 1907", "bank runs", "economic history", "course guide"],
-  "communities": [{"identifier": "nekpress-research"}],
+  "communities": [{"identifier": "nekpress"}],
   "notes": "The book cites this guide by its concept DOI, which always resolves to the latest version."
 }

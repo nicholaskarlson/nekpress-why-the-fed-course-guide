@@ -7,9 +7,9 @@ positions by what they claim, without names; the guide names them, so
 that readers can find each school's own work.
 
 Each school below gets its strongest case and a prediction that records
-could test. None is a party line, and the mainstream is tested like the
-rest. Most textbook economics today combines parts of the first, third
-and fourth rows.
+could test. None is a party line, and each is tested the same way. How
+widely each school is taught and held, and how that could be measured,
+is the subject of the next page.
 
 | School | Its core claim about money and banking | A prediction the records can test |
 | --- | --- | --- |
