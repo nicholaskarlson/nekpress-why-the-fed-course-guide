@@ -1,0 +1,8 @@
+key,date,gold,legal_tender,total_cash,bills_discounted,investments,other_resources,total_resources,reserve_deposits,notes,capital,total_liabilities,source,pages,note
+nov20,1914-11-20,204945,36463,241408,5626,0,124,247158,227880,1220,18058,247158,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,corrected figures (the exhibit's note 1)
+nov27,1914-11-27,227840,34630,262470,7383,0,165,270018,249268,2700,18050,270018,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,
+dec04,1914-12-04,230912,32020,262932,9844,0,308,273084,261067,3970,18047,273084,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,reserve deposits as printed; the twelve banks' column adds to 251067 (see m12_dec4_reserve_deposits.csv)
+dec11,1914-12-11,232073,28170,260243,10257,0,1976,272476,250937,3492,18047,272476,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,
+dec18,1914-12-18,233279,25008,258287,9043,0,2660,269990,248084,3856,18050,269990,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,
+dec24,1914-12-24,232568,25748,258316,8552,0,4815,271683,249786,3847,18050,271683,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,
+dec31,1914-12-31,229069,26578,255647,10593,255,11349,277844,256018,3775,18051,277844,"Federal Reserve Board, First Annual Report (1914), Exhibit K, System total, thousands of dollars",printed pp. 196-197,investments are printed for 31 December only

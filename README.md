@@ -11,8 +11,9 @@ Python and R programs, one idea about working with data, a check and a
 change to try); a dated "then and now"; how each school of thought reads
 the evidence; and answers, open assignments and further reading.
 
-**Status:** version 0.1 (draft). Modules 0–11 are written; Modules
-12–13 are planned (see `docs/PLAN.md`).
+**Status:** version 0.1 (draft). All fourteen modules (0–13) are
+written; the schools page check and the blind reads come next (see
+`docs/PLAN.md`).
 
 ## Build
 

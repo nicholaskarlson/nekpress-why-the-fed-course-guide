@@ -1,0 +1,9 @@
+key,value,unit,source,pages
+target_low,4.0,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026: federal funds target range",whole note
+target_high,4.25,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026",whole note
+iorb,4.15,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026: interest rate paid on reserve balances",whole note
+primary_credit,4.25,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026",whole note
+rrp_rate,4.0,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026: standing overnight reverse repurchase offering rate",whole note
+srp_rate,4.25,per cent,"Board of Governors, Implementation Note issued 9 December 2026, effective 10 December 2026: standing overnight repurchase rate",whole note
+inflation_goal,2,per cent a year (PCE prices),"Board of Governors, FAQ, Why does the Federal Reserve aim for inflation of 2 percent over the longer run?",whole page
+fomc_vote_yes,12,votes,"Board of Governors, FOMC statement, 9 December 2026",whole statement

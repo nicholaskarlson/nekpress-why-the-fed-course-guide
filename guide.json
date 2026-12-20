@@ -111,15 +111,15 @@
    "number": "12",
    "book_part": "12. The Doors Open",
    "title": "A Central Bank's Balance Sheet",
-   "file": null,
-   "status": "planned"
+   "file": "m12_a_central_banks_balance_sheet.md",
+   "status": "drafted"
   },
   {
    "number": "13",
    "book_part": "Epilogue: The Institution We Inherited",
    "title": "Monetary Policy, Then and Now",
-   "file": null,
-   "status": "planned"
+   "file": "m13_monetary_policy_then_and_now.md",
+   "status": "drafted"
   }
  ],
  "pages_status": {

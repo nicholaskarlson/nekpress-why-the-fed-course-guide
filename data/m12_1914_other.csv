@@ -1,0 +1,13 @@
+key,value,unit,source,pages
+emergency_currency,380000,thousands of dollars (about),"Federal Reserve Board, First Annual Report (1914): emergency currency issued in 1914",printed p. 15
+emergency_withdrawn,280000,thousands of dollars (some),"Federal Reserve Board, First Annual Report (1914): emergency currency and clearing-house certificates already withdrawn",printed p. 16
+old_central_reserve_pct,25,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914): reserve requirements before 16 November 1914",printed p. 11
+new_central_reserve_pct,18,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914): from 16 November 1914",printed p. 11
+old_reserve_city_pct,25,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914)",printed p. 11
+new_reserve_city_pct,15,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914)",printed p. 11
+old_country_pct,15,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914)",printed p. 11
+new_country_pct,12,per cent of demand deposits,"Federal Reserve Board, First Annual Report (1914)",printed p. 11
+state_banks_joined,9,state banks,"Federal Reserve Board, First Annual Report (1914): members admitted at the date of the report",printed p. 20
+trust_companies_joined,4,trust companies,"Federal Reserve Board, First Annual Report (1914)",printed p. 20
+investments_new_york,50,thousands of dollars,"Federal Reserve Board, First Annual Report (1914), Exhibit K: investments, 31 December 1914, New York",printed p. 196
+investments_chicago,205,thousands of dollars,"Federal Reserve Board, First Annual Report (1914), Exhibit K: investments, 31 December 1914, Chicago",printed p. 196

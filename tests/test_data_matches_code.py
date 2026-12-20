@@ -157,3 +157,21 @@ def test_minneapolis_accounts_add_to_the_brief():
     ladder = {r["key"]: r for r in rows("m11_ladder.csv")}
     assert ladder["mn_st_paul"]["second"] == "164" and ladder["nd_chicago"]["third"] == "95"
 
+
+def test_exhibit_k_weekly_rows_and_the_misprint():
+    weeks = rows("m12_exhibit_k_weekly.csv")
+    assert [w["date"][5:] for w in weeks] == ["11-20", "11-27", "12-04", "12-11", "12-18", "12-24", "12-31"]
+    for w in weeks:
+        assert int(w["gold"]) + int(w["legal_tender"]) == int(w["total_cash"])
+        assert int(w["total_resources"]) == int(w["total_liabilities"])
+    last = weeks[-1]
+    totals = load("m08_totals.csv")  # Module 8 read the same page for 31 December
+    assert int(last["total_resources"]) == totals["resources_1914"] and int(last["capital"]) == totals["capital_1914"]
+    assert sum(load("m12_dec4_reserve_deposits.csv").values()) == 251067  # printed p. 197: total 261,067
+
+
+def test_h41_2026_parts():
+    h = load("m12_h41_2026.csv")
+    assert h["treasury"] + h["mbs"] + h["agency_debt"] == h["securities_outright"]
+    assert abs(h["total_liabilities"] + h["total_capital"] - h["total_assets"]) <= 1  # rounding, as the release notes
+

@@ -37,6 +37,11 @@ by row number, so a row can be added without breaking them
 | `m11_ladder.csv` | 11 | First, second and third choices in Minnesota, Montana and North Dakota for the Twin Cities and Chicago (pp. 353–354) |
 | `m11_accounts_1914.csv` | 11 | The Minneapolis brief's Chart I: accounts on the Minneapolis banks' books, 15 January 1914, by state (p. 235) |
 | `m11_other.csv` | 11 | Iowa's first choices (p. 349), Rounds's figures for his Des Moines bank (Chicago hearing, p. 1340), and the committee's counts for District No. 9 (*Decision*, pp. 7 and 22) |
+| `m12_exhibit_k_weekly.csv` | 12, 13 | The twelve Reserve Banks' combined balance sheet for each week from 20 November to 31 December 1914, thousands of dollars, as printed (*First Annual Report*, Exhibit K, System total, pp. 196–197); the reserve deposits of 4 December are the printed misprint |
+| `m12_dec4_reserve_deposits.csv` | 12 | Each Reserve Bank's net reserve deposits on 4 December 1914 (Exhibit K, p. 197), which add to 251,067 |
+| `m12_1914_other.csv` | 12, 13 | Reserve ratios before and after 16 November 1914, emergency currency, state members, and the investments of 31 December at New York and Chicago (*First Annual Report*, pp. 11, 15–16, 20 and 196) |
+| `m12_h41_2026.csv` | 12, 13 | The Reserve Banks' consolidated statement of condition, Wednesday 16 December 2026 (H.4.1 of 17 December 2026, table 5), millions of dollars |
+| `m13_policy_2026.csv` | 13 | Policy rates effective 10 December 2026 (implementation note of 9 December 2026), the FOMC vote, and the 2 per cent inflation goal |
 
 The tests check that the files reproduce the figures their sources print
 (for example, the Comptroller's own 26.18 and 25.46 per cent). Licence:

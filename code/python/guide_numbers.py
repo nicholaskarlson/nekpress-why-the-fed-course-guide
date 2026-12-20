@@ -14,6 +14,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 
+import balance_sheet  # noqa: E402
 import bank_stress  # noqa: E402
 import central_bank  # noqa: E402
 import clearing  # noqa: E402
@@ -23,6 +24,7 @@ import market_areas  # noqa: E402
 import networks  # noqa: E402
 import note_issue  # noqa: E402
 import ownership  # noqa: E402
+import policy_tools  # noqa: E402
 import regulation  # noqa: E402
 import reserves  # noqa: E402
 import run_model  # noqa: E402
@@ -40,6 +42,8 @@ MODULES = (
     farm_credit,
     market_areas,
     networks,
+    balance_sheet,
+    policy_tools,
 )
 
 

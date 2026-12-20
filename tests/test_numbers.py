@@ -1,5 +1,6 @@
 """Anchor values: if a change to the code moves one of these, the text moves too."""
 
+import balance_sheet
 import bank_stress
 import central_bank
 import clearing
@@ -9,6 +10,7 @@ import market_areas
 import networks
 import note_issue
 import ownership
+import policy_tools
 import regulation
 import reserves
 import run_model
@@ -58,7 +60,7 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 def test_no_duplicate_keys():
     numbers = all_numbers()
-    assert {k.split(".")[0] for k in numbers} == {f"m{i}" for i in range(12)}
+    assert {k.split(".")[0] for k in numbers} == {f"m{i}" for i in range(14)}
 
 
 def test_module0_sensitivity():
@@ -201,4 +203,29 @@ def test_module11_lock_in_and_the_committee_summaries():
     assert n["m11.sd_all_but"] == "91" and n["m11.mt_twin"] == "48"
     assert float(n["m11.rho_shares"]) < float(n["m11.rho_counts"]) <= 1
     assert networks.spearman([1, 2, 3], [1, 2, 3]) == 1 and networks.spearman([1, 2, 3], [3, 2, 1]) == -1
+
+
+def test_module12_the_sheets_balance_but_one():
+    n = balance_sheet.numbers()
+    assert (n["m12.weeks"], n["m12.weeks_balanced"], n["m12.w3_ok"]) == ("7", "6", "no")
+    # The twelve banks' column for 4 December adds to 251,067; the total printed 261,067.
+    assert (n["m12.dec4_column"], n["m12.dec4_gap"], n["m12.dec4_fixed_balances"]) == ("251,067", "10,000", "yes")
+    # The book's Chapter 12 box: about $92 of every $100 was cash, under $4 loans.
+    assert (n["m12.cash_share_dec31"], n["m12.bills_share_dec31"]) == ("92.0", "3.8")
+    assert n["m12.freed_reserve_city"] == "$100,000" and n["m12.max_new_deposits"] == "$666,667"
+    assert n["m12.did"] == "2.0" and n["m12.state_members"] == "13"
+
+
+def test_module13_lag_model_formula_and_simulation_agree():
+    for lag in range(0, 5):
+        ratio, rho = policy_tools.simulate(lag)
+        assert abs(ratio - policy_tools.amplitude(lag)) < 1e-9
+        # Var(x + y) = Var x + Var y + 2 rho sd(x) sd(y), with sd(x) = 1 and sd(y) = k.
+        k = policy_tools.STRENGTH
+        assert abs(ratio**2 - (1 + k * k + 2 * rho * k)) < 1e-9
+    lag = policy_tools.threshold_lag()
+    assert abs(policy_tools.amplitude(lag) - 1) < 1e-12
+    assert policy_tools.amplitude(lag - 0.01) < 1 < policy_tools.amplitude(lag + 0.01)
+    n = policy_tools.numbers()
+    assert (n["m13.own_share_1914"], n["m13.investments_parts_ok"], n["m13.iorb_inside"]) == ("2.4", "yes", "yes")
 
