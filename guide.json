@@ -97,15 +97,15 @@
    "number": "10",
    "book_part": "10. Every City Makes Its Case",
    "title": "Location and Market Areas",
-   "file": null,
-   "status": "planned"
+   "file": "m10_location_and_market_areas.md",
+   "status": "drafted"
   },
   {
    "number": "11",
    "book_part": "11. Why Minneapolis?",
    "title": "Networks and Correspondent Ties",
-   "file": null,
-   "status": "planned"
+   "file": "m11_networks_and_correspondent_ties.md",
+   "status": "drafted"
   },
   {
    "number": "12",

@@ -26,10 +26,17 @@ by row number, so a row can be added without breaking them
 | `m07_votes_1913.csv` | 7 | The three votes on the bill, 1913: Glass's two counts and the *Congressional Record*'s final count |
 | `m07_h41_2026.csv` | 7 | Collateral held against Federal Reserve notes, H.4.1 table 7, Wednesday 16 December 2026 (millions of dollars) |
 | `m08_discount_rates_1914.csv` | 8, 9 | Each Reserve Bank's discount rates on 16 November 1914 and 1 January 1915, for paper of over 60 to 90 days and for live-stock and agricultural paper (First Annual Report, Exhibit M) |
-| `m08_reserve_banks.csv` | 8, 9 | Each Reserve Bank's total resources and capital paid in, 31 December 1914 (thousands of dollars), and total assets and capital paid in, 16 December 2026 (millions of dollars) |
+| `m08_reserve_banks.csv` | 8, 9, 11 | Each Reserve Bank's total resources and capital paid in, 31 December 1914 (thousands of dollars), and total assets and capital paid in, 16 December 2026 (millions of dollars) |
 | `m08_totals.csv` | 8 | The printed system totals for both dates; the Board's first rate decision of 1914; the primary credit rate in December 2026 |
 | `m09_farm_paper_1914.csv` | 9 | The Act's farm rules, Regulation No. 5's limit, the committee's guess, and today's seasonal credit terms |
 | `m09_seasonal_credit.csv` | 9 | The Federal Reserve's seasonal credit outstanding, every Wednesday from 3 January 2024 to 16 December 2026 (millions of dollars; FRED WLCFLSECL, from H.4.1) |
+| `m10_poll_district5.csv` | 10 | First, second and third choices by state for Richmond, Baltimore, Washington, Pittsburgh and New York, with each state's totals: the six state tables of District No. 5 (Senate Document 485, pp. 352–355) |
+| `m10_district5_first.csv` | 10, 11 | The district table of first choices for District No. 5 (Senate Document 485, p. 349) |
+| `m10_committee.csv` | 10, 11 | The committee's loans and balances (statement of 10 April 1914, p. 25), its figure for Cincinnati (p. 24), Newcomer's letters (Washington hearing, pp. 715–716) and the district's national banks (*Decision*, p. 5) |
+| `m11_poll_district9.csv` | 11 | First choices in District No. 9, by state column (Senate Document 485, p. 350) |
+| `m11_ladder.csv` | 11 | First, second and third choices in Minnesota, Montana and North Dakota for the Twin Cities and Chicago (pp. 353–354) |
+| `m11_accounts_1914.csv` | 11 | The Minneapolis brief's Chart I: accounts on the Minneapolis banks' books, 15 January 1914, by state (p. 235) |
+| `m11_other.csv` | 11 | Iowa's first choices (p. 349), Rounds's figures for his Des Moines bank (Chicago hearing, p. 1340), and the committee's counts for District No. 9 (*Decision*, pp. 7 and 22) |
 
 The tests check that the files reproduce the figures their sources print
 (for example, the Comptroller's own 26.18 and 25.46 per cent). Licence:

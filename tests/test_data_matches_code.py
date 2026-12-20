@@ -126,3 +126,34 @@ def test_seasonal_credit_is_weekly_and_ends_with_the_h41_figure():
     assert all((b - a).days == 7 for a, b in zip(dates, dates[1:]))
     assert all(float(w["value"]) >= 0 for w in weeks)
     assert weeks[-1]["date"] == "2026-12-16" and weeks[-1]["value"] == "12"  # H.4.1 table 1, Wednesday level
+
+
+def test_district9_rows_add_to_the_printed_totals():
+    table = {r["key"]: r for r in rows("m11_poll_district9.csv")}
+    states = ("montana", "north_dakota", "south_dakota", "minnesota", "wisconsin_n", "michigan_n")
+    for s in states:
+        parts = sum(int(r[s]) for k, r in table.items() if k != "total")
+        assert parts == int(table["total"][s])  # S. Doc. 485, p. 350: 53, 125, 99, 259, 79, 30
+    assert sum(int(table["total"][s]) for s in states) == 645
+
+
+def test_district5_state_tables_match_the_district_table():
+    poll = rows("m10_poll_district5.csv")
+    first = load("m10_district5_first.csv")
+    named = sum(first[k] for k in first if k != "total")
+    assert named == first["total"] == 431  # S. Doc. 485, p. 349
+    for city in ("richmond", "baltimore", "washington"):
+        assert sum(int(r["first"]) for r in poll if r["city"] == city) == first[city]
+    for r in poll:
+        if r["city"] != "all":
+            total = next(t for t in poll if t["state"] == r["state"] and t["city"] == "all")
+            assert all(int(r[c]) <= int(total[c]) for c in ("first", "second", "third"))
+    extra = sum(int(r["first"]) for r in poll if r["city"] == "all") - first["total"]
+    assert extra == load("m10_committee.csv")["wv_cleveland_banks"]  # the book, Chapter 10, note 25
+
+
+def test_minneapolis_accounts_add_to_the_brief():
+    assert sum(load("m11_accounts_1914.csv").values()) == 3329  # S. Doc. 485, p. 235
+    ladder = {r["key"]: r for r in rows("m11_ladder.csv")}
+    assert ladder["mn_st_paul"]["second"] == "164" and ladder["nd_chicago"]["third"] == "95"
+

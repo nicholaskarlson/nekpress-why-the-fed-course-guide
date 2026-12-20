@@ -19,6 +19,8 @@ import central_bank  # noqa: E402
 import clearing  # noqa: E402
 import districts  # noqa: E402
 import farm_credit  # noqa: E402
+import market_areas  # noqa: E402
+import networks  # noqa: E402
 import note_issue  # noqa: E402
 import ownership  # noqa: E402
 import regulation  # noqa: E402
@@ -36,6 +38,8 @@ MODULES = (
     note_issue,
     districts,
     farm_credit,
+    market_areas,
+    networks,
 )
 
 

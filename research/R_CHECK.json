@@ -1,8 +1,8 @@
 {
  "checked": "2026-12-19",
  "match": true,
- "numbers": 320,
- "numbers_sha256": "5c7c31b2153413c200a6ca6648bdcae42f069c5ff5ee637e8d71efd84316b10b",
+ "numbers": 444,
+ "numbers_sha256": "e3703e40f1af611c4b2f0f7b85f20192538b128f06f0282faddc97747148abc5",
  "r_code_sha256": {
   "bank_stress.R": "bfd2f92d22339d7ac683db9b66fc9e4cf27eb3eb9411e7b00ca73b7be9586b63",
   "central_bank.R": "043b1f9a36c68cde8df91b9a79f5a55519b2d693e73a04b9d3fa0c5dcb149d85",
@@ -10,6 +10,8 @@
   "districts.R": "1b34b8476185eaaaa48a157bf67a49641e31e9bb1a603a768b639587bf7b283e",
   "farm_credit.R": "730c377748a2214d8578a8ee2358290be6519f52c0f06b0997edc4fb51e0fadf",
   "guide_data.R": "2220182755c641f40ed1877a946075b97dec1878ba1d4b7b213879e27fe6c331",
+  "market_areas.R": "475c1113e2246d7046abc0bb46b9dae9a774c82d6fd47ae5f5aa404ba8035adb",
+  "networks.R": "f6aa4d5888c52939096197f80eb375a4af608df87deb739c0868eeb9b5654515",
   "note_issue.R": "da64d630f67915bc753e55e6134658cd32020f745054296d322721add7fbe755",
   "ownership.R": "412e1a20d345d53a3a1164ab04b2fdfee8743aa96dee8a2f03acadf825f7ee25",
   "regulation.R": "e33a906ed7bc58b7896925699282ce3684a3f52c2024a76b3e8c872296feb59c",

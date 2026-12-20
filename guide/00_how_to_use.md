@@ -82,8 +82,8 @@ Pair each module with the chapters on its topic:
 | 7. Who Should Supply the Money? | money growth and inflation; government finance |
 | 8. Central and Regional Decisions | the structure of the central bank; fiscal federalism |
 | 9. Seasonal Credit and the Farm | interest rates and credit markets; agriculture |
-| 10. Location and Market Areas | regional and urban economics |
-| 11. Networks and Correspondent Ties | network effects; banking |
+| 10. Location and Market Areas | regional and urban economics; voting rules and public choice |
+| 11. Networks and Correspondent Ties | network effects and path dependence; banking |
 | 12. A Central Bank's Balance Sheet | the central bank's balance sheet and its tools |
 | 13. Monetary Policy, Then and Now | monetary policy; rules and discretion |
 
@@ -133,8 +133,8 @@ record.
 
 ## This draft
 
-Version {{guide.version}}. Modules 0 to 9 are drafted, and every
+Version {{guide.version}}. Modules 0 to 11 are drafted, and every
 quotation in them has been read on the page it comes from. The page on
 schools of thought is drafted; each summary is still to be checked
-against the works it cites. Modules 10 to 13 follow the plan at the end
+against the works it cites. Modules 12 and 13 follow the plan at the end
 of the guide.

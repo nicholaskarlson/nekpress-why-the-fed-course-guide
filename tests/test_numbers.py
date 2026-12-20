@@ -5,6 +5,8 @@ import central_bank
 import clearing
 import districts
 import farm_credit
+import market_areas
+import networks
 import note_issue
 import ownership
 import regulation
@@ -56,7 +58,7 @@ def test_illiquid_before_insolvent_at_small_discounts():
 
 def test_no_duplicate_keys():
     numbers = all_numbers()
-    assert {k.split(".")[0] for k in numbers} == {"m0", "m1", "m2", "m3", "m4", "m5", "m6", "m7", "m8", "m9"}
+    assert {k.split(".")[0] for k in numbers} == {f"m{i}" for i in range(12)}
 
 
 def test_module0_sensitivity():
@@ -163,3 +165,40 @@ def test_module9_rules_paired_spreads_and_season():
     assert n["m9.sc_peak_month"] == "September" and n["m9.sc_dec16"] == "12"
     index = farm_credit.seasonal_index()
     assert abs(sum(index) / 12 - 100) < 1e-9
+
+
+def test_module10_two_rules_and_the_edges():
+    n = market_areas.numbers()
+    # The committee's 167 and 128 (S. Doc. 485, p. 349), and the book's points count.
+    assert (n["m10.richmond_first"], n["m10.baltimore_first"]) == ("167", "128")
+    assert (n["m10.richmond_points"], n["m10.baltimore_points"]) == ("648", "707")
+    assert n["m10.first_matches_table"] == "yes" and n["m10.gap_candidates"] == "0"
+    assert (n["m10.gap_total"], n["m10.gap_pittsburgh"], n["m10.gap_new_york"]) == ("8", "7", "1")
+    assert int(n["m10.baltimore_points_worst"]) > int(n["m10.richmond_points"])
+    # At the crossing weight the two first-and-second counts are equal.
+    r1, r2, b1, b2 = 167, 61, 128, 119
+    w = (r1 - b1) / (b2 - r2)
+    assert abs((r1 + w * r2) - (b1 + w * b2)) < 1e-9
+    assert (n["m10.outside_richmond"], n["m10.outside_baltimore"]) == ("71", "22")  # Decision, p. 24
+    assert n["m10.statement_gap"] == "10" and n["m10.loans_ratio"] == "4.86"
+
+
+def test_module10_edge_moves_half_the_head_office_premium():
+    for h in (0.0, 0.5, 1.0, 2.0):
+        x = market_areas.edge(h)
+        # At the edge a bank's cost is the same either way.
+        assert abs((market_areas.LINE_HOURS - x) - h - x) < 1e-12
+        assert abs(market_areas.edge(0.0) - x - h / 2) < 1e-12
+
+
+def test_module11_lock_in_and_the_committee_summaries():
+    n = networks.numbers()
+    assert (n["m11.b0_late"], n["m11.b5_late"], n["m11.b10_early"]) == ("100", "100", "103")
+    assert networks.arrivals(0.066) == (3, 100) and networks.arrivals(0.067) == (103, 0)
+    assert (n["m11.d9_total"], n["m11.d9_minneapolis"], n["m11.d9_twin"]) == ("645", "365", "500")
+    assert (n["m11.d9_minneapolis_pct"], n["m11.d9_twin_pct"]) == ("56.6", "77.5")  # the book: 57 and 78
+    assert n["m11.accounts_total"] == "3,329" and n["m11.d9_scattered"] == "27"
+    assert n["m11.sd_all_but"] == "91" and n["m11.mt_twin"] == "48"
+    assert float(n["m11.rho_shares"]) < float(n["m11.rho_counts"]) <= 1
+    assert networks.spearman([1, 2, 3], [1, 2, 3]) == 1 and networks.spearman([1, 2, 3], [3, 2, 1]) == -1
+
