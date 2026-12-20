@@ -58,6 +58,8 @@ column <- sum(dec4_banks)
 out["m12.dec4_printed"] <- commas(num(d4, "reserve_deposits"))
 out["m12.dec4_column"] <- commas(column)
 out["m12.dec4_gap"] <- commas(num(d4, "reserve_deposits") - column)
+out["m12.dec4_gap_m"] <- sprintf("%.0f", (num(d4, "reserve_deposits") - column) / 1000)
+for (bank in names(dec4_banks)) out[paste0("m12.dec4_", bank)] <- commas(dec4_banks[[bank]])
 fixed <- column + num(d4, "notes") + num(d4, "capital")
 out["m12.dec4_fixed_balances"] <- if (fixed == num(d4, "total_liabilities")) "yes" else "no"
 for (pair in list(c("nov20", "1"), c("dec31", as.character(nw)))) {

@@ -54,10 +54,12 @@ rule ties the notes to trade *at whatever prices happen to rule*.
 
 ::: further
 **Going further: the missing anchor.** Write the equation of exchange as
-*MV* = *PT*: notes times how often they are spent equal the price level
-times the volume of trade. The real bills rule sets *M* in proportion to
+*MV* = *PT*. Here *M* is the stock of notes, in dollars; *V* is how many
+times a year each dollar is spent; *P* is the price level, an index; and
+*T* is the volume of trade, in goods a year. As written it is an
+identity: spending, counted two ways. The real bills rule sets *M* in proportion to
 the value of the bills, which is proportional to *PT*. Put that into
-the equation and *P* cancels: the equation no longer says which price
+the equation, with *V* taken as steady, and *P* cancels: the equation no longer says which price
 level will rule. The rule settles how many notes go with a given level
 of prices; it cannot settle the level itself. Something else must: a gold reserve, a fixed quantity, or the
 judgment of the people who decide. That is the critics' point, and the
@@ -90,17 +92,20 @@ Programs: `code/python/note_issue.py` and `code/r/note_issue.R`.
 
 **The idea: shocks that last and shocks that fade.** Some quantities,
 knocked off course, drift back toward a level; statisticians call that
-*mean reversion*. Others stay wherever the last knock left them; a
-series made of such knocks is a *random walk*. Which kind a series is
-changes everything about how to read it. A toy model shows that the
+*mean reversion*. Others keep every knock they are given: each shock is
+*permanent*. A series of that second kind, fed a stream of random
+shocks, is a *random walk*. Which kind a series is changes everything
+about how to read it. A toy model shows that the
 choice of note rule decides which kind of series the price level
 becomes.
 
-In the model, trade is the same 100 units every period, and prices move
-each period halfway toward the notes per unit of trade. Two shocks from
-outside banking, a poor harvest say, push prices up 10 per cent in
-periods 1 and 6. Under a real bills rule the notes follow the value of
-trade; under the other rule the stock of notes stays fixed.
+The model has three assumptions, each stated apart. *Trade:* the same
+100 units every period. *How prices move:* each period, halfway toward
+the notes per unit of trade. *Shocks:* two shocks from outside banking,
+a poor harvest say, push prices up 10 per cent in periods 1 and 6, and
+there are no others. Then one rule for notes or the other: under a real
+bills rule the notes follow the value of trade; under the other rule the
+stock of notes stays fixed.
 
 | Period | 0 | 1 | 2 | 5 | 6 | 10 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -108,8 +113,10 @@ trade; under the other rule the stock of notes stays fixed.
 | Fixed stock of notes | 1.000 | {{m7.fx_p1}} | {{m7.fx_p2}} | {{m7.fx_p5}} | {{m7.fx_p6}} | {{m7.fx_p10}} |
 
 Under the real bills rule each shock stays, and the two together leave
-prices {{m7.rb_p10}} times where they began: a random walk. With a fixed
-stock of notes, each shock fades by half each period: mean reversion. The
+prices {{m7.rb_p10}} times where they began: the shocks are permanent,
+and fed random shocks instead of two fixed ones, the price level would
+be a random walk. With a fixed stock of notes, each shock fades by half
+each period: mean reversion. The
 model is made up and far simpler than any economy; it shows the logic of
 the critics' argument, not what happened after 1914.
 
@@ -187,16 +194,21 @@ securities were {{m7.h41_securities_pct}} per cent.[^m7c]
   issued their own notes under strict redemption, overissue was rare.
 - **Monetarist.** Neither collateral nor real bills anchors the price
   level; a rule for the quantity of money does. *Prediction:* after the
-  gold link weakened, prices followed the quantity of notes.
+  gold link weakened, prices followed a broad measure of money, notes
+  and bank deposits together, once changes in how fast it was spent are
+  allowed for.
 - **Keynesian.** A note supply that stretches with trade steadies credit
   and output. *Prediction:* the seasonal swing in interest rates shrank
   after 1914 (Module 2).
 - **Austrian.** A note that cannot be turned into gold invites the issue
   of too many. *Prediction:* the dollar's purchasing power fell faster
   after notes stopped being redeemable in gold.
-- **Public choice.** A board appointed by politicians decides how much
-  money there is. *Prediction:* the note supply grew faster before
-  elections.
+- **Public choice.** Board members are appointed by the President with
+  the Senate's consent and answer to Congress, so those who appoint and
+  oversee them can press them. *Prediction:* the supply of notes and
+  credit grew faster when the President or Congress wanted easier money,
+  for example before elections or while the Treasury borrowed heavily,
+  than at other times.
 - **Modern Monetary Theory.** A government's note is money because taxes
   can be paid with it; section 16 made the notes receivable "for all
   taxes, customs, and other public dues." *Prediction:* the notes stayed
@@ -223,10 +235,11 @@ confirms the meeting itself or Wilson's words. (4) Not simply. The
 capture theory predicts that bankers seek rules that serve them;
 Vanderlip sought one central bank, perhaps owned by the government, run
 by a board he thought would be removed from partisan politics, and
-issuing notes that would be its own obligations, not the government's. A capture theorist might say he wanted a central bank
-safe from voters; another might say he wanted what he said, a board
-removed from partisan politics. The record shows what he asked for, not
-why.
+issuing notes that would be its own obligations, not the government's.
+A capture theorist might say he wanted a board insulated from direct
+electoral control for bankers' sake; another might say he wanted what
+he said, a board removed from partisan politics. The record shows what
+he asked for, not why.
 
 **Chapter 7's review questions.**
 

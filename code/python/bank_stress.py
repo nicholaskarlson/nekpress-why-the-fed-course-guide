@@ -64,6 +64,8 @@ def numbers() -> dict[str, str]:
         k = f"{row['d'] * 100:.0f}"
         out[f"m1.wstar_{k}"] = money(row["w_star"])
         out[f"m1.cap_{k}"] = money(row["cap"])
+        # A one-day run can reach the insolvency point only if the bank can pay that much.
+        out[f"m1.reach_{k}"] = "yes" if row["w_star"] <= row["cap"] else "no"
     # Loss on raising the second $10,000 of the book's $20,000 day, at a 20 per cent discount.
     sold = 10_000 / (1 - 0.20)
     out["m1.sold_20"] = money(sold)

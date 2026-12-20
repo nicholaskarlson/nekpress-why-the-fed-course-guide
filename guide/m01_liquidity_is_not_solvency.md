@@ -39,7 +39,9 @@ from the loans, and a farmer cannot repay before the harvest.
 Suppose Portland will not send the balance, as Oregon's banks said of
 their Eastern balances in October 1907, and the bank must sell loans to
 another lender before they are due. A buyer in a hurry pays less than
-the loans are worth. Call the discount *d*.
+the loans are worth. Call the discount *d*: a 20 per cent discount means
+that a loan worth $100 sells for $80. It is a loss on a hurried sale, not
+a rate of interest.
 
 In the book's example depositors ask for $20,000 in one day. The vault
 covers {{m1.vault}}. At a 20 per cent discount, raising the other
@@ -50,15 +52,18 @@ bank.
 
 The table shows, for each discount, the most the bank can pay in one
 day without Portland, and the withdrawals at which fire-sale losses
-would use up all its equity.
+would use up all its equity. The second figure comes from a formula
+(Going further, below), and at small discounts it is more than the bank
+can pay, or even owes: the last column says whether a one-day run could
+get there.
 
-| Discount on loans sold | Most it can pay in a day | Withdrawals that wipe out its equity |
-| ---: | ---: | ---: |
-| 10% | {{m1.cap_10}} | {{m1.wstar_10}} |
-| 20% | {{m1.cap_20}} | {{m1.wstar_20}} |
-| 30% | {{m1.cap_30}} | {{m1.wstar_30}} |
-| 40% | {{m1.cap_40}} | {{m1.wstar_40}} |
-| 50% | {{m1.cap_50}} | {{m1.wstar_50}} |
+| Discount on loans sold | Most it can pay in a day | Withdrawals that would wipe out its equity | Can a one-day run reach that point? |
+| ---: | ---: | ---: | :---: |
+| 10% | {{m1.cap_10}} | {{m1.wstar_10}} | {{m1.reach_10}} |
+| 20% | {{m1.cap_20}} | {{m1.wstar_20}} | {{m1.reach_20}} |
+| 30% | {{m1.cap_30}} | {{m1.wstar_30}} | {{m1.reach_30}} |
+| 40% | {{m1.cap_40}} | {{m1.wstar_40}} | {{m1.reach_40}} |
+| 50% | {{m1.cap_50}} | {{m1.wstar_50}} | {{m1.reach_50}} |
 
 At small discounts the bank runs out of cash before it runs out of
 equity: it is illiquid but solvent, and time would save it. At 30 per
@@ -165,8 +170,9 @@ that can be set beside the Knickerbocker's.[^m1c]
 
 - On 9 March 2023 the bank lost over ${{m1.svb_outflow_bn}} billion in
   deposits, and its management expected to lose over $100 billion more
-  the next day. The report puts the outflow at roughly
-  {{m1.svb_share_pct}} per cent of the bank's deposit base.
+  the next day. The report puts the two together, the withdrawals made
+  and those expected, at roughly {{m1.svb_share_pct}} per cent of the
+  bank's deposit base.
 - For comparison, the report cites estimates that Wachovia's failure in
   2008 included about $10 billion of outflows over 8 days, and
   Washington Mutual's $19 billion over 16 days.
@@ -180,10 +186,14 @@ that can be set beside the Knickerbocker's.[^m1c]
 
 Questions:
 
-1. The Knickerbocker lost {{m1.knick_share_pct}} per cent of its
-   deposits in three hours; Silicon Valley Bank faced an outflow of
-   roughly {{m1.svb_share_pct}} per cent within two days. What changed
-   between 1907 and 2023 that could make a run faster?
+1. The Knickerbocker paid out {{m1.knick_share_pct}} per cent of its
+   deposits in three hours. Silicon Valley Bank paid out over
+   ${{m1.svb_outflow_bn}} billion in one day, and its management expected
+   requests for over $100 billion more the next morning; the report's
+   {{m1.svb_share_pct}} per cent adds the withdrawals made to those
+   expected. Compare actual with actual: what would you need to know to
+   set the bank's one real day beside the Knickerbocker's three hours?
+   What changed between 1907 and 2023 that could make a run faster?
 2. Bagehot's rule needs good security that a lender can take quickly.
    What does the report's finding about the discount window suggest
    about how a rule written in 1873 works in practice?
@@ -193,9 +203,11 @@ Questions:
 
 ## How each school reads it
 
-- **Public backstop.** The Knickerbocker was the classic run, and no
-  lender stood ready. *Prediction:* where a lender of last resort acts
-  early, runs on sound institutions stop within days.
+- **Public backstop.** The Knickerbocker looks like a run on a company
+  that was illiquid and, by Sprague's later account, probably not
+  insolvent, and no lender stood ready. *Prediction:* where a lender of
+  last resort acts early, runs on institutions that later prove solvent
+  stop within days.
 - **Free banking and private order.** New York's clearinghouse, a
   private body, lent to its members in 1907 (Chapter 3). Sprague judged
   that had the Knickerbocker "been a bank and a member of the clearing
@@ -208,8 +220,11 @@ Questions:
 - **Keynesian.** The run cut lending and spending far from New York.
   *Prediction:* business activity fell where credit was cut, even where
   no bank failed.
-- **Austrian.** A boom in credit came before the panic. *Prediction:*
-  the institutions that failed had grown fastest in the boom.
+- **Austrian.** Credit grew faster than saving before the panic, and
+  the trust companies funded long and risky assets with deposits payable
+  on demand. *Prediction:* the institutions that failed held more assets
+  tied to the boom, such as loans against speculative securities, and
+  less cash, than those that survived; growth alone does not test it.
 - **Public choice.** The remedies of 1907 were chosen by the people with
   most at stake. *Prediction:* the institutions saved were the ones
   closest to the decision makers.

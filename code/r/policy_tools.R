@@ -16,6 +16,7 @@ policy <- load_data(root, "m13_policy_2026.csv")
 
 PERIOD <- 8
 STRENGTH <- 0.5
+WORKED_LAG <- 2L
 LAGS <- 0:4
 QUARTERS <- 400
 
@@ -67,6 +68,15 @@ out["m13.inflation_goal"] <- sprintf("%.0f", policy[["inflation_goal"]])
 out["m13.period"] <- sprintf("%d", PERIOD)
 out["m13.cycles"] <- sprintf("%d", QUARTERS %/% PERIOD)
 out["m13.strength"] <- sprintf("%.1f", STRENGTH)
+w <- 2 * pi / PERIOD
+out["m13.worked_lag"] <- sprintf("%d", WORKED_LAG)
+for (t in 0:(PERIOD - 1)) {
+  cyc <- sin(w * t)
+  eff <- -STRENGTH * sin(w * (t - WORKED_LAG))
+  out[paste0("m13.q", t, "_cycle")] <- sprintf("%.2f", round(cyc, 10) + 0)
+  out[paste0("m13.q", t, "_effect")] <- sprintf("%.2f", round(eff, 10) + 0)
+  out[paste0("m13.q", t, "_output")] <- sprintf("%.2f", round(cyc + eff, 10) + 0)
+}
 for (lag in LAGS) {
   out[paste0("m13.amp_lag", lag)] <- sprintf("%.2f", amplitude(lag))
   s <- simulate(lag)

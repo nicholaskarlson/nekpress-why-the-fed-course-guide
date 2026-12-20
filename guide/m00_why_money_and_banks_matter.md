@@ -57,7 +57,19 @@ early. Waiting pays, so the patient wait.
 **When enough people fear a run.** Suppose a depositor who could wait
 expects many others to withdraw early. Every early withdrawal beyond the
 cash forces the bank to cut the project short and lose part of its
-value. Once more than {{m0.fstar_pct}} per cent of depositors are
+value. Take two cases. If 40 or 45 per cent of depositors are expected
+to withdraw early:
+
+| Expected to withdraw early | 40 per cent | 45 per cent |
+| ------------------------------------ | ----------: | ----------: |
+| Paid out in period 1, at ${{m0.r1}} each | ${{m0.case40_paid}} | ${{m0.case45_paid}} |
+| Project cut short to raise what the cash does not cover | ${{m0.case40_cut}} | ${{m0.case45_cut}} |
+| Project left to pay those who wait | ${{m0.case40_left}} | ${{m0.case45_left}} |
+| Each depositor who waits receives | ${{m0.case40_waiter}} | ${{m0.case45_waiter}} |
+
+At 40 per cent, waiting still pays a little more than the ${{m0.r1}} on
+offer today; at 45 per cent it pays less. Between them lies the
+threshold: once more than {{m0.fstar_pct}} per cent of depositors are
 expected to withdraw early, the patient depositor gets more by
 withdrawing at once than by waiting. So everyone runs.
 
@@ -77,8 +89,9 @@ also removes the reason to run, and it does not need to know that
 number. Each remedy has a cost. Suspension leaves some people without
 cash when they need it; a guarantee can let banks take risks they would
 not take if their depositors were watching. Diamond and Dybvig worked
-out this comparison in general; the 1907 chapters show both remedies in
-use.
+out this comparison in general. The 1907 chapters show the first remedy
+in use, when banks restricted payments (Chapters 1 and 3); the second is
+the model's alternative.
 
 ::: further
 **Going further: the run threshold.** Write *N* for the number of
@@ -146,9 +159,10 @@ for five values of *L*:
 | $0.80 | {{m0.fstar_L80}} |
 | $0.90 | {{m0.fstar_L90}} |
 
-The cheaper a fire sale, the more depositors must expect a run before it
-pays to join one. Nothing in the model sets *L*; markets do, and in a
-panic they set it low.
+The less a fire sale loses, the more depositors must expect a run
+before it pays to join one; the more it loses, the easier a run is to
+start. Nothing in the model sets *L*; markets do, and in a panic they
+set it low.
 
 **The code.** The programs find the threshold by bisection: try a share
 halfway between two bounds, keep the half where the answer lies, and
@@ -206,9 +220,11 @@ looks at one bank of 2023 beside the Knickerbocker of 1907.
 The same run, read by each school. Each reading is a claim the records
 could test.
 
-- **Public backstop.** The run in the model is the whole story: a sound
-  bank fell because of fear, so a guarantee or a lender of last resort
-  is needed. *Prediction:* runs are rarer where depositors are insured.
+- **Public backstop.** The model shows a way a sound bank can fall to
+  fear alone, and a guarantee or a lender of last resort removes that
+  way. Whether a given panic happened like that is for the records to
+  show. *Prediction:* runs on banks that later proved solvent are rarer
+  where depositors are insured.
 - **Free banking and private order.** Contracts and clearinghouses can
   stop runs; suspension clauses are private remedies. *Prediction:*
   where the law allows such private remedies, runs end sooner.
@@ -226,9 +242,12 @@ could test.
   survive, and officials answer to their own incentives. *Prediction:*
   rescues favor banks with political weight.
 - **Modern Monetary Theory.** A government that issues its own currency
-  can always make deposits good in that currency; the limit is
-  inflation. *Prediction:* guarantees paid in new money raise prices
-  only when the economy is already at capacity.
+  can always make deposits good in that currency; the limit is real
+  resources and inflation, and prices can rise where particular goods or
+  skills run short before the whole economy is fully employed.
+  *Prediction:* the price effect of a guarantee paid in new money
+  depends on how much of the economy's capacity is in use, sector by
+  sector, not on the sum guaranteed.
 
 **Exercise.** Choose two of these that disagree. Name one record, from
 the book or from public data, that could show which prediction held.

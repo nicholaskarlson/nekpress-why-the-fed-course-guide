@@ -41,6 +41,14 @@ another. Give the second aim a weight, written $\lambda$ (lambda), against a
 weight of 1 on the first. The rate that balances them moves each
 proposal part of the way toward the common level.
 
+Work one case before the general rule. A district proposes 5 per cent
+when the common level is 6: its proposal is 1 point below. With equal
+weight on the two aims ($\lambda = 1$), the center splits the
+difference and keeps half of that point, so the rate becomes
+{{m8.pull1_low}}. With three times the weight on keeping districts
+alike ($\lambda = 3$), it keeps a quarter of the point, and the rate
+becomes {{m8.pull3_low}}.
+
 In November 1914 the Reserve Banks proposed rates from 5 to 7 per cent
 for 90-day paper, and the Board fixed rates from 5½ to 6½.[^m8b] Take
 the common level as 6 per cent, the middle of the proposals:
@@ -107,6 +115,45 @@ share; and its inverse, the *effective number* of banks, which says how
 many equal banks would give the same index. Twelve equal banks would
 each hold {{m8.equal_share_pct}} per cent, for an index of
 {{m8.equal_hhi}} and an effective number of 12.
+
+Every figure the measures below use is in this table, so each can be
+redone by hand:[^m8t]
+
+Discount rates, per cent a year:
+
+| Reserve Bank | 90 days, 16 Nov. 1914 | 90 days, 1 Jan. 1915 | Farm paper, 1 Jan. 1915 |
+| ---------------- | ---------: | ---------: | ---------: |
+| Boston | {{m8.t_boston_r90_nov16}} | {{m8.t_boston_r90_jan1}} | {{m8.t_boston_farm_jan1}} |
+| New York | {{m8.t_new_york_r90_nov16}} | {{m8.t_new_york_r90_jan1}} | {{m8.t_new_york_farm_jan1}} |
+| Philadelphia | {{m8.t_philadelphia_r90_nov16}} | {{m8.t_philadelphia_r90_jan1}} | {{m8.t_philadelphia_farm_jan1}} |
+| Cleveland | {{m8.t_cleveland_r90_nov16}} | {{m8.t_cleveland_r90_jan1}} | {{m8.t_cleveland_farm_jan1}} |
+| Richmond | {{m8.t_richmond_r90_nov16}} | {{m8.t_richmond_r90_jan1}} | {{m8.t_richmond_farm_jan1}} |
+| Atlanta | {{m8.t_atlanta_r90_nov16}} | {{m8.t_atlanta_r90_jan1}} | {{m8.t_atlanta_farm_jan1}} |
+| Chicago | {{m8.t_chicago_r90_nov16}} | {{m8.t_chicago_r90_jan1}} | {{m8.t_chicago_farm_jan1}} |
+| St. Louis | {{m8.t_st_louis_r90_nov16}} | {{m8.t_st_louis_r90_jan1}} | {{m8.t_st_louis_farm_jan1}} |
+| Minneapolis | {{m8.t_minneapolis_r90_nov16}} | {{m8.t_minneapolis_r90_jan1}} | {{m8.t_minneapolis_farm_jan1}} |
+| Kansas City | {{m8.t_kansas_city_r90_nov16}} | {{m8.t_kansas_city_r90_jan1}} | {{m8.t_kansas_city_farm_jan1}} |
+| Dallas | {{m8.t_dallas_r90_nov16}} | {{m8.t_dallas_r90_jan1}} | {{m8.t_dallas_farm_jan1}} |
+| San Francisco | {{m8.t_san_francisco_r90_nov16}} | {{m8.t_san_francisco_r90_jan1}} | {{m8.t_san_francisco_farm_jan1}} |
+
+Size: the 1914 figures are for 31 December 1914, in thousands of
+dollars; the 2026 figures are for 16 December 2026, in millions of
+dollars.
+
+| Reserve Bank | Resources, 1914 | Capital paid in, 1914 | Assets, 2026 | Capital paid in, 2026 |
+| ---------------- | ---------: | ---------: | ---------: | ---------: |
+| Boston | {{m8.t_boston_resources_1914}} | {{m8.t_boston_capital_1914}} | {{m8.t_boston_assets_2026}} | {{m8.t_boston_capital_2026}} |
+| New York | {{m8.t_new_york_resources_1914}} | {{m8.t_new_york_capital_1914}} | {{m8.t_new_york_assets_2026}} | {{m8.t_new_york_capital_2026}} |
+| Philadelphia | {{m8.t_philadelphia_resources_1914}} | {{m8.t_philadelphia_capital_1914}} | {{m8.t_philadelphia_assets_2026}} | {{m8.t_philadelphia_capital_2026}} |
+| Cleveland | {{m8.t_cleveland_resources_1914}} | {{m8.t_cleveland_capital_1914}} | {{m8.t_cleveland_assets_2026}} | {{m8.t_cleveland_capital_2026}} |
+| Richmond | {{m8.t_richmond_resources_1914}} | {{m8.t_richmond_capital_1914}} | {{m8.t_richmond_assets_2026}} | {{m8.t_richmond_capital_2026}} |
+| Atlanta | {{m8.t_atlanta_resources_1914}} | {{m8.t_atlanta_capital_1914}} | {{m8.t_atlanta_assets_2026}} | {{m8.t_atlanta_capital_2026}} |
+| Chicago | {{m8.t_chicago_resources_1914}} | {{m8.t_chicago_capital_1914}} | {{m8.t_chicago_assets_2026}} | {{m8.t_chicago_capital_2026}} |
+| St. Louis | {{m8.t_st_louis_resources_1914}} | {{m8.t_st_louis_capital_1914}} | {{m8.t_st_louis_assets_2026}} | {{m8.t_st_louis_capital_2026}} |
+| Minneapolis | {{m8.t_minneapolis_resources_1914}} | {{m8.t_minneapolis_capital_1914}} | {{m8.t_minneapolis_assets_2026}} | {{m8.t_minneapolis_capital_2026}} |
+| Kansas City | {{m8.t_kansas_city_resources_1914}} | {{m8.t_kansas_city_capital_1914}} | {{m8.t_kansas_city_assets_2026}} | {{m8.t_kansas_city_capital_2026}} |
+| Dallas | {{m8.t_dallas_resources_1914}} | {{m8.t_dallas_capital_1914}} | {{m8.t_dallas_assets_2026}} | {{m8.t_dallas_capital_2026}} |
+| San Francisco | {{m8.t_san_francisco_resources_1914}} | {{m8.t_san_francisco_capital_1914}} | {{m8.t_san_francisco_assets_2026}} | {{m8.t_san_francisco_capital_2026}} |
 
 **The rates, six weeks.** The Board's report prints every change in each
 Reserve Bank's discount rates from the opening on 16 November 1914 to 1
@@ -216,9 +263,12 @@ New York.[^m8l]
   crises, the Board overruled district rates or moved funds between
   Reserve Banks.
 - **Free banking and private order.** Decisions near the facts use
-  knowledge a center lacks. *Prediction:* districts whose rates differed
-  from the rest set them to fit local conditions, higher where the
-  autumn demand for credit was greater.
+  knowledge a center lacks, and competing banks with branches would
+  price credit to local conditions without any districts or
+  administered rates at all. *Prediction:* where district rates
+  differed, the differences followed the local market rates that
+  competing banks set, and a single rate would have been out of line
+  with them in some districts.
 - **Monetarist.** What matters is the quantity of money for the whole
   country, and twelve rates can pull against one another. *Prediction:*
   the growth of money was steadier once rate decisions moved to one
@@ -316,6 +366,11 @@ concentration among firms, any textbook of industrial organization.
   p. 117. *Federal Reserve Act*, § 10, 38 Stat. 260.
 [^m8e]: House Report No. 69, "Minority Views" submitted by Mr.
   Lindbergh, printed p. 141.
+[^m8t]: *First Annual Report*, Exhibit M, tables No. 3 and No. 4, printed
+  p. 203 (the rates); Exhibit K, printed pp. 196–197 (1914, thousands of
+  dollars); H.4.1, release of 17 December 2026, table 6 (2026, millions
+  of dollars). The repository's files `data/m08_discount_rates_1914.csv`
+  and `data/m08_reserve_banks.csv` hold the same figures.
 [^m8f]: *First Annual Report*, Exhibit M, "Changes in discount rates of
   each of the Federal reserve banks and dates when made effective from
   Nov. 16, 1914, to Jan. 1, 1915," table No. 3, printed p. 203. The

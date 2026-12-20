@@ -17,11 +17,11 @@ banks <- load_rows(root, "m08_reserve_banks.csv")
 
 STATES <- c("montana", "north_dakota", "south_dakota", "minnesota", "wisconsin_n", "michigan_n")
 TWIN <- c("minneapolis", "st_paul", "twin_cities")
-EARLY_VALUE <- 1.0
-LATE_VALUE <- 1.2
+EARLY_VALUE <- 100L  # in hundredths, so a tie is exactly a tie; a tie goes to the older hub
+LATE_VALUE <- 120L
 EARLY_LEAD <- 3
 NEW_BANKS <- 100
-BETAS <- c(0.0, 0.05, 0.10)
+BETAS <- c(0L, 5L, 10L)
 
 arrivals <- function(beta) {
   early <- EARLY_LEAD
@@ -33,9 +33,9 @@ arrivals <- function(beta) {
 }
 
 # The smallest head start with which the first new bank joins the early hub.
-lead_needed <- function(beta) {
+lead_needed <- function(beta, strict = FALSE) {
   n <- 0L
-  while (EARLY_VALUE + beta * n < LATE_VALUE) n <- n + 1L
+  while (EARLY_VALUE + beta * n < LATE_VALUE || (strict && EARLY_VALUE + beta * n == LATE_VALUE)) n <- n + 1L
   n
 }
 
@@ -56,16 +56,17 @@ lad <- function(key, col) as.integer(ladder[ladder$key == key, col])
 out <- c()
 for (beta in BETAS) {
   a <- arrivals(beta)
-  tag <- sprintf("%.0f", beta * 100)
+  tag <- sprintf("%d", beta)
   out[paste0("m11.b", tag, "_early")] <- sprintf("%d", a[1])
   out[paste0("m11.b", tag, "_late")] <- sprintf("%d", a[2])
 }
-out["m11.lock_in_beta"] <- sprintf("%.3f", (LATE_VALUE - EARLY_VALUE) / EARLY_LEAD)
-out["m11.early_value"] <- sprintf("%.1f", EARLY_VALUE)
-out["m11.late_value"] <- sprintf("%.1f", LATE_VALUE)
-out["m11.beta_b5"] <- sprintf("%.2f", BETAS[2])
-out["m11.beta_b10"] <- sprintf("%.2f", BETAS[3])
+out["m11.lock_in_beta"] <- sprintf("%.3f", (LATE_VALUE - EARLY_VALUE) / EARLY_LEAD / 100)
+out["m11.early_value"] <- sprintf("%.1f", EARLY_VALUE / 100)
+out["m11.late_value"] <- sprintf("%.1f", LATE_VALUE / 100)
+out["m11.beta_b5"] <- sprintf("%.2f", BETAS[2] / 100)
+out["m11.beta_b10"] <- sprintf("%.2f", BETAS[3] / 100)
 out["m11.lead_needed_b5"] <- sprintf("%d", lead_needed(BETAS[2]))
+out["m11.lead_strict_b5"] <- sprintf("%d", lead_needed(BETAS[2], strict = TRUE))
 out["m11.new_banks"] <- sprintf("%d", NEW_BANKS)
 out["m11.early_lead"] <- sprintf("%d", EARLY_LEAD)
 

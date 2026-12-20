@@ -57,6 +57,28 @@ quarters after the swing it answers. Running the model forward:
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Size of the swings with policy | {{m13.amp_lag0}} | {{m13.amp_lag1}} | {{m13.amp_lag2}} | {{m13.amp_lag3}} | {{m13.amp_lag4}} |
 
+To see how a lag turns help into harm, follow one cycle quarter by
+quarter with a lag of {{m13.worked_lag}}. Each quarter, the policy's
+effect is minus {{m13.strength}} times the swing {{m13.worked_lag}}
+quarters earlier (the cycle ran before quarter 0 too), and output is the
+cycle plus that effect:
+
+| Quarter | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| ------------------------ | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: |
+| Cycle without policy | {{m13.q0_cycle}} | {{m13.q1_cycle}} | {{m13.q2_cycle}} | {{m13.q3_cycle}} | {{m13.q4_cycle}} | {{m13.q5_cycle}} | {{m13.q6_cycle}} | {{m13.q7_cycle}} |
+| Policy's effect | {{m13.q0_effect}} | {{m13.q1_effect}} | {{m13.q2_effect}} | {{m13.q3_effect}} | {{m13.q4_effect}} | {{m13.q5_effect}} | {{m13.q6_effect}} | {{m13.q7_effect}} |
+| Output with policy | {{m13.q0_output}} | {{m13.q1_output}} | {{m13.q2_output}} | {{m13.q3_output}} | {{m13.q4_output}} | {{m13.q5_output}} | {{m13.q6_output}} | {{m13.q7_output}} |
+
+In quarter 1 the economy is already rising, but the policy is still
+answering the fall of two quarters before, so it pushes output up
+further: {{m13.q1_output}} against {{m13.q1_cycle}} without policy. In
+quarter 3 it leans against the rise just as the rise is fading. The
+quarters sample the cycle; between them the swings reach
+{{m13.amp_lag2}}, the figure in the table above. Over the whole cycle
+the policy's effect is as often with the cycle as against it (their
+correlation is {{m13.rho_lag2}}; see Work the numbers), so it adds swings
+of its own and takes none away.
+
 Acting at once halves the swings. Acting half a cycle late, the policy
 pushes in the same direction as the cycle and makes the swings half as
 large again. The break-even lag, at which leaning neither helps nor
@@ -67,9 +89,13 @@ means to calm.
 
 The model does not settle the dispute. It says what the dispute is
 about: how long the lags are, how steady, and how well a central bank
-can read the present. The "steady the economy" school holds that the
-lags are short enough and the reading good enough; the "follow a rule"
-school holds that they are not.
+can read the present. Those who favor active policy hold that the
+lags can be shortened and the reading improved: policy can act on
+forecasts rather than on the swing already seen, and automatic
+stabilizers, such as taxes that fall and benefits that rise in a
+slump, respond within the quarter without any decision. Those who favor
+a rule hold that forecasts are too poor, and the lags too long and too
+variable, for judgment to beat a steady rule on average.
 
 ::: further
 **Going further: the variance of a sum.** Let *x* be output's swing
@@ -217,30 +243,35 @@ with its mandate.[^m13k]
 
 ## How each school reads it
 
-The epilogue's box gives five positions. Set beside the schools page,
-they are:
+The epilogue's box gives five positions. Here they are in the box's
+order, each set beside the schools page:
 
-- **Keynesian ("steady the economy").** Spending can fall short of what
-  the economy could produce, and a central bank should lean against
-  slumps and booms with its judgment. *Prediction:* early easing in a
-  downturn shortens it.
-- **Monetarist ("follow a rule").** Judgment acts with long and uncertain
+- **Keynesian.** Spending can fall short of what the economy could
+  produce, and a central bank should lean against slumps and booms with
+  its judgment, acting on forecasts and alongside automatic stabilizers
+  in the budget. *Prediction:* early easing in a downturn shortens it,
+  and more so where forecasts were good.
+- **Monetarist.** Judgment acts with long and uncertain
   lags and is as likely to add to swings as to calm them; money should
   grow at a steady, announced rate. *Prediction:* the worst slumps follow
   large mistakes in the quantity of money.
-- **Austrian ("do less").** Credit created by a central bank beyond what
-  savers provide sets off booms that must end in busts. *Prediction:*
-  easy credit comes before every collapse.
-- **Public choice ("watch who decides").** Officials at a central bank
+- **Austrian.** Credit created by a central bank beyond what savers
+  provide pushes interest rates below the rate that saving alone would
+  set; firms start long-lived projects that saving cannot finish, and
+  the boom must be corrected. *Prediction:* booms that end in busts are
+  preceded by credit growing faster than saving, with the excess going
+  into long-lived investment, and booms financed from saving end without
+  a comparable bust.
+- **Public choice.** Officials at a central bank
   answer to their own incentives and to whoever can reward or punish
   them, so the rules that govern the bank matter as much as its theory.
   *Prediction:* policy bends toward whoever holds power over the bank.
-- **Modern Monetary Theory ("fund the public's goals").** A government
-  that issues its own currency is limited by what the economy can
-  produce, not by its taxes, and the central bank should keep borrowing
-  cheap while the government spends toward full employment.
-  *Prediction:* such spending raises prices only once the economy's
-  capacity is in use.
+- **Modern Monetary Theory.** A government that issues its own currency
+  is limited by what the economy can produce, not by its taxes, and the
+  central bank should keep borrowing cheap while the government spends
+  toward full employment. *Prediction:* such spending raises prices
+  first in the sectors whose capacity runs short, and more widely as
+  more of the economy's capacity comes into use.
 
 Two schools of the guide are not in the box, because the epilogue's
 question is how to use the tools, not whether to have them:

@@ -55,6 +55,17 @@ interest, and the banks that hold the certificates earn it. In effect the
 members lend to one another, on the strength of the collateral and of
 their joint promise to accept the paper.
 
+Follow D's certificates from start to finish. *Issue:* D brings
+collateral worth {{m3.collateral}} to the committee and receives
+{{m3.debit}} of certificates. *Settlement:* at the clearing D hands them
+in where it would have paid cash, and they pass to the banks that are
+owed on net, here B and C. *Interest:* while they are out, D pays
+{{m3.interest_month}} a month, which the holders earn. *Cancellation:*
+when D can pay its debt in cash, the certificates are paid off and
+cancelled, and D gets its collateral back. Nothing new is lent to
+anyone outside the association: the certificates only move a settlement
+from today to later.
+
 The 75 per cent is a cushion. The collateral could lose a quarter of its
 market value before the certificates stopped being covered. Chicago's
 clearinghouse issued small checks for public circulation, backed by loan
@@ -189,9 +200,12 @@ securities.[^m3f]
 - **Keynesian.** Pay checks and small certificates kept wages flowing,
   and with them spending. *Prediction:* towns where employers paid in
   such paper saw smaller falls in trade.
-- **Austrian.** Suspending payments let banks put off obligations they
-  could not meet, sparing weak banks along with sound ones.
-  *Prediction:* some banks that suspended in 1907 failed soon after.
+- **Austrian.** A suspension can keep a sound bank from selling good
+  assets into a panic; the danger is a general restriction, agreed for
+  all at once, that also shelters banks whose loans went bad in the
+  boom and hides which is which. *Prediction:* among banks in like
+  condition before October 1907, those that leaned longest on the
+  general restriction and on certificates had larger losses later.
 - **Public choice.** The banks that ran the clearinghouse decided when to
   restrict cash payments, and their own reserves were at stake.
   *Prediction:* the restriction protected member banks more than the

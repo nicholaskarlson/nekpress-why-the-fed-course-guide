@@ -72,6 +72,9 @@ def numbers() -> dict[str, str]:
     out["m12.dec4_printed"] = f"{n(dec4, 'reserve_deposits'):,}"
     out["m12.dec4_column"] = f"{column:,.0f}"
     out["m12.dec4_gap"] = f"{n(dec4, 'reserve_deposits') - column:,.0f}"
+    out["m12.dec4_gap_m"] = f"{(n(dec4, 'reserve_deposits') - column) / 1000:.0f}"
+    for bank, value in DEC4.items():
+        out[f"m12.dec4_{bank}"] = f"{value:,.0f}"
     fixed = column + n(dec4, "notes") + n(dec4, "capital")
     out["m12.dec4_fixed_balances"] = "yes" if fixed == n(dec4, "total_liabilities") else "no"
     first, last = WEEKS[0], WEEKS[-1]

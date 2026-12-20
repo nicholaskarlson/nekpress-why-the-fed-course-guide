@@ -41,8 +41,10 @@ Two hubs compete for new members. Hub A came first and already has
 joining bank. Hub B is the better site, worth {{m11.late_value}} on its
 own, but has no members yet. Each member a hub already has adds $\beta$ to its
 worth. Then {{m11.new_banks}} new banks arrive one at a time, and each
-joins the hub worth more to it on the day it joins (all the numbers are
-made up):
+joins the hub worth more to it on the day it joins; a bank that finds
+the two worth the same joins the older hub (all the numbers are made
+up, and the program counts worth in hundredths so that a tie is exactly
+a tie):
 
 | Worth of each member, $\beta$ | 0 | {{m11.beta_b5}} | {{m11.beta_b10}} |
 | --- | ---: | ---: | ---: |
@@ -162,6 +164,12 @@ the state's ballots takes size out of one side. (Taking it out of the
 other would need the number of national banks in each state, which these
 files do not hold.) The agreement that is left is still strong: where
 more banks kept accounts in Minneapolis, a larger share voted for it.
+That is a statement about states, not about banks. A correlation across
+states cannot say that the banks with accounts in Minneapolis were the
+ones that voted for it; the accounts and the votes could come from
+different banks in the same state. Reading a link between individuals
+from totals for groups is the *ecological fallacy*, and only the
+individual banks' records could rule it out.
 
 The ladder tells the same story within a state. In Minnesota,
 Minneapolis had {{m11.mn_first_mpls_pct}} per cent of the first choices,
@@ -220,7 +228,9 @@ both correlations for the five states of District No. 9. (Answer:
 pair of ranks swapping places moves $\rho$ a long way: a correlation from a
 handful of cases is fragile.) Then, in the model, find the smallest head
 start with which hub A wins at $\beta =$ {{m11.beta_b5}}. (Answer:
-{{m11.lead_needed_b5}} members.)
+{{m11.lead_needed_b5}} members, because at that head start the two hubs
+are worth exactly the same to the first arrival and a tie goes to the
+older hub; {{m11.lead_strict_b5}} for A to be worth strictly more.)
 
 ## Then and now
 
@@ -267,9 +277,13 @@ assets and ranked {{m11.mpls_rank_2026}} (Module 8's file).[^m11m]
   in the first strains after 1914, the Reserve Banks lent most in the
   cities where bankers' balances had been largest.
 - **Free banking and private order.** The correspondent network was the
-  banks' own answer to the cost of moving money, and a map drawn along it
-  used knowledge no committee had. *Prediction:* districts drawn along
-  the ties needed few changes later (the box's first view).
+  banks' own answer to the cost of moving money, and banks kept
+  rearranging it as trade and costs changed; a map drawn along it used
+  knowledge no committee had, but froze that knowledge on the day it was
+  drawn. *Prediction:* after 1914, banks' correspondent ties kept
+  shifting across district lines, and the counties that later asked to
+  change districts were those whose ties had moved (the box's first
+  view, with the free banker's caveat).
 - **Monetarist.** Reserves pyramided on a few hubs made the money stock
   swing when country banks pulled their balances (Module 2).
   *Prediction:* as reserves moved from correspondents to the Reserve

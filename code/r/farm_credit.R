@@ -83,7 +83,10 @@ out["m9.sc_peak_month"] <- MONTHS[peak]
 out["m9.sc_peak_index"] <- sprintf("%.0f", index[peak])
 out["m9.sc_low_month"] <- MONTHS[low]
 out["m9.sc_low_index"] <- sprintf("%.0f", index[low])
-for (m in c(1, 4, 7, 9, 12)) out[paste0("m9.sc_index_", tolower(substr(MONTHS[m], 1, 3)))] <- sprintf("%.0f", index[m])
+for (m in 1:12) out[paste0("m9.sc_index_", tolower(substr(MONTHS[m], 1, 3)))] <- sprintf("%.0f", index[m])
+for (i in seq_len(nrow(ym))) {
+  out[paste0("m9.mm_", ym$year[i], "_", tolower(substr(MONTHS[ym$month[i]], 1, 3)))] <- sprintf("%.2f", ym$mean[i])
+}
 for (y in c(2024, 2025, 2026)) {
   w <- which(year == y)
   top <- w[which.max(value[w])]

@@ -63,6 +63,15 @@ out <- c(
 for (liq in c(0.5, 0.6, 0.7, 0.8, 0.9)) {
   out[paste0("m0.fstar_L", round(liq * 100))] <- sprintf("%.1f", run_threshold(L_ = liq) * 100)
 }
+for (f in c(0.40, 0.45)) {
+  tag <- sprintf("%d", round(f * 100))
+  paid_f <- N * f * R1
+  cut_f <- (paid_f - s$cash) / L
+  out[paste0("m0.case", tag, "_paid")] <- sprintf("%.2f", paid_f)
+  out[paste0("m0.case", tag, "_cut")] <- sprintf("%.2f", cut_f)
+  out[paste0("m0.case", tag, "_left")] <- sprintf("%.2f", s$invested - cut_f)
+  out[paste0("m0.case", tag, "_waiter")] <- sprintf("%.3f", patient_payout(f))
+}
 out["m0.fstar_R130"] <- sprintf("%.1f", run_threshold(R_ = 1.30) * 100)
 out["m0.good_patient_R130"] <- sprintf("%.2f", patient_payout(PI, R_ = 1.30))
 print_numbers(out)

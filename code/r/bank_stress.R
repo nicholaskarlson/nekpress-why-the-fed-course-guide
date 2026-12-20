@@ -34,6 +34,7 @@ for (d in DISCOUNTS) {
   k <- sprintf("%.0f", d * 100)
   out[paste0("m1.wstar_", k)] <- money(insolvency_point(d))
   out[paste0("m1.cap_", k)] <- money(max_payable(d))
+  out[paste0("m1.reach_", k)] <- if (insolvency_point(d) <= max_payable(d)) "yes" else "no"
 }
 sold <- 10000 / (1 - 0.20)
 out["m1.sold_20"] <- money(sold)

@@ -196,7 +196,8 @@ def test_module10_edge_moves_half_the_head_office_premium():
 def test_module11_lock_in_and_the_committee_summaries():
     n = networks.numbers()
     assert (n["m11.b0_late"], n["m11.b5_late"], n["m11.b10_early"]) == ("100", "100", "103")
-    assert networks.arrivals(0.066) == (3, 100) and networks.arrivals(0.067) == (103, 0)
+    assert networks.arrivals(6.6) == (3, 100) and networks.arrivals(6.7) == (103, 0)  # hundredths
+    assert (n["m11.lead_needed_b5"], n["m11.lead_strict_b5"]) == ("4", "5")  # a tie goes to the older hub
     assert (n["m11.d9_total"], n["m11.d9_minneapolis"], n["m11.d9_twin"]) == ("645", "365", "500")
     assert (n["m11.d9_minneapolis_pct"], n["m11.d9_twin_pct"]) == ("56.6", "77.5")  # the book: 57 and 78
     assert n["m11.accounts_total"] == "3,329" and n["m11.d9_scattered"] == "27"
@@ -229,3 +230,36 @@ def test_module13_lag_model_formula_and_simulation_agree():
     n = policy_tools.numbers()
     assert (n["m13.own_share_1914"], n["m13.investments_parts_ok"], n["m13.iorb_inside"]) == ("2.4", "yes", "yes")
 
+
+
+def test_g8_blind_read_additions():
+    """Figures added in G8 so that a reader can redo each step by hand."""
+    n = run_model.numbers()
+    # Below the threshold a waiter still gets more than the promise; above it, less.
+    assert float(n["m0.case40_waiter"]) > 1 > float(n["m0.case45_waiter"])
+    n = bank_stress.numbers()
+    # At 10 and 20 per cent equity the insolvency point is beyond what a one-day run can pay.
+    assert [n[f"m1.reach_{k}"] for k in (10, 20, 30, 40, 50)] == ["no", "no", "yes", "yes", "yes"]
+    n = regulation.numbers()
+    assert (n["m5.law_capture"], n["m5.law_mixed"], n["m5.law_public"]) == ("1", "1", "2")
+    assert (n["m5.law_recoded_capture"], n["m5.law_recoded_public"]) == ("2", "2")
+    n = districts.numbers()
+    assert n["m8.t_boston_r90_nov16"] == "6" and n["m8.t_boston_resources_1914"] == "14,076"
+    # The seasonal index can be rebuilt from the monthly means the guide prints.
+    n = farm_credit.numbers()
+    months = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+    avg = [sum(float(n[f"m9.mm_{y}_{m}"]) for y in (2024, 2025, 2026)) / 3 for m in months]
+    overall = sum(avg) / 12
+    assert [f"{100 * a / overall:.0f}" for a in avg] == [n[f"m9.sc_index_{m}"] for m in months]
+    # The twelve 4 December entries the guide prints add to the column it reports.
+    n = balance_sheet.numbers()
+    banks = [k for k in n if k.startswith("m12.dec4_") and k[9:] in balance_sheet.DEC4]
+    assert len(banks) == 12
+    assert f"{sum(int(n[k].replace(',', '')) for k in banks):,}" == n["m12.dec4_column"]
+    assert n["m12.dec4_gap_m"] == "10"
+    # The worked quarters: output is the cycle plus the policy's effect.
+    n = policy_tools.numbers()
+    for t in range(policy_tools.PERIOD):
+        c, e, o = (float(n[f"m13.q{t}_{part}"]) for part in ("cycle", "effect", "output"))
+        assert abs(c + e - o) <= 0.011
+    assert n["m13.q1_output"] == "1.06"

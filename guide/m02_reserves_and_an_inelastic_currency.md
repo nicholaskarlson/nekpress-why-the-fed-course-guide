@@ -50,15 +50,18 @@ vault.[^m2b] At the legal minimums:
 | of which cash in its own vault (half) | {{m2.rc_cash}} |
 | of which on deposit in New York (half) | {{m2.ny_deposit}} |
 | Cash the New York bank must hold against that deposit (25 per cent) | {{m2.ny_cash}} |
-| Cash anywhere behind the country bank's $15,000 | {{m2.behind_balance}} |
+| Cash in the two city vaults behind the country bank's $15,000 | {{m2.behind_balance}} |
 
 The country bank counts $25,000 of reserve. The cash that stands behind
 it, in its own vault and in the two vaults above it, comes to
 {{m2.cash_total}} at the legal minimums: {{m2.cash_share_pct}} per cent.
 That is what the book's box means when it says the same cash in one New
 York vault can stand behind reserves counted by three banks. Each bank's
-reserve was real money under the law. What the pyramid could not do was
-pay all of them in cash on the same day.
+reserve was real money under the law. The last line of the table is not
+what the country bank could draw: it could ask for its whole $15,000.
+It is the cash that would be on hand in the two city vaults, at the
+legal minimums, if every bank up the chain asked at once. What the
+pyramid could not do was pay all of them in cash on the same day.
 
 ::: further
 **Going further: cash per dollar of balance.** Write *r*~c~ for the
@@ -207,8 +210,8 @@ The same autumn squeeze, read by each school. Each reading is a claim the
 records could test.
 
 - **Public backstop.** The cash a country needs changes with the
-  seasons; only an institution able to issue currency against sound
-  assets can make its supply follow. *Prediction:* the autumn rise in
+  seasons; a lender able to issue currency against sound assets, and to
+  lend it to any bank in the system, can make its supply follow. *Prediction:* the autumn rise in
   interest rates shrank after the Reserve Banks opened in 1914.
 - **Free banking and private order.** The squeeze came from rules: a
   reserve pyramid that pulled cash into a few cities, and bank notes tied
@@ -216,7 +219,9 @@ records could test.
   and notes backed by bank assets had milder autumns.
 - **Monetarist.** The trouble was a quantity of money that could not
   follow the demand for it. *Prediction:* where the quantity of money
-  rose each autumn, the seasonal swing in interest rates disappeared.
+  rose each autumn with the demand for it, the part of the seasonal swing
+  in interest rates that came from scarce cash was smaller; seasonal
+  demand for credit and risk could still move rates.
 - **Keynesian.** A higher interest rate in the autumn cut borrowing for
   trade and investment. *Prediction:* business activity dipped when the
   autumn rate rose most.

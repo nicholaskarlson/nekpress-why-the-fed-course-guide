@@ -85,6 +85,15 @@ def numbers() -> dict[str, str]:
     out["m8.assets_2026_total_tn"] = f"{TOTALS['assets_2026'] / 1e6:.2f}"
     out["m8.equal_share_pct"] = f"{100 / len(BANKS):.1f}"
     out["m8.equal_hhi"] = f"{1 / len(BANKS):.3f}"
+    # The twelve banks' own figures, printed so a reader can redo every measure.
+    rate = {r["key"]: r for r in RATES}
+    for b in BANKS:
+        k = b["key"]
+        out[f"m8.t_{k}_r90_nov16"] = f"{float(rate[k]['r90_nov16']):g}"
+        out[f"m8.t_{k}_r90_jan1"] = f"{float(rate[k]['r90_jan1']):g}"
+        out[f"m8.t_{k}_farm_jan1"] = f"{float(rate[k]['farm_jan1']):g}"
+        for col in ("resources_1914", "capital_1914", "assets_2026", "capital_2026"):
+            out[f"m8.t_{k}_{col}"] = f"{float(b[col]):,.0f}"
     return out
 
 

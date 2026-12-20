@@ -29,8 +29,10 @@ as now. Set beside them what the United States had in 1907:
 | Sets a price for its money | The bank rate, set by its directors each week | No single rate; call money reached 70 per cent a year in October 1907 (Chapter 1) |
 
 The Bank of England did all four from one place. In the United States
-some were done in part, by several bodies, and none of them could act
-for the whole country.[^m4a]
+some were done in part, by several bodies, and no one body did all four.
+Whether doing them from one place is what made the difference is the
+question this module's figures cannot settle alone (Work the
+numbers).[^m4a]
 
 ### A rediscount, priced
 
@@ -86,17 +88,17 @@ needs a wider gap, which is one reason the rate had to stay high to stay
 ## On the records
 
 The Bank of England's printed answer to the commission gives dates and
-figures for the autumn of 1907. Its figures for gold are in thousands of
-pounds, printed with a small m: £31,700m is £31.7 million.[^m4c]
+figures for the autumn of 1907. The table gives its gold in millions of
+pounds.[^m4c]
 
 | Date | Bank rate | Gold (bullion) held | Reserve as a share of deposits |
 | --- | ---: | ---: | ---: |
 | 15 August 1907 | 4½ per cent | | |
-| 31 October | 5½ | £31,700m | 39.9 per cent |
+| 31 October | 5½ | £{{m4.gold_oct31_m}} million | 39.9 per cent |
 | 4 November | 6 | | |
-| 7 November | 7 | £28,700m | 35.2 per cent |
-| 11 December | | £34,100m | 47 per cent |
-| End of January 1908 | 4 (reduced "gradually") | £38,500m | 56.6 per cent |
+| 7 November | 7 | £{{m4.gold_nov07_m}} million | 35.2 per cent |
+| 11 December | | £{{m4.gold_dec11_m}} million | 47 per cent |
+| End of January 1908 | 4 (reduced "gradually") | £{{m4.gold_jan_end_m}} million | 56.6 per cent |
 
 1. What happened to the Bank's gold in the week after its first increase
    of the rate? What happened in the five weeks after 7 November?
@@ -196,7 +198,8 @@ had set on 5 November.[^m4f]
 The same autumn of 1907 in London, read by each school.
 
 - **Public backstop.** One reserve and a lender ready to discount good
-  bills ended the scramble for cash in London. *Prediction:* countries
+  bills are what calmed London, on this reading; the warning about
+  before and after (Work the numbers) applies to it. *Prediction:* countries
   with such a bank had fewer and shorter suspensions of payment (the
   book's Chapter 4 box).
 - **Free banking and private order.** London had other advantages:
@@ -210,8 +213,11 @@ The same autumn of 1907 in London, read by each school.
   borrowing for trade at home. *Prediction:* British trade and output
   slowed in the months after November 1907.
 - **Austrian.** A lender that stands behind the banks lets them lend
-  more freely in the next boom. *Prediction:* credit grew faster in the
-  years after such backing became expected.
+  on easier terms than savers alone would offer, and the cheap credit
+  goes into long projects that cannot all be finished. *Prediction:*
+  after such backing became expected, credit grew faster than saving,
+  and the extra credit went mostly into long-lived investment and
+  assets whose prices later fell.
 - **Public choice.** Concentrating a country's reserve concentrates
   power. *Prediction:* the central bank's choices favored the largest
   banks and cities (the book's Chapter 4 box).
@@ -247,7 +253,7 @@ the accounts of the banks and firms he blamed.
    (the directors), and stood ready to discount good bills for its
    customers or for the market. From 7 November, it said, more gold
    came in than went out, from twenty-four countries; its gold rose from
-   £28,700m on 7 November to £34,100m on 11 December.
+   £{{m4.gold_nov07_m}} million on 7 November to £{{m4.gold_dec11_m}} million on 11 December.
 2. The first defect: "We have no provision for the concentration of the
    cash reserves of the banks" for their use "wherever needed in times
    of trouble." It names the scattering that the Comptroller's figures
@@ -292,7 +298,9 @@ history and on monetary policy.
   <https://fraser.stlouisfed.org/files/docs/historical/nmc/nmc_243_1912.pdf>;
   for the emergency notes, Act of 30 May 1908, § 1, 35 Stat. 546–548.
 [^m4b]: *Interviews*, printed p. 26.
-[^m4c]: *Interviews*, printed p. 27.
+[^m4c]: *Interviews*, printed p. 27. The answer prints its gold figures in
+  thousands of pounds with a small m, so that £31,700m means £31.7
+  million, not £31.7 billion.
 [^m4d]: Bank of England, "Our History," read 18 December 2026,
   <https://www.bankofengland.co.uk/about/history>; *Interviews*, printed
   p. 8.

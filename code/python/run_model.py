@@ -84,6 +84,7 @@ def numbers() -> dict[str, str]:
 
 
 SENSITIVITY_L = (0.5, 0.6, 0.7, 0.8, 0.9)
+CASES = (0.40, 0.45)  # shares expected to withdraw early, for the worked cases
 
 
 def sensitivity() -> dict[str, str]:
@@ -91,6 +92,16 @@ def sensitivity() -> dict[str, str]:
     out = {}
     for liq in SENSITIVITY_L:
         out[f"m0.fstar_L{round(liq * 100)}"] = f"{run_threshold(liq=liq) * 100:.1f}"
+    # Two worked cases for the text: what a patient depositor gets if 40 or 45 per cent run.
+    s = setup()
+    for f in CASES:
+        tag = f"{round(f * 100)}"
+        paid = N * f * R1
+        cut = (paid - s["cash"]) / L
+        out[f"m0.case{tag}_paid"] = f"{paid:.2f}"
+        out[f"m0.case{tag}_cut"] = f"{cut:.2f}"
+        out[f"m0.case{tag}_left"] = f"{s['invested'] - cut:.2f}"
+        out[f"m0.case{tag}_waiter"] = f"{patient_payout(f):.3f}"
     out["m0.fstar_R130"] = f"{run_threshold(r=1.30) * 100:.1f}"
     out["m0.good_patient_R130"] = f"{patient_payout(PI, r=1.30):.2f}"
     return out

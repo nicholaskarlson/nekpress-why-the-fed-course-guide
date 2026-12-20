@@ -31,12 +31,13 @@ its own lender.[^m9a]
 
 ### A crop note
 
-A farmer borrows {{m9.crop_note}} in the spring on a note due in six
-months, when the crop is sold. The bank *discounts* the note: it takes the
-interest off the face in advance. At 6 per cent a year, the rate every
+In the spring a farmer signs a note promising to pay {{m9.crop_note}} in
+six months, when the crop is sold. The bank *discounts* the note: it
+takes the interest off the face in advance, so the farmer receives less
+than {{m9.crop_note}} today and repays the full face later. At 6 per cent a year, the rate every
 Reserve Bank charged for farm paper on 1 January 1915, the interest for
 six months is {{m9.note_discount6}}, and the farmer receives
-{{m9.note_proceeds6}}.
+{{m9.note_proceeds6}} today.
 
 The six-month rule mattered to the farmer's bank. A note's term was
 counted on the day the Reserve Bank discounted it, so ordinary paper
@@ -127,11 +128,27 @@ amount outstanding every Wednesday: {{m9.sc_weeks}} weeks from
 {{m9.sc_first}} to {{m9.sc_last}}.[^m9f] To find the season, average the
 weeks of each month in each year, average each calendar month over the
 years, and divide by the average month. An index of 100 is an ordinary
-month:
+month. The monthly averages, in millions of dollars, and the index they
+give:
 
-| Month | January | April | July | September | December |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Seasonal index | {{m9.sc_index_jan}} | {{m9.sc_index_apr}} | {{m9.sc_index_jul}} | {{m9.sc_index_sep}} | {{m9.sc_index_dec}} |
+| Month | 2024 | 2025 | 2026 | Seasonal index |
+| --- | ---: | ---: | ---: | ---: |
+| January | {{m9.mm_2024_jan}} | {{m9.mm_2025_jan}} | {{m9.mm_2026_jan}} | {{m9.sc_index_jan}} |
+| February | {{m9.mm_2024_feb}} | {{m9.mm_2025_feb}} | {{m9.mm_2026_feb}} | {{m9.sc_index_feb}} |
+| March | {{m9.mm_2024_mar}} | {{m9.mm_2025_mar}} | {{m9.mm_2026_mar}} | {{m9.sc_index_mar}} |
+| April | {{m9.mm_2024_apr}} | {{m9.mm_2025_apr}} | {{m9.mm_2026_apr}} | {{m9.sc_index_apr}} |
+| May | {{m9.mm_2024_may}} | {{m9.mm_2025_may}} | {{m9.mm_2026_may}} | {{m9.sc_index_may}} |
+| June | {{m9.mm_2024_jun}} | {{m9.mm_2025_jun}} | {{m9.mm_2026_jun}} | {{m9.sc_index_jun}} |
+| July | {{m9.mm_2024_jul}} | {{m9.mm_2025_jul}} | {{m9.mm_2026_jul}} | {{m9.sc_index_jul}} |
+| August | {{m9.mm_2024_aug}} | {{m9.mm_2025_aug}} | {{m9.mm_2026_aug}} | {{m9.sc_index_aug}} |
+| September | {{m9.mm_2024_sep}} | {{m9.mm_2025_sep}} | {{m9.mm_2026_sep}} | {{m9.sc_index_sep}} |
+| October | {{m9.mm_2024_oct}} | {{m9.mm_2025_oct}} | {{m9.mm_2026_oct}} | {{m9.sc_index_oct}} |
+| November | {{m9.mm_2024_nov}} | {{m9.mm_2025_nov}} | {{m9.mm_2026_nov}} | {{m9.sc_index_nov}} |
+| December | {{m9.mm_2024_dec}} | {{m9.mm_2025_dec}} | {{m9.mm_2026_dec}} | {{m9.sc_index_dec}} |
+
+The repository's file is a frozen copy of the series as it stood when it
+was read; the live series can be revised, so a later download may differ
+slightly.
 
 Borrowing is lowest in {{m9.sc_low_month}}, with an index of
 {{m9.sc_low_index}}, and highest in {{m9.sc_peak_month}}, at
@@ -205,22 +222,30 @@ below the primary credit rate of {{m9.primary_rate_2026}}.[^m9h]
   can carry funds to the farm belt, as the reserve pyramid once did
   (Module 2). *Prediction:* where branch banking was allowed, farm banks
   used the Reserve Banks' farm paper window less.
-- **Monetarist.** Seasonal lending is harmless if it is repaid within
-  the year. *Prediction:* the seasonal swing in Reserve Bank credit left
-  the growth of money from one year to the next unchanged.
+- **Monetarist.** Seasonal lending that is repaid within the year adds
+  money for a season; whether it matters for prices depends on whether
+  spending and prices move with it within the year, and on whether it
+  changes the growth of money from year to year. *Prediction:* the
+  seasonal swing in Reserve Bank credit left the year-to-year growth of
+  money and prices unchanged, and any rise in prices within the season
+  was reversed when the loans were repaid.
 - **Keynesian.** Credit for planting keeps farm output and work going
   when money is tight. *Prediction:* in years of tight credit, farm
   output fell less where seasonal credit could be had.
 - **Austrian.** Long credit on land, cheap and easy, feeds booms in land
   prices. *Prediction:* land values rose fastest where national banks'
   farm-land loans grew fastest, and later fell hardest there.
-- **Public choice.** Farm-state votes bought the longer terms.
+- **Public choice.** The hypothesis is that senators from farm states
+  traded their support for the bill for longer terms on farm loans.
   *Prediction:* the Senate's changes to the farm sections favored states
-  with many farms and few people (the book's "farm vote" reading).
+  with many farms and few people, and their senators' votes on the bill
+  followed the changes (the book's "farm vote" reading).
 - **Modern Monetary Theory.** Credit that finances real production while
-  workers and land would otherwise sit idle need not raise prices.
-  *Prediction:* the seasonal swings in Reserve Bank credit leave no mark
-  on prices.
+  workers and land would otherwise sit idle need not raise prices in
+  general, though prices of inputs that run short at harvest, such as
+  railway cars or hired labor, can still rise. *Prediction:* during the
+  seasonal peak in Reserve Bank credit, price rises were confined to
+  inputs in short supply.
 
 **Exercise.** The book's box gives two readings of the farm sections,
 "the banker's rule" and "the farm vote." Name one record of 1915 that

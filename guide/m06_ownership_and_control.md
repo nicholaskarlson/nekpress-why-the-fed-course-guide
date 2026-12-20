@@ -164,10 +164,13 @@ dissolved has never been amended.[^m6c]
 - **Public backstop.** The Reserve Banks were public bodies with bank
   shareholders. *Prediction:* when a Reserve Bank and the Board
   disagreed, the Board's decision stood (Chapter 8 tests one case).
-- **Free banking and private order.** The member banks put up the
-  capital, used the services and elected most directors: a cooperative of
-  banks. *Prediction:* Reserve Banks set their terms to suit their
-  members.
+- **Free banking and private order.** National banks had to join or give
+  up their charters, and the new body held public powers, the issue of
+  Federal reserve notes among them. That is not a cooperative the banks
+  chose; it is a public privilege with bank shareholders. The
+  clearinghouses had shown how banks cooperate when they are free to
+  choose (Module 3). *Prediction:* banks free to stay out, the state
+  banks and trust companies, joined slowly (Module 12 counts them).
 - **Monetarist.** Who owned the stock mattered less than the rules for
   the quantity of money. *Prediction:* the earnings rule made little
   difference to how much the Reserve Banks lent.
@@ -180,15 +183,18 @@ dissolved has never been amended.[^m6c]
 - **Public choice.** Directors elected by members serve members.
   *Prediction:* where member-elected directors dominated, discount rates
   were set below what the Board preferred.
-- **Modern Monetary Theory.** The franchise tax made the Reserve Banks'
-  earnings the government's. *Prediction:* the Treasury's receipts from
-  the Reserve Banks moved with interest rates, like any other government
-  revenue tied to them.
+- **Modern Monetary Theory.** For money, the Reserve Banks and the
+  Treasury are parts of one public sector: the franchise tax sent the
+  earnings above a capped dividend to the Treasury, and the notes the
+  Reserve Banks issued were obligations of the United States (Module 7).
+  *Prediction:* in the combined accounts of the Treasury and the Reserve
+  Banks, interest the Treasury pays on securities the Reserve Banks hold
+  comes back to it, less costs and the dividend.
 
-**Exercise.** The free-banking and public-choice readings predict
-nearly the same thing, and the public-backstop reading the opposite.
-Name the record, from Chapter 6's verdict, that would decide between
-them.
+**Exercise.** The public-choice and public-backstop readings predict
+opposite things about who prevailed when member-elected directors and
+the Board disagreed. Name the record, from Chapter 6's verdict, that
+would decide between them.
 
 ## Answers and further reading
 

@@ -28,8 +28,9 @@ governments regulate an industry and whom the rules serve.
   real authority over it.
 - The **capture theory**: the regulated industry has the most at stake
   and knows the most, so it tends to shape the rules in its own favor. It
-  predicts that the industry writes the draft and chooses the people who
-  run the new body.
+  predicts rules that favor the industry, by whatever route: who writes
+  the draft, who lobbies, who is appointed, and how the new body later
+  decides.
 
 Both are positive claims: each predicts what the records will show. The
 schools page lists George Stigler's 1971 article, the classic statement
@@ -65,7 +66,12 @@ makes the cost to the many visible all at once.
 The book's box warns against declaring a winner. A careful reader keeps
 score feature by feature. That means turning words into data: reading
 each feature of the 1912 plan and the 1913 law and coding it by the
-theory it fits. Four features, coded in the guide's data file:
+theory it fits. The rule used here: a feature is coded *capture* if it
+puts the power it describes with banks or bankers, or was settled in
+private by a group drawn largely from banking; *public* if officials who
+answer to the President or Congress hold that power, or Congress settled
+it in public; and *mixed* if the power is split between the two. Four features, coded in the guide's data
+file:
 
 | Feature | 1912 plan | Code | 1913 law | Code |
 | --- | --- | --- | --- | --- |
@@ -74,11 +80,20 @@ theory it fits. Four features, coded in the guide's data file:
 | Who chose the district directors | Member banks elected all of them | capture | Member banks elected six of nine; the Board appointed three | mixed |
 | Who sat on the top board | Forty-six members, with government officers and members for interests other than banking; the President to choose the governor from the board's list | mixed | Seven: the Secretary of the Treasury, the Comptroller and five appointed by the President with the Senate's consent | public |
 
-The tally: the plan, {{m5.plan_capture}} capture, {{m5.plan_mixed}}
-mixed, {{m5.plan_public}} public; the law, {{m5.law_capture}} capture,
-{{m5.law_mixed}} mixed, {{m5.law_public}} public.[^m5a] Between 1912 and
-1913 the score moved toward the public-interest theory, and it did not
-move all the way.
+The tally, with the one hard case coded both ways:
+
+| | Capture | Mixed | Public |
+| --- | ---: | ---: | ---: |
+| 1912 plan | {{m5.plan_capture}} | {{m5.plan_mixed}} | {{m5.plan_public}} |
+| 1913 law, directors coded mixed (as above) | {{m5.law_capture}} | {{m5.law_mixed}} | {{m5.law_public}} |
+| 1913 law, directors coded capture | {{m5.law_recoded_capture}} | {{m5.law_recoded_mixed}} | {{m5.law_recoded_public}} |
+
+Between 1912 and 1913 the score moved away from the capture theory on
+either coding.[^m5a] Whether the law then leans toward the
+public-interest theory or ends in a tie depends on how the district
+directors are coded: by who elected them, member banks chose six of
+nine; by whom they were meant to represent, only three (Try it). Report
+both.
 
 ## On the records
 
@@ -185,20 +200,27 @@ question.
   found (Module 4), whoever held the pen. *Prediction:* the plan's
   features follow from the defects listed in 1912, not from the
   drafters' interests.
-- **Free banking and private order.** Large banks sought a lender to
-  stand behind them. *Prediction:* the provisions most valuable to big
-  New York banks survived from plan to law.
+- **Free banking and private order.** The defects the commission listed
+  came from law: unit banking, notes tied to bonds, and reserves pushed
+  up a pyramid. Repealing those laws, and letting banks branch, issue
+  notes on their assets and cooperate through clearinghouses, would have
+  cured them without a new public body. *Prediction:* a country that had
+  those freedoms and no central bank, such as Canada, showed few of the
+  defects the commission listed in 1912.
 - **Monetarist.** Who drafted matters less than the rules for money the
   law contained. *Prediction:* the law's rules on notes and reserves,
   not its governance, explain what the system did in its first crises.
 - **Keynesian.** The question is whether the new body could lean against
   a slump. *Prediction:* the 1913 law gave its banks tools for crises
   and seasons, not a mandate for employment or output.
-- **Austrian.** A bankers' lender of last resort lets banks lend more
-  freely. *Prediction:* bank credit grew faster after 1914 than before.
-- **Public choice.** The capture theory itself. *Prediction:* the
-  industry wrote the draft and chose the people who ran the new body, and
-  the features that survived favored it.
+- **Austrian.** A bankers' lender of last resort lets banks lend on
+  easier terms than savers alone would supply. *Prediction:* after 1914,
+  bank credit grew faster than saving, and the extra went mostly into
+  long-lived investment and assets whose prices later fell.
+- **Public choice.** The capture theory itself. *Prediction:* across
+  the draft, the law's provisions, the first appointments and the
+  Board's early decisions, the choices favored the largest banks more
+  than the defects of 1912 required.
 - **Modern Monetary Theory.** The real contest was over who would create
   money: an association of banks, or the government. *Prediction:* the
   fight between plan and law centered on whose obligation the notes would

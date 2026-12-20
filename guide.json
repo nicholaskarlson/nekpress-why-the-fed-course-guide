@@ -134,7 +134,7 @@
   },
   "blind_test": {
    "status": "pending",
-   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Fixes go in before v1.0; later readers write in through the public repository and the Zenodo community."
+   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Sol's first read (fd6332a) found a lean toward public backstop (78/100); G8 answers every row (research/BLIND_READ_FIXES.md). Still to come: Nick's read and Sol's second read of the G8 PDF. Later readers write in through the public repository and the Zenodo community."
   }
  }
 }

@@ -105,8 +105,8 @@ economic law of market areas (see Further reading).
 2. **The mail hours.** Holderness and Sands gave hours of mail from
    memory. Name a record of 1914 that would test
    them, and say what you would look up in it.
-3. **Loans and balances.** From the Comptroller's sworn special reports,
-   the committee showed that Richmond's national banks were lending
+3. **Loans and balances.** The committee reported, from the
+   Comptroller's sworn special reports, which it did not print, that Richmond's national banks were lending
    {{m10.loans_richmond}} in thirteen southern states on 13 January 1914,
    against {{m10.loans_baltimore}} for Baltimore's: {{m10.loans_ratio}}
    times as much. It added that southern banks kept $9,876,000 on deposit
@@ -247,11 +247,13 @@ by March 2010 almost all were processed as images.[^m10k]
   flowing when its trade slumps. *Prediction:* in regional downturns of
   the 1920s, discounts rose most where the Reserve Bank's office sat in
   the region's own trading city.
-- **Austrian.** No committee could know the best site; the prices and
-  balances banks paid for revealed it. *Prediction:* across the twelve
-  districts, the committee's choices matched the cities holding the most
-  southern, western or country balances more often than the cities with
-  the most letters or the largest delegations.
+- **Austrian.** The knowledge that decides the best site is spread among
+  thousands of banks and shows in what they pay for, such as balances
+  kept where they earn no reserve credit; a committee can read some of
+  it, but its map, once drawn, cannot change as trade changes.
+  *Prediction:* where the committee's lines departed from the banks'
+  balances, or where trade later moved, requests to change districts
+  were most frequent.
 - **Public choice.** The prize decides: cities spent on delegations,
   briefs and resolutions to win the prestige and business of a head
   office. *Prediction:* the effort cities spent rose with the size of

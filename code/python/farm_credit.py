@@ -118,9 +118,12 @@ def numbers() -> dict[str, str]:
     out["m9.sc_peak_index"] = f"{index[peak]:.0f}"
     out["m9.sc_low_month"] = MONTHS[low]
     out["m9.sc_low_index"] = f"{index[low]:.0f}"
-    for m in (0, 3, 6, 8, 11):
+    for m in range(12):
         out[f"m9.sc_index_{MONTHS[m][:3].lower()}"] = f"{index[m]:.0f}"
     means = monthly_means()
+    # The monthly means behind the index, printed so a reader can redo it.
+    for (year, month), mean in means.items():
+        out[f"m9.mm_{year}_{MONTHS[month - 1][:3].lower()}"] = f"{mean:.2f}"
     for year in (2024, 2025, 2026):
         weeks = [r for r in WEEKS if r["date"].startswith(str(year))]
         top = max(weeks, key=lambda r: float(r["value"]))

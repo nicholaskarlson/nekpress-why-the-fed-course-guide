@@ -32,9 +32,12 @@ cover most of what a Reserve Bank did:
 | The Reserve Bank buys a $10,000 bond from a member | Investments +$10,000 | Reserve deposits +$10,000 |
 
 The first entry moves cash that already existed from a member's vault to
-the Reserve Bank. The third changes the form of what the Reserve Bank
-owes, not how much. Only the second and fourth create reserves that were
-not there before, and they differ in one way: a discount waits for a
+the Reserve Bank: the member's reserves change form, from gold in its
+vault to a deposit at the Reserve Bank, but its total reserves stay the
+same. The third changes the form of what the Reserve Bank owes, not how
+much. The second and fourth add to member banks' total reserves, counting
+vault cash and Reserve Bank deposits together, and they differ in one
+way: a discount waits for a
 member to ask, while a purchase is made on the Reserve Bank's own
 judgment. Module 13 takes up that difference.
 
@@ -154,8 +157,21 @@ resources are in the data file.
 Of the {{m12.weeks}} weeks, {{m12.weeks_balanced}} balance. On 4
 December the printed system total of reserve deposits is
 {{m12.dec4_printed}} thousand dollars, but the twelve banks' own figures
-for that week add to {{m12.dec4_column}}: the printed total is
-{{m12.dec4_gap}} too high. With the twelve banks' sum in its place, the
+for that week, printed in the same exhibit, add to {{m12.dec4_column}}
+(thousands of dollars):
+
+| Reserve Bank | Reserve deposits | Reserve Bank | Reserve deposits |
+| --- | ---: | --- | ---: |
+| Boston | {{m12.dec4_boston}} | Chicago | {{m12.dec4_chicago}} |
+| New York | {{m12.dec4_new_york}} | St. Louis | {{m12.dec4_st_louis}} |
+| Philadelphia | {{m12.dec4_philadelphia}} | Minneapolis | {{m12.dec4_minneapolis}} |
+| Cleveland | {{m12.dec4_cleveland}} | Kansas City | {{m12.dec4_kansas_city}} |
+| Richmond | {{m12.dec4_richmond}} | Dallas | {{m12.dec4_dallas}} |
+| Atlanta | {{m12.dec4_atlanta}} | San Francisco | {{m12.dec4_san_francisco}} |
+| **Sum of the twelve** | **{{m12.dec4_column}}** | **Printed system total** | **{{m12.dec4_printed}}** |
+
+The printed total is {{m12.dec4_gap}} thousand dollars, that is
+${{m12.dec4_gap_m}} million, too high. With the twelve banks' sum in its place, the
 week balances (match: {{m12.dec4_fixed_balances}}). The total of
 liabilities was printed correctly; one figure above it was not.
 
@@ -234,9 +250,12 @@ interest of 4.15 per cent on reserve balances.[^m12k]
   had.
 - **Free banking and private order.** The emergency of 1914 was met by
   private and Treasury tools before the Reserve Banks opened, and the new
-  banks' first sheet shows little use. *Prediction:* in the years after
-  1914, member banks used the discount window less than the clearing
-  houses' certificates had been used in 1907 and 1914.
+  banks' first sheet shows little use. A fair test sets strains of like
+  size side by side, not a calm year against a panic. *Prediction:* in a
+  later strain of comparable size, such as 1920, clearing-house members
+  outside the System and member banks of like size came through with
+  similar losses, so the discount window added little that the clearing
+  houses could not supply.
 - **Monetarist.** What matters is what the sheet does to the quantity of
   money: the reserves and notes it supplies. *Prediction:* changes in
   the Reserve Banks' reserve deposits and notes came before changes in

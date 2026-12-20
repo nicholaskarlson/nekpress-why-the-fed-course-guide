@@ -17,9 +17,9 @@ and fourth rows.
 | **Free banking and private order** | Panics came largely from laws, such as rules that kept banks small and single-office or tied their notes to bonds; clearinghouses and competition can supply cash in a crisis. | Countries with fewer such rules had fewer panics. |
 | **Monetarist** | The quantity of money drives total spending; the worst slumps follow large monetary mistakes; steady, announced rules beat discretion. | Deep depressions are preceded by large falls in the quantity of money. |
 | **Keynesian** | Total spending can fall short of what the economy could produce, for long periods; policy should lean against slumps and booms. | Early easing, monetary or fiscal, shortens a downturn. |
-| **Austrian** | Credit created beyond what savers provide distorts investment and sets off booms that must end in busts. | Easy credit comes before every collapse. |
+| **Austrian** | Credit created beyond what savers provide distorts investment and sets off booms that must end in busts. | Booms that end in busts are preceded by credit growing faster than saving, with the excess going into long-lived investment. |
 | **Public choice** | Officials and lawmakers respond to incentives, as buyers and sellers do; outcomes depend on the rules of the game. | Policy bends toward whoever holds power over the agency. |
-| **Modern Monetary Theory** | A government that issues its own currency is limited by what the economy can produce and by inflation, not by its tax revenue. | Spending paid for with new money raises prices only once the economy's capacity is in use. |
+| **Modern Monetary Theory** | A government that issues its own currency is limited by what the economy can produce and by inflation, not by its tax revenue. | Spending paid for with new money raises prices first in the sectors whose capacity runs short, and more widely as more capacity comes into use. |
 
 ## Where the series tests them
 

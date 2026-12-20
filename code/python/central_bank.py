@@ -87,6 +87,7 @@ def numbers() -> dict[str, str]:
             "m4.per_week_m": f"{rise_dec / days_dec * 7 / 1000:.1f}",
             "m4.days_at_45": f"{(date('oct31') - date('aug15')).days}",
             "m4.proportion_rise": f"{proportion('jan_end') - proportion('nov07'):.1f}",
+            **{f"m4.gold_{k}_m": f"{bullion(k) / 1000:.1f}" for k in ("oct31", "nov07", "dec11", "jan_end")},
         }
     )
     return out

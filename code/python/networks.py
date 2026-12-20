@@ -24,16 +24,20 @@ BANKS = {row["key"]: row for row in load_rows("m08_reserve_banks.csv")}
 STATES = ("montana", "north_dakota", "south_dakota", "minnesota", "wisconsin_n", "michigan_n")
 TWIN = ("minneapolis", "st_paul", "twin_cities")
 
-# Part 1: the made-up network model.
-EARLY_VALUE = 1.0  # what the early hub is worth on its own
-LATE_VALUE = 1.2  # what the later hub is worth on its own: a better site
+# Part 1: the made-up network model. Worth is counted in hundredths, as whole numbers, so that a
+# tie is exactly a tie (no rounding in floating point). A tie goes to the older hub.
+EARLY_VALUE = 100  # what the early hub is worth on its own (1.00)
+LATE_VALUE = 120  # what the later hub is worth on its own: a better site (1.20)
 EARLY_LEAD = 3  # banks already in the early hub
 NEW_BANKS = 100
-BETAS = (0.0, 0.05, 0.10)  # what each member already in a hub adds to its worth
+BETAS = (0, 5, 10)  # what each member already in a hub adds to its worth (0, 0.05, 0.10)
 
 
 def arrivals(beta: float) -> tuple[int, int]:
-    """Members of (early, late) hubs after NEW_BANKS banks each join the hub worth more to them."""
+    """Members of (early, late) hubs after NEW_BANKS banks each join the hub worth more to them.
+
+    A bank that finds the two hubs worth the same joins the older one.
+    """
     early, late = EARLY_LEAD, 0
     for _ in range(NEW_BANKS):
         if EARLY_VALUE + beta * early >= LATE_VALUE + beta * late:
@@ -43,10 +47,13 @@ def arrivals(beta: float) -> tuple[int, int]:
     return early, late
 
 
-def lead_needed(beta: float) -> int:
-    """The smallest head start with which the first new bank joins the early hub."""
+def lead_needed(beta: float, strict: bool = False) -> int:
+    """The smallest head start with which the first new bank joins the early hub.
+
+    With strict=True, the smallest with which the early hub is worth strictly more (no tie).
+    """
     n = 0
-    while EARLY_VALUE + beta * n < LATE_VALUE:
+    while EARLY_VALUE + beta * n < LATE_VALUE or (strict and EARLY_VALUE + beta * n == LATE_VALUE):
         n += 1
     return n
 
@@ -75,15 +82,16 @@ def numbers() -> dict[str, str]:
     out: dict[str, str] = {}
     for beta in BETAS:
         early, late = arrivals(beta)
-        tag = f"{beta * 100:.0f}"
+        tag = str(beta)
         out[f"m11.b{tag}_early"] = str(early)
         out[f"m11.b{tag}_late"] = str(late)
-    out["m11.lock_in_beta"] = f"{(LATE_VALUE - EARLY_VALUE) / EARLY_LEAD:.3f}"
-    out["m11.early_value"] = f"{EARLY_VALUE:.1f}"
-    out["m11.late_value"] = f"{LATE_VALUE:.1f}"
-    out["m11.beta_b5"] = f"{BETAS[1]:.2f}"
-    out["m11.beta_b10"] = f"{BETAS[2]:.2f}"
+    out["m11.lock_in_beta"] = f"{(LATE_VALUE - EARLY_VALUE) / EARLY_LEAD / 100:.3f}"
+    out["m11.early_value"] = f"{EARLY_VALUE / 100:.1f}"
+    out["m11.late_value"] = f"{LATE_VALUE / 100:.1f}"
+    out["m11.beta_b5"] = f"{BETAS[1] / 100:.2f}"
+    out["m11.beta_b10"] = f"{BETAS[2] / 100:.2f}"
     out["m11.lead_needed_b5"] = str(lead_needed(BETAS[1]))
+    out["m11.lead_strict_b5"] = str(lead_needed(BETAS[1], strict=True))
     out["m11.new_banks"] = str(NEW_BANKS)
     out["m11.early_lead"] = str(EARLY_LEAD)
     # Part 2: District No. 9.
