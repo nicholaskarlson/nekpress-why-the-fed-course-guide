@@ -15,6 +15,8 @@ with credit (Creative Commons Attribution 4.0).
 
 - **Principles of economics.** Use the core strand of each module beside
   your textbook's chapters on banks, money and the central bank.
+- **AP Macroeconomics.** Use the nine modules in the AP table below
+  with Units 4 and 5.
 - **Money and banking.** Use the core strand and the boxes marked
   *Going further*.
 - **American economic history.** Lean on the exercises built on the
@@ -86,6 +88,36 @@ Pair each module with the chapters on its topic:
 | 11. Networks and Correspondent Ties | network effects and path dependence; banking |
 | 12. A Central Bank's Balance Sheet | the central bank's balance sheet and its tools |
 | 13. Monetary Policy, Then and Now | monetary policy; rules and discretion |
+
+## In an AP Macroeconomics course
+
+Nine modules teach topics in the AP® Macroeconomics course framework,
+all in Unit 4 (Financial Sector) and Unit 5 (Long-Run Consequences of
+Stabilization Policies). Topic numbers and titles are those of the
+course and exam description effective Fall 2026.[^ap1]
+
+| AP topic | Modules |
+| --- | --- |
+| 4.1 Financial Assets | 0, 1 |
+| 4.3 Definition, Measurement, and Functions of Money | 2, 3, 7 |
+| 4.4 Banking and the Expansion of the Money Supply | 2, 12 |
+| 4.6 Monetary Policy | 4, 8, 12, 13 |
+| 5.3 Money Growth and Inflation | 7 |
+
+The AP course is taught from a college-level textbook; the guide is a
+supplement to read beside it. Module 12 sets the 1914 system, in which
+reserves were limited, beside today's, in which they are ample: the
+distinction the framework draws in Topic 4.6. Modules 5, 6, 9, 10 and
+11 fall outside the framework; they suit courses in money and banking
+and in economic history.
+
+AP® is a trademark registered by the College Board, which is not
+affiliated with, and does not endorse, this guide.
+
+[^ap1]: College Board, *AP Macroeconomics Course and Exam Description*,
+  effective Fall 2026, Course at a Glance and the unit guides for Units 4
+  and 5, read 20 December 2026,
+  <https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf>.
 
 ## Answers, and assignments without answers
 

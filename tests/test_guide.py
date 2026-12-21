@@ -100,3 +100,12 @@ def test_release_lists_r_problems():
     g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
     found = release_check.release_problems(g, r_problems=["the numbers changed"])
     assert "R check: the numbers changed" in found
+
+
+def test_ap_is_named_with_the_trademark_notice():
+    """The College Board asks that its marks carry its notice (drop-in G8d)."""
+    text = render.render()
+    if "AP Macroeconomics" in text:
+        flat = " ".join(text.split())
+        assert "AP® is a trademark registered by the College Board" in flat
+        assert "does not endorse, this guide" in flat

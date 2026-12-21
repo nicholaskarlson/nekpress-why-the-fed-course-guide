@@ -235,6 +235,17 @@ differ from total assets by ${{m12.h41_rounding}} million, which the
 release explains as rounding. From 10 December 2026 the Board paid
 interest of 4.15 per cent on reserve balances.[^m12k]
 
+The two sheets show two ways of running a central bank. In 1914 reserves
+were *limited*: the law set how much each member bank had to hold, and
+the Reserve Banks added to reserves by discounting and by buying
+securities, as in the four entries above. In 2026 reserves are *ample*:
+there is no reserve requirement (Module 11), and reserves are so
+plentiful that small changes in their quantity do not move the overnight
+interest rate. The Federal Reserve steers that rate instead with the
+rates it sets, chief among them the interest on reserve balances (Module
+13). The AP Macroeconomics course framework draws the same
+distinction.[^m12l]
+
 1. In 1914, cash was {{m12.cash_share_dec31}} per cent of the sheet; in
    2026, securities were {{m12.securities_share_2026}} per cent. Which of
    the box's two readings, "a reserve that waits" or "a regulator that
@@ -384,3 +395,6 @@ supply, for the multiplier and its assumptions.
 [^m12k]: Board of Governors, "Implementation Note issued December 9,
   2026," read 20 December 2026,
   <https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm>.
+[^m12l]: College Board, *AP Macroeconomics Course and Exam Description*,
+  effective Fall 2026, Unit 4, Topic 4.6, printed pp. 82–83 (paraphrased),
+  <https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf>.

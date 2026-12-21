@@ -213,7 +213,8 @@ late.)
 On 9 December 2026 the Federal Open Market Committee raised its target
 range for the federal funds rate by a quarter of a point, to 4 to 4¼ per
 cent, by a vote of 12 to 0, and said it would continue to maintain ample
-reserves in the banking system.[^m13h] The Board's implementation note
+reserves in the banking system.[^m13h] (Module 12 says what *ample*
+means, and sets it beside the limited reserves of 1914.) The Board's implementation note
 of the same day shows the tools. The Board raised the interest it pays
 on reserve balances to {{m13.iorb}} per cent, inside the range. The
 committee directed the open market desk at the Federal Reserve Bank of
