@@ -134,3 +134,42 @@ def test_no_draft_words_outside_the_status_note():
     rest = text.replace(note, "")
     for phrase in ("in this draft", "Sources used in this draft", "This draft", "marked *planned*"):
         assert phrase not in rest
+
+
+def test_fairness_is_stated_as_an_aim():
+    """Neutrality is an aim the guide works toward, not a claim it makes (G7b)."""
+    text = (ROOT / "guide" / "00_how_to_use.md").read_text(encoding="utf-8")
+    assert "## Aiming to be fair to every school" in text
+    assert "## Fair to every school" not in text
+    flat = " ".join(text.split())
+    assert "Neutrality is the aim, and a hard one" in flat
+    assert 'see "How to take part"' in flat
+
+
+def test_schools_page_says_what_the_source_check_left_out():
+    """Once the source check is done, the schools page names the works it could not read (G7b)."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    flat = " ".join((ROOT / "guide" / "01_schools.md").read_text(encoding="utf-8").split())
+    if g["checks"]["schools_sources"]["status"] == "done":
+        assert "were not part of that check" in flat
+        assert (ROOT / "research" / "PAGE_CHECKS_G7b.md").exists()
+    # The G8e wording that Diamond and Dybvig do not bear out is gone.
+    assert "The two answer different problems" not in flat
+    assert "import costs" not in flat
+
+
+def test_blind_test_note_says_evidence_not_proof():
+    """The status note reports what the blind test showed and no more (G7b)."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    g["checks"]["blind_test"]["status"] = "done"
+    note = render.status_note(g)
+    assert "evidence, not proof" in note
+    assert "could not tell" not in note
+
+
+def test_accessible_edition_is_linked_from_the_site():
+    """Readers are sent to the HTML edition by way of nekpress.ca/fed-guide, not a deep link (G7b)."""
+    flat = " ".join((ROOT / "guide" / "99_sources.md").read_text(encoding="utf-8").split())
+    assert "use the web (HTML) edition, linked from <https://nekpress.ca/fed-guide>" in flat
+    z = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    assert "linked from nekpress.ca/fed-guide" in z["description"]

@@ -49,13 +49,16 @@ def status_note(guide: dict) -> str:
         out.append("All fourteen modules, 0 to 13, are written, and every quotation in them has been read on the "
                    "page it comes from.")
     if checks.get("schools_sources", {}).get("status") == "done":
-        out.append("Each summary on the page on schools of thought has been checked against the works it cites.")
+        out.append("Each summary on the page on schools of thought has been checked against the works it cites "
+                   "that can be read free online; that page says which were not.")
     else:
         out.append("Each summary on the page on schools of thought is still to be checked against the works it "
                    "cites.")
     if checks.get("blind_test", {}).get("status") == "done":
-        out.append("Readers who did not know the author's views could not tell which school he favors "
-                   "(`docs/BLIND_READ.md`).")
+        out.append("In a blind test, a reviewer that did not know the author's views, the AI model GPT-6 Sol, "
+                   "found a lean toward the public backstop in its first two reads; after each was answered, its "
+                   "third read found no school favored (`docs/BLIND_READ.md`). That is evidence, not proof, and "
+                   "readers are invited to say where the guide falls short.")
     else:
         out.append("A test of fairness is under way: readers who do not know the author's views try to tell which "
                    "school he favors (`docs/BLIND_READ.md`).")

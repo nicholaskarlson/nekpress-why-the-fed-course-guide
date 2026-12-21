@@ -61,8 +61,11 @@ computed. A missing value stops the build.
 
 The series' rules apply: every claim cited; every quotation read on an
 image of its page; works of 1930 or earlier quoted, later works
-paraphrased; ideas named, not today's political camps; each school given
-its strongest case and a prediction the records could test.
+paraphrased; ideas named, not today's political camps. The guide aims
+to give each school its strongest case and a prediction the records
+could test. That aim is hard to meet and never finished: readers are
+invited to say, on GitHub, where a school is not given its due, and the
+guide changes in versions.
 
 ## Licence
 

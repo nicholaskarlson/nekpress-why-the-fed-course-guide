@@ -139,15 +139,20 @@ book reaches a verdict on its facts in four words, *Certain*, *Probable*,
 *Possible* and *Unproved*, defined on its page "How Sure, and How We
 Decide". The guide uses the same words.
 
-## Fair to every school
+## Aiming to be fair to every school
 
-The guide names the schools of economic thought, gives each its strongest
-case and the prediction it makes, and asks what the records show. It
-compares real arrangements, private and public, by how each fails,
-never a flawed market with an ideal government, or the reverse. It uses
-no labels for today's political camps, and every "then and now" is
-dated and sourced. The page "Schools of Thought on Money and Banking"
-sets out the schools.
+The guide tries in earnest to give each school of economic thought its
+strongest case and the prediction it makes, and to ask what the records
+show. Neutrality is the aim, and a hard one: readers of different
+schools will not always agree on what is fair, and economics itself
+keeps changing. The guide compares real arrangements, private and
+public, by how each fails, never a flawed market with an ideal
+government, or the reverse. It uses no labels for today's political
+camps, and every "then and now" is dated and sourced. The page "Schools
+of Thought on Money and Banking" sets out the schools. Where you think
+a school is not given its due, please say so on GitHub (see "How to
+take part" on the page on teaching and holding). The guide is published
+in versions and changes when readers show where it falls short.
 
 ## Data, code and numbers
 

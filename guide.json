@@ -126,19 +126,23 @@
  ],
  "pages_status": {
   "00_how_to_use.md": "drafted",
-  "01_schools.md": "drafted",
+  "01_schools.md": "checked",
   "99_sources.md": "drafted",
   "00b_the_story.md": "drafted",
   "02_taught_and_held.md": "drafted"
  },
  "checks": {
   "schools_sources": {
-   "status": "pending",
-   "note": "Check each school's core claim and prediction against the works listed under 'Where to read each school'."
+   "status": "done",
+   "note": "Done in G7b (21 December 2026): each core claim and prediction on the schools page checked against the works under 'Where to read each school' that can be read free online; three revised (public backstop core claim, after Diamond and Dybvig pp. 402, 404, 417; Keynesian core claim, 'timely' dropped; MMT prediction, import costs dropped). Record: research/PAGE_CHECKS_G7b.md. Not part of the check: A Monetary History, Free Banking in Britain, Modern Money Theory (2012), The Deficit Myth; Stigler (1971) through quoted passages only."
   },
   "blind_test": {
+   "status": "done",
+   "note": "Done in G7b (21 December 2026). GPT-6 Sol (extra high), reading without notes on authorship, found a lean toward public backstop in its first two reads (fd6332a, 78/100; 0eab701, 68/100) and no favored school in its third (3cebcca); every row answered in research/BLIND_READ_FIXES.md. Nick, the author, read the guide on 21 December and finds no lean; his read is not blind and is not counted as one. Evidence, not proof: readers are invited to say where the guide falls short."
+  },
+  "site_accessible_link": {
    "status": "pending",
-   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Sol's reads: 78/100 for public backstop (fd6332a), 68/100 (0eab701), then no favored school found (3cebcca); every row answered in research/BLIND_READ_FIXES.md. Nick's read (21 December 2026) raised release items, not a lean (G8f). Mark done when Nick confirms he finds no lean."
+   "note": "The sources page and the Zenodo record send readers to the web (HTML) edition 'linked from nekpress.ca/fed-guide'. W2 adds 'Read online (accessible edition)' on that page, pointing to the release HTML, which shows its version and links the DOI. Mark done when the link is live."
   }
  }
 }

@@ -31,6 +31,68 @@ local function table_rows(el)
   return n
 end
 
+-- Drop-in G7b: an estimate of a table's height in text lines, from the
+-- length of each cell's text and its column's share of the line width.
+-- A "short" table with long cells can be taller than the room left on a
+-- page; asking LaTeX to keep it whole then made it break before the table
+-- after longtable had started, leaving the bottom rule alone at the foot
+-- of the page and the header twice at the top of the next (the schools
+-- table, p. 11 of the G8f build). Such tables are left to break between
+-- rows, where longtable repeats the header.
+local CHARS_PER_LINE = 92
+
+local function cell_text(cell)
+  if cell.contents then
+    return pandoc.utils.stringify(cell.contents)
+  end
+  return pandoc.utils.stringify(cell)
+end
+
+local function row_lines(cells, widths)
+  local most = 1
+  for i, cell in ipairs(cells) do
+    local w = widths[i]
+    if type(w) == "number" and w > 0 then
+      local text = cell_text(cell)
+      local len = utf8.len(text) or #text
+      local per = math.max(8, math.floor(w * CHARS_PER_LINE))
+      local l = math.ceil(len / per)
+      if l > most then
+        most = l
+      end
+    end
+  end
+  return most
+end
+
+local function table_lines(el)
+  local total = 0
+  if el.bodies then
+    local widths = {}
+    for i, cs in ipairs(el.colspecs) do
+      widths[i] = cs[2]
+    end
+    if el.head and el.head.rows then
+      for _, r in ipairs(el.head.rows) do
+        total = total + row_lines(r.cells, widths)
+      end
+    end
+    for _, b in ipairs(el.bodies) do
+      for _, r in ipairs(b.body) do
+        total = total + row_lines(r.cells, widths)
+      end
+    end
+  elseif el.rows then
+    total = row_lines(el.headers, el.widths)
+    for _, r in ipairs(el.rows) do
+      total = total + row_lines(r, el.widths)
+    end
+  end
+  return total
+end
+
+local KEEP_WHOLE_MAX_LINES = 30
+
 local function ends_with_colon(el)
   if el.t ~= "Para" and el.t ~= "Plain" then
     return false
@@ -56,7 +118,7 @@ local function keep_tables(blocks)
   for _, b in ipairs(out) do
     if b.t == "Table" then
       local n = table_rows(b)
-      if n > 0 and n <= 20 then
+      if n > 0 and n <= 20 and table_lines(b) <= KEEP_WHOLE_MAX_LINES then
         local lines = math.floor(n * 1.6) + 4
         local back = 0
         local j = #result

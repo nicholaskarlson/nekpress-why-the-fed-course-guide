@@ -67,4 +67,6 @@ The guide is published in two forms: this PDF, and a web page (HTML)
 with the same text. The web page is the accessible edition: its
 headings, tables and lists are marked up as such, its mathematics is
 written in MathML, which screen readers can speak, and it reflows to
-any screen size. The guide has no pictures; every table is text.
+any screen size. The guide has no pictures; every table is text. For
+the most accessible reading, use the web (HTML) edition, linked from
+<https://nekpress.ca/fed-guide>.
