@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "match": true,
- "numbers": 803,
- "numbers_sha256": "dd095bb6d7699c354392d5c1b6018b6db83d79dafcfc0ec62baedfcd93e0ef13",
+ "numbers": 805,
+ "numbers_sha256": "9d05103e4ea349bd29a180405018f45df6c307b55bb56ff41ac05bb7b20adfbd",
  "r_code_sha256": {
-  "balance_sheet.R": "acb702febfb61acddb095c173faae88f395766580b6741c42bd186b604b5e069",
+  "balance_sheet.R": "6efc79027907959b90fbeb61bc385e6faff38e576b50d742830e32b18b456d98",
   "bank_stress.R": "bca05f5838d30f3851e37d4c1bbcf7d2195df59c83485b1c180f1d840e6c2ac6",
   "central_bank.R": "cbd5d6daa23190bfb8e59b44a9c5539503cb41de184548af4e3d8e7b07973770",
   "clearing.R": "0b5ab0d92eb886d0d0de92e61b0511f8c1fe9ebcf3531364737f6649c0a8652f",

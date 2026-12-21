@@ -109,3 +109,28 @@ def test_ap_is_named_with_the_trademark_notice():
         flat = " ".join(text.split())
         assert "AP® is a trademark registered by the College Board" in flat
         assert "does not endorse, this guide" in flat
+
+
+def test_status_note_follows_guide_json():
+    """'This version' is written from guide.json, so a release cannot carry draft words (G8f)."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    note = render.status_note(g)
+    assert note.startswith(f"Version {g['version']}.")
+    assert ("still to be checked" in note) == (g["checks"]["schools_sources"]["status"] != "done")
+    g["version"] = "1.0"
+    for m in g["modules"]:
+        m["status"] = "checked"
+    for c in g["checks"].values():
+        c["status"] = "done"
+    final = render.status_note(g)
+    assert "draft" not in final.lower() and "still to be" not in final and "under way" not in final
+    assert "draft" not in render.plan_rows(g).lower()
+
+
+def test_no_draft_words_outside_the_status_note():
+    """Pages other than the generated status note do not call this version a draft (G8f)."""
+    text = render.render()
+    note = render.status_note(json.loads((ROOT / "guide.json").read_text(encoding="utf-8")))
+    rest = text.replace(note, "")
+    for phrase in ("in this draft", "Sources used in this draft", "This draft", "marked *planned*"):
+        assert phrase not in rest

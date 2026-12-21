@@ -76,6 +76,8 @@ out["m12.deposits_share_dec31"] <- share(num(nw, "reserve_deposits"), num(nw, "t
 out["m12.notes_share_dec31"] <- share(num(nw, "notes"), num(nw, "total_liabilities"))
 out["m12.capital_share_dec31"] <- share(num(nw, "capital"), num(nw, "total_liabilities"))
 out["m12.bills_growth"] <- sprintf("%.2f", num(nw, "bills_discounted") / num(1, "bills_discounted"))
+out["m12.bills_nov20_k"] <- formatC(num(1, "bills_discounted"), format = "d", big.mark = ",")
+out["m12.bills_dec31_k"] <- formatC(num(nw, "bills_discounted"), format = "d", big.mark = ",")
 for (i in seq_len(nw)) {
   out[paste0("m12.w", i, "_cash")] <- mill(num(i, "total_cash"))
   out[paste0("m12.w", i, "_bills")] <- mill(num(i, "bills_discounted"))

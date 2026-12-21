@@ -17,6 +17,7 @@
  "doi": "",
  "front": [
   "00_how_to_use.md",
+  "00b_the_story.md",
   "01_schools.md",
   "02_taught_and_held.md"
  ],
@@ -126,7 +127,9 @@
  "pages_status": {
   "00_how_to_use.md": "drafted",
   "01_schools.md": "drafted",
-  "99_sources.md": "drafted"
+  "99_sources.md": "drafted",
+  "00b_the_story.md": "drafted",
+  "02_taught_and_held.md": "drafted"
  },
  "checks": {
   "schools_sources": {
@@ -135,7 +138,7 @@
   },
   "blind_test": {
    "status": "pending",
-   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Sol's first read (fd6332a) found a lean toward public backstop (78/100); G8 answers every row (research/BLIND_READ_FIXES.md). Still to come: Nick's read and Sol's second read of the G8 PDF. Later readers write in through the public repository and the Zenodo community."
+   "note": "Nick and GPT-6 Sol (extra high) each read the guide without notes on its authorship: can either tell which school the author favors? Sol's reads: 78/100 for public backstop (fd6332a), 68/100 (0eab701), then no favored school found (3cebcca); every row answered in research/BLIND_READ_FIXES.md. Nick's read (21 December 2026) raised release items, not a lean (G8f). Mark done when Nick confirms he finds no lean."
   }
  }
 }

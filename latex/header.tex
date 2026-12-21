@@ -21,3 +21,10 @@
   {\typeout{NEKpress: longtable foot patch not applied}}
 \makeatother
 \AtBeginDocument{\hyphenation{Knickerbocker Minneapolis}}
+% Drop-in G8f: layout for release.
+% Keep each footnote whole on one page (a URL left alone at the foot of the next page reads badly).
+\interfootnotelinepenalty=10000
+% A little more room between table rows.
+\renewcommand{\arraystretch}{1.15}
+% Short tables are kept on one page: latex/further.lua puts \needspace before each.
+\usepackage{needspace}

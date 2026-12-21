@@ -309,3 +309,11 @@ def test_g8e_third_read_additions():
     n = market_areas.numbers()
     checks = float(n["m10.checks_per_day"].strip("$").replace(",", ""))
     assert f"{checks * float(n['m10.rate']) / 365:.2f}" == n["m10.day_cost"]
+
+
+def test_g8f_bills_growth_from_exact_thousands():
+    """The ratio printed beside its exact figures can be redone from them (G8f)."""
+    n = balance_sheet.numbers()
+    a = int(n["m12.bills_nov20_k"].replace(",", ""))
+    b = int(n["m12.bills_dec31_k"].replace(",", ""))
+    assert f"{b / a:.2f}" == n["m12.bills_growth"]

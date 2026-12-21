@@ -32,9 +32,38 @@ def part_files(guide: dict) -> list[Path]:
 def plan_rows(guide: dict) -> str:
     rows = []
     for m in guide["modules"]:
-        status = "in this draft" if m.get("file") else "*planned*"
-        rows.append(f"| {m['number']} | {m['book_part']} | {m['title']} | {status} |")
+        rows.append(f"| {m['number']} | {m['book_part']} | {m['title']} |")
     return "\n".join(rows)
+
+
+def status_note(guide: dict) -> str:
+    """The paragraph "This version", written from guide.json so that it cannot go stale."""
+    version = guide["version"]
+    draft = "draft" in version.lower()
+    checks = guide.get("checks", {})
+    out = [f"Version {version}."]
+    if all(m.get("status") == "checked" for m in guide["modules"]):
+        out.append("All fourteen modules, 0 to 13, are checked, and every quotation in them has been read on the "
+                   "page it comes from.")
+    else:
+        out.append("All fourteen modules, 0 to 13, are written, and every quotation in them has been read on the "
+                   "page it comes from.")
+    if checks.get("schools_sources", {}).get("status") == "done":
+        out.append("Each summary on the page on schools of thought has been checked against the works it cites.")
+    else:
+        out.append("Each summary on the page on schools of thought is still to be checked against the works it "
+                   "cites.")
+    if checks.get("blind_test", {}).get("status") == "done":
+        out.append("Readers who did not know the author's views could not tell which school he favors "
+                   "(`docs/BLIND_READ.md`).")
+    else:
+        out.append("A test of fairness is under way: readers who do not know the author's views try to tell which "
+                   "school he favors (`docs/BLIND_READ.md`).")
+    out.append("The page on how widely each school is taught and held is a plan; its counts will come in a later "
+               "version.")
+    if draft:
+        out.append("This is a draft: cite it by version, and expect changes before release.")
+    return " ".join(out)
 
 
 def source_lists() -> dict[str, str]:
@@ -55,6 +84,7 @@ def values(guide: dict) -> dict[str, str]:
     vals = json.loads(numbers_path.read_text(encoding="utf-8"))
     vals["guide.version"] = guide["version"]
     vals["guide.plan_rows"] = plan_rows(guide)
+    vals["guide.status_note"] = status_note(guide)
     vals.update(source_lists())
     return vals
 

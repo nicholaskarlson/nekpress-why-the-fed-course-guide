@@ -189,7 +189,10 @@ The sheet's shape changed little in six weeks. Cash was
 {{m12.cash_share_nov20}} per cent of the total on 20 November and
 {{m12.cash_share_dec31}} per cent on 31 December; bills discounted were
 {{m12.bills_share_nov20}} and then {{m12.bills_share_dec31}} per cent.
-Discounts grew {{m12.bills_growth}} times over the six weeks, but not
+Discounts grew {{m12.bills_growth}} times over the six weeks, from
+${{m12.bills_nov20_k}} thousand to ${{m12.bills_dec31_k}} thousand (the
+ratio uses these exact figures, not the rounded millions in the table),
+but not
 steadily: they rose, fell back in the third week of December, and rose
 again at the year's end.
 

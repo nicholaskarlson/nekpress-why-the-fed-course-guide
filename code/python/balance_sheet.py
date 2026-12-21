@@ -90,6 +90,8 @@ def numbers() -> dict[str, str]:
     out["m12.notes_share_dec31"] = pct(n(last, "notes"), n(last, "total_liabilities"))
     out["m12.capital_share_dec31"] = pct(n(last, "capital"), n(last, "total_liabilities"))
     out["m12.bills_growth"] = f"{n(last, 'bills_discounted') / n(first, 'bills_discounted'):.2f}"
+    out["m12.bills_nov20_k"] = f"{n(first, 'bills_discounted'):,}"
+    out["m12.bills_dec31_k"] = f"{n(last, 'bills_discounted'):,}"
     for i, row in enumerate(WEEKS, start=1):
         out[f"m12.w{i}_cash"] = millions(n(row, "total_cash"))
         out[f"m12.w{i}_bills"] = millions(n(row, "bills_discounted"))

@@ -6,7 +6,9 @@ Meeting, and the Fight for America's Central Bank, 1907–1914* (NEKpress,
 class or a curious reader may want next: the economic models in full,
 exercises built on the book's own records, the data and the code to work
 the numbers yourself, the same questions asked of recent events, and the
-arguments of each school of economic thought.
+arguments of each school of economic thought. It can be used without the
+book: "The Story, 1907–1914, in Brief", the next page, tells the story
+in fourteen paragraphs, and each module quotes the records it uses.
 
 The guide is free. Anyone may copy, adapt and share it, for any purpose,
 with credit (Creative Commons Attribution 4.0).
@@ -150,11 +152,21 @@ sets out the schools.
 ## Data, code and numbers
 
 Every number the guide computes comes from a short program in the
-guide's repository, in both Python and R, and is filled into the text
-when the guide is built, so the text and the code cannot disagree. The
+guide's repository, written in both Python and R, and is filled into the
+text when the guide is built; no computed number is typed by hand. The
 data are small files in the repository's `data` folder, each row with a
 name, a value, a unit and its source. The programs use only what comes
 with Python and with R; nothing else needs to be installed.
+
+Before each version is published, the build checks that the Python and
+R programs give the same numbers, that every source the text cites is
+registered with the pages read, that every quotation of five words or
+more has a record of the page it was read on, and that the tests pass.
+These checks catch a mistyped figure or a program that drifts. They
+cannot show that a record was read correctly or that an interpretation
+is sound; for that the guide gives its sources, and corrects what
+readers find. "Reproducing This Guide", at the back, says how to
+rebuild it.
 
 ## Corrections and suggestions
 
@@ -168,10 +180,6 @@ widely each is taught and held, are discussed in a second repository,
 School Is Taught and Held" explains what GitHub is and how to take
 part.
 
-## This draft
+## This version
 
-Version {{guide.version}}. All fourteen modules, 0 to 13, are drafted,
-and every quotation in them has been read on the page it comes from. The
-page on schools of thought is drafted; each summary is still to be
-checked against the works it cites. The page on how widely each school
-is taught and held is a plan; its counts will come in a later version.
+{{guide.status_note}}
