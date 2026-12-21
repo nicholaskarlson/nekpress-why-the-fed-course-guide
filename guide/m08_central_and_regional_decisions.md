@@ -290,9 +290,11 @@ New York.[^m8l]
 - **Public choice.** Each body seeks room for its own judgment, and
   crises are when the center gains power. *Prediction:* the laws that
   moved decisions to Washington followed crises.
-- **Modern Monetary Theory.** The policy rate is a choice of the
-  currency's issuer and is best set once for the whole country; local
-  conditions still shape who can borrow, and on what terms.
+- **Modern Monetary Theory.** The currency's issuer settles payments for
+  the whole country on its own books, so one policy rate reaches every
+  district; what rate to set is a public choice on which the school's
+  writers differ. A uniform rate still leaves local access to credit
+  unequal.
   *Prediction:* when rates became uniform, local differences in lending
   persisted, and followed local demand and access to credit rather than
   the district rate.

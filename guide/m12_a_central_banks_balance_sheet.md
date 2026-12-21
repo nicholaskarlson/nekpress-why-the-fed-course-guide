@@ -69,8 +69,14 @@ required ratio: {{m12.mult_old_reserve_city}} at 25 per cent and
 {{m12.mult_new_reserve_city}} at 15 per cent. On those assumptions the
 {{m12.freed_reserve_city}} freed at a reserve city bank could support at
 most {{m12.max_new_deposits}} of new deposits across the banking system.
-Each assumption can fail: a bank may keep the freed reserve, as Mills
-said his would, and a borrower may take cash. The textbook multiplier
+Step by step at 15 per cent: the bank lends the
+{{m12.freed_reserve_city}}; the borrower pays it out, and it comes back
+to some bank as a new deposit; that bank keeps 15 per cent and lends 85
+per cent; and so on. The new deposits add up to
+{{m12.freed_reserve_city}} ÷ 0.15. That is a ceiling for the whole
+banking system, not a forecast for one bank. Each assumption can fail:
+a bank may keep the freed reserve, as Mills said his would, and a
+borrower may take cash. The textbook multiplier
 measures how far deposits *could* grow, not how far they will.
 :::
 
@@ -235,16 +241,22 @@ differ from total assets by ${{m12.h41_rounding}} million, which the
 release explains as rounding. From 10 December 2026 the Board paid
 interest of 4.15 per cent on reserve balances.[^m12k]
 
-The two sheets show two ways of running a central bank. In 1914 reserves
-were *limited*: the law set how much each member bank had to hold, and
-the Reserve Banks added to reserves by discounting and by buying
-securities, as in the four entries above. In 2026 reserves are *ample*:
-there is no reserve requirement (Module 11), and reserves are so
-plentiful that small changes in their quantity do not move the overnight
-interest rate. The Federal Reserve steers that rate instead with the
-rates it sets, chief among them the interest on reserve balances (Module
-13). The AP Macroeconomics course framework draws the same
-distinction.[^m12l]
+The two sheets also show two settings for a central bank. In 1914 member
+banks had to hold reserves set by law, the Reserve Banks' sheet was
+small, and they added to reserves by discounting and by buying
+securities, as in the four entries above. The AP Macroeconomics course
+framework teaches a model of *limited* reserves, in which the central
+bank moves short-term rates by changing the quantity of reserves, and
+one of *ample* reserves, in which it moves them with the rates it
+sets.[^m12l] Whether the system of 1914 worked like the first model is
+a question for the records of its own time; here the model is an
+analogy. Today's system is the second. Reserve requirements have been
+zero since March 2020 (Module 11). Separately, the Federal Reserve
+operates with ample reserves: banks hold so many that routine changes in
+their supply do not materially change the federal funds rate.[^m12m] It
+steers that rate mainly through the rates it sets, above all the
+interest on reserve balances, and also uses open market operations when
+needed to keep reserves ample (Module 13).
 
 1. In 1914, cash was {{m12.cash_share_dec31}} per cent of the sheet; in
    2026, securities were {{m12.securities_share_2026}} per cent. Which of
@@ -270,18 +282,22 @@ distinction.[^m12l]
   each arrangement offered: who could get help, against what collateral,
   with what restrictions on paying out cash, and with what losses.
   *Prediction:* in a later strain of comparable size, such as 1920,
-  clearing-house members outside the System and member banks of like
-  size came through with similar access to cash, similar restrictions
-  and similar losses, so the discount window added little that the
-  clearing houses could not supply.
+  banks with strong private arrangements, clearing-house lending and
+  branches where the law allowed them, did about as well as member
+  banks of like condition with access to the discount window, once
+  allowance is made for which banks joined the System and for the legal
+  limits both groups faced.
 - **Monetarist.** What matters is what the sheet does to the quantity of
-  money: the reserves and notes it supplies. *Prediction:* changes in
-  the Reserve Banks' reserve deposits and notes came before changes in
-  bank deposits and prices.
-- **Keynesian.** A central bank that only waits to be asked cannot lean
-  against a slump. *Prediction:* in downturns after 1914, discounts fell
-  as borrowers retreated, unless the Reserve Banks bought securities on
-  their own.
+  money, relative to the demand for it: the reserves and notes it
+  supplies, and the bank deposits built on them. *Prediction:* sustained
+  changes in money relative to the demand for it, traced through the
+  Reserve Banks' reserve deposits and notes, explain later changes in
+  spending and prices better than rival shocks do.
+- **Keynesian.** A central bank that only waits to be asked may not keep
+  spending up in a slump; what counts is the whole response, not one
+  tool. *Prediction:* in downturns after 1914, spending held up better
+  when the Reserve Banks acted on their own, by buying securities or
+  easing terms, than when they only waited for discounts.
 - **Austrian.** A sheet that can grow at the central bank's own wish
   invites credit beyond savings. *Prediction:* the years when the
   Reserve Banks' investments grew fastest were followed by the sharpest
@@ -305,17 +321,18 @@ which held, and say what each reading predicts it would show.
 loans, which should not rise faster than before; the Board's in the
 member banks' borrowing from the Reserve Banks, which should stay small,
 and in their reserves above the new minimum. Both need weekly figures
-from before and after 16 November. (2) Compare stock with stock: less
-than $100 million of emergency currency still out against
-${{m12.notes_dec31}} million of new notes, at most about
-{{m12.emergency_left_ratio}} times as much. The dates are close, not
-identical (the notes are for 31 December, the withdrawals as of the
-report). The $380,000,000 is what was issued over the year, a flow, and
-cannot fairly be set against the notes out on one day. Either way, most
-of the country's elastic currency in 1914 came from the old system's
-tool, the Treasury's
-emergency currency under the Act of 1908, not from the new notes, which
-began only in November. (3) The gold fund, whose work was done before
+from before and after 16 November. (2) Stock with stock on one date
+would be fair, and these figures do not quite give it: the
+${{m12.notes_dec31}} million of notes is for 31 December, the less than
+$100 million of emergency currency still out is for the date of the
+report, early in 1915. A statement of money in circulation for a single
+date would settle the ratio. The $380,000,000 is what was issued over
+the year, a flow, and cannot fairly be set against notes out on one
+day. What the figures do settle is the timing: the emergency currency
+was issued after war began in Europe that summer, months before the
+Reserve Banks opened on 16 November. The elastic currency of the 1914
+crisis came from the old system's tool, the Treasury's emergency
+currency under the Act of 1908. (3) The gold fund, whose work was done before
 the opening, when the premium on exchange had gone; the cotton loan
 fund, sanctioned on 24 October; the revival of export trade, with which
 the opening was timed to coincide; the reserve cut on the opening day;
@@ -398,3 +415,9 @@ supply, for the multiplier and its assumptions.
 [^m12l]: College Board, *AP Macroeconomics Course and Exam Description*,
   effective Fall 2026, Unit 4, Topic 4.6, printed pp. 82–83 (paraphrased),
   <https://apcentral.collegeboard.org/media/pdf/ap-macroeconomics-course-and-exam-description.pdf>.
+[^m12m]: Jane Ihrig, Zeynep Senyuz and Gretchen C. Weinbach,
+  "Implementing Monetary Policy in an 'Ample-Reserves' Regime: The
+  Basics (Note 1 of 3)," FEDS Notes, Board of Governors, 1 July 2020,
+  read 20 December 2026,
+  <https://www.federalreserve.gov/econres/notes/feds-notes/implementing-monetary-policy-in-an-ample-reserves-regime-the-basics-note-1-of-3-20200701.html>;
+  the implementation note of 9 December 2026 (note above) for the tools.

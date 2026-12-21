@@ -34,10 +34,16 @@ its own lender.[^m9a]
 In the spring a farmer signs a note promising to pay {{m9.crop_note}} in
 six months, when the crop is sold. The bank *discounts* the note: it
 takes the interest off the face in advance, so the farmer receives less
-than {{m9.crop_note}} today and repays the full face later. At 6 per cent a year, the rate every
-Reserve Bank charged for farm paper on 1 January 1915, the interest for
-six months is {{m9.note_discount6}}, and the farmer receives
-{{m9.note_proceeds6}} today.
+than {{m9.crop_note}} today and repays the full face later. Suppose the
+farmer's bank discounts the note at 6 per cent a year, a made-up rate.
+The interest for six months is {{m9.note_discount6}}, and the farmer
+receives {{m9.note_proceeds6}} today.
+
+Two loans, two rates. The farmer borrows from a member bank, at
+whatever rate that bank charges. The member bank may then rediscount
+the note at its Reserve Bank, at the Reserve Bank's rate: for farm
+paper on 1 January 1915, 6 per cent at every Reserve Bank. A farmer did
+not borrow from a Reserve Bank.
 
 The six-month rule mattered to the farmer's bank. A note's term was
 counted on the day the Reserve Bank discounted it, so ordinary paper
@@ -148,6 +154,11 @@ give:
 | November | {{m9.mm_2024_nov}} | {{m9.mm_2025_nov}} | {{m9.mm_2026_nov}} | {{m9.sc_index_nov}} |
 | December | {{m9.mm_2024_dec}} | {{m9.mm_2025_dec}} | {{m9.mm_2026_dec}} | {{m9.sc_index_dec}} |
 
+December 2026 is the average of three weeks, to 16 December, not of a
+whole month. The level also fell over the three years, so the index
+describes the average shape of the season in these years, not a fixed
+one; the same index for January to November alone is a fair check.
+
 The repository's file is a frozen copy of the series as it stood when it
 was read; the live series can be revised, so a later download may differ
 slightly.
@@ -232,15 +243,18 @@ below the primary credit rate of {{m9.primary_rate_2026}}.[^m9h]
   money for a season; whether it matters for prices depends on whether
   spending and prices move with it within the year, and on whether it
   changes the growth of money from year to year. *Prediction:* the
-  seasonal swing in Reserve Bank credit left the year-to-year growth of
-  money and prices unchanged, and any rise in prices within the season
-  was reversed when the loans were repaid.
+  seasonal rise in Reserve Bank credit met the seasonal demand for money
+  without a lasting change in the growth of nominal spending or in
+  inflation.
 - **Keynesian.** Credit for planting keeps farm output and work going
   when money is tight. *Prediction:* in years of tight credit, farm
   output fell less where seasonal credit could be had.
-- **Austrian.** Long credit on land, cheap and easy, feeds booms in land
-  prices. *Prediction:* land values rose fastest where national banks'
-  farm-land loans grew fastest, and later fell hardest there.
+- **Austrian.** Long credit on land, made cheap relative to what saving
+  would supply, can feed a boom in land prices that later breaks; rising
+  land values can also draw more lending, so the order of events
+  matters. *Prediction:* where farm-land credit was easiest relative to
+  saving, its growth came before the rise in land values, and land
+  values later fell hardest there.
 - **Public choice.** The hypothesis is that senators from farm states
   traded their support for the bill for longer terms on farm loans.
   *Prediction:* the Senate's changes to the farm sections favored states

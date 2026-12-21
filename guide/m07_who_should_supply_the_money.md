@@ -114,7 +114,12 @@ stock of notes stays fixed.
 
 Under the real bills rule each shock stays, and the two together leave
 prices {{m7.rb_p10}} times where they began: in this toy path the
-shocks persist. (Fed random shocks instead of two fixed ones, it is the
+shocks persist. In symbols, with $s_t$ the shock in period $t$ (0.10
+in periods 1 and 6, otherwise zero), the real bills rule and a fixed
+stock of notes give
+
+$$P_t = P_{t-1}\,(1 + s_t) \qquad\text{and}\qquad P_t = \left[P_{t-1} + \tfrac{1}{2}\,(1 - P_{t-1})\right](1 + s_t).$$
+(Fed random shocks instead of two fixed ones, it is the
 logarithm of the price level that would follow a random walk, since
 each shock multiplies prices rather than adding to them.) With a fixed
 stock of notes, each shock fades by half each period: mean
@@ -188,8 +193,10 @@ securities were {{m7.h41_securities_pct}} per cent.[^m7c]
 ## How each school reads it
 
 - **Public backstop.** Notes issued by a central bank under public rules,
-  against collateral and gold, are safer than either alternative, and
-  their test is whether people can get them and pay with them in a run.
+  against good collateral, can be both trusted and supplied in a run; a
+  gold requirement adds to trust but can limit how many notes can be
+  issued when they are most needed. Their test is whether people can
+  get them and pay with them in a run.
   *Prediction:* in later strains, banks and the public could obtain the
   new notes when they needed them, and fewer payments failed than in
   the panics under the old notes.
@@ -201,14 +208,19 @@ securities were {{m7.h41_securities_pct}} per cent.[^m7c]
   gold link weakened, prices followed a broad measure of money, notes
   and bank deposits together, once changes in how fast it was spent are
   allowed for.
-- **Keynesian.** A note supply that stretches with trade steadies credit
-  and output. *Prediction:* the seasonal swing in interest rates shrank
-  after 1914 (Module 2).
-- **Austrian.** A note that cannot be turned into gold removes a check on
-  the issue of credit beyond what saving provides. *Prediction:* after
-  redemption in gold ended, credit grew faster relative to saving than
-  before, and the price level rose faster, once other shocks to prices
-  (wars, harvests, supply) are allowed for.
+- **Keynesian.** The question is less whether notes follow trade than
+  whether policy, monetary and fiscal, keeps spending up in a slump
+  without lasting inflation. An elastic note answers the seasons, not a
+  slump, and issue against trade bills leaves prices unanchored (Work the
+  numbers). *Prediction:* after 1914 the seasonal swing in interest rates
+  shrank (Module 2), while slumps were milder only where policy held up
+  total spending.
+- **Austrian.** The concern is credit issued beyond what voluntary saving
+  provides; a note that can be turned into gold is one check on it, not
+  the whole of it. *Prediction:* across regimes, periods when credit was
+  easiest relative to saving were followed by a shift toward long-lived
+  investment and later busts, once other shocks are allowed for; gold
+  convertibility, where it held, made such periods rarer.
 - **Public choice.** Board members are appointed by the President with
   the Senate's consent and answer to Congress, so those who appoint and
   oversee them can press them. *Prediction:* the supply of notes and

@@ -97,8 +97,6 @@ def numbers() -> dict[str, str]:
         out[f"m12.w{i}_notes"] = millions(n(row, "notes"))
         out[f"m12.w{i}_total"] = millions(n(row, "total_resources"))
         out[f"m12.w{i}_ok"] = "yes" if balances(row) else "no"
-    left = OTHER["emergency_currency"] - OTHER["emergency_withdrawn"]
-    out["m12.emergency_left_ratio"] = f"{left / n(last, 'notes'):.0f}"
     out["m12.state_members"] = f"{OTHER['state_banks_joined'] + OTHER['trust_companies_joined']:.0f}"
     # Part 3: the combined sheet of 16 December 2026.
     assets = H41["total_assets"]

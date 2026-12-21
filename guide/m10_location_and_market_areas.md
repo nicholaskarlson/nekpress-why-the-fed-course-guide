@@ -70,11 +70,13 @@ mail that left his town at seven in the evening reached Richmond the next
 morning, but reached Baltimore about noon, "most too late for the
 clearing."[^m10d] Missing the clearing cost a day. Take a made-up bank
 with {{m10.checks_per_day}} of checks in the mail each day and money worth
-{{m10.rate_pct}} per cent a year. A day's delay costs one day's
-interest, 1/365 of a year's, on each day's checks: ${{m10.day_cost}}.
-Over {{m10.business_days}} business days that comes to
-{{m10.year_cost}} (computed before the day's cost is rounded to the
-cent). Small for one bank; summed over hundreds of banks and
+{{m10.rate_pct}} per cent a year. Interest is reckoned by the calendar
+day, so a day's delay costs 1/365 of a year's interest on each day's
+checks: {{m10.checks_per_day}} × {{m10.rate}} ÷ 365 =
+${{m10.day_cost}}. The bank sends checks on each of
+{{m10.business_days}} business days a year, so the loss comes
+{{m10.business_days}} times: {{m10.year_cost}} (computed before the
+day's cost is rounded to the cent). Small for one bank; summed over hundreds of banks and
 every year, it is what the delegations meant by service.
 
 ::: further
@@ -257,14 +259,16 @@ by March 2010 almost all were processed as images.[^m10k]
   *Prediction:* when counties later asked to move from one district to
   another, they moved toward the city where their banks kept balances.
 - **Monetarist.** What matters is the quantity of money for the whole
-  country; where a head office sits changes little. *Prediction:* after
-  1914, money and prices in the district moved with the nation's, and
-  bank deposits and prices grew at about the same rate in the Baltimore
-  branch's territory and in Richmond's own.
+  country, relative to the demand for it; where a head office sits
+  changes little. *Prediction:* after 1914, national money and nominal
+  spending explain the district's prices and output better than the site
+  of its offices does; local differences in deposits, where they appear,
+  follow local trade rather than the head office.
 - **Keynesian.** A lender close to a region's trade can keep credit
   flowing when its trade slumps. *Prediction:* in regional downturns of
-  the 1920s, discounts rose most where the Reserve Bank's office sat in
-  the region's own trading city.
+  the 1920s, among similarly affected regions, credit and employment
+  held up better where banks had quicker access to a Reserve Bank
+  office.
 - **Austrian.** The knowledge that decides the best site is spread among
   thousands of banks and shows in what they pay for, such as balances
   kept where they earn no reserve credit; a committee can read some of

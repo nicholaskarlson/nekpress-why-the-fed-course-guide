@@ -15,8 +15,8 @@ with credit (Creative Commons Attribution 4.0).
 
 - **Principles of economics.** Use the core strand of each module beside
   your textbook's chapters on banks, money and the central bank.
-- **AP Macroeconomics.** Use the nine modules in the AP table below
-  with Units 4 and 5.
+- **AP Macroeconomics.** Use the modules in the AP table below as
+  historical cases beside Units 4 and 5.
 - **Money and banking.** Use the core strand and the boxes marked
   *Going further*.
 - **American economic history.** Lean on the exercises built on the
@@ -91,25 +91,25 @@ Pair each module with the chapters on its topic:
 
 ## In an AP Macroeconomics course
 
-Nine modules teach topics in the AP® Macroeconomics course framework,
-all in Unit 4 (Financial Sector) and Unit 5 (Long-Run Consequences of
-Stabilization Policies). Topic numbers and titles are those of the
-course and exam description effective Fall 2026.[^ap1]
+Nine modules connect to parts of five topics in the AP® Macroeconomics
+course framework, all in Unit 4 (Financial Sector) and Unit 5 (Long-Run
+Consequences of Stabilization Policies). They are cases that illustrate
+a topic, not complete treatments of it; the textbook supplies the rest.
+Topic numbers and titles are those of the course and exam description
+effective Fall 2026.[^ap1]
 
-| AP topic | Modules |
-| --- | --- |
-| 4.1 Financial Assets | 0, 1 |
-| 4.3 Definition, Measurement, and Functions of Money | 2, 3, 7 |
-| 4.4 Banking and the Expansion of the Money Supply | 2, 12 |
-| 4.6 Monetary Policy | 4, 8, 12, 13 |
-| 5.3 Money Growth and Inflation | 7 |
+| AP topic | Modules, and what they show | What the textbook supplies |
+| ---------------- | ---------------------------- | ---------------------- |
+| 4.1 Financial Assets | 0, 1: liquidity, deposits and a bank's balance sheet | Money, bonds and stocks compared by risk and return; the opportunity cost of holding money; bond prices and interest rates |
+| 4.3 Definition, Measurement, and Functions of Money | 2, 3, 7: what served as money in 1907 and 1914, and who issued it | The functions of money; M1, M2 and the monetary base |
+| 4.4 Banking and the Expansion of the Money Supply | 1: a bank's balance sheet; 2: required reserves; 12: the multiplier as a ceiling | Deposit-expansion calculations |
+| 4.6 Monetary Policy | 4, 8: historical comparison (rediscounting, district rates); 12: balance-sheet effects and settings with limited and ample reserves; 13: policy tools and lags | The graphs of the money and reserve markets; short-run effects on spending, output and prices |
+| 5.3 Money Growth and Inflation | 7: a historical case of a monetary anchor | Quantity-theory calculations with money, velocity, prices and real output |
 
 The AP course is taught from a college-level textbook; the guide is a
-supplement to read beside it. Module 12 sets the 1914 system, in which
-reserves were limited, beside today's, in which they are ample: the
-distinction the framework draws in Topic 4.6. Modules 5, 6, 9, 10 and
-11 fall outside the framework; they suit courses in money and banking
-and in economic history.
+supplement to read beside it. Modules 5, 6, 9, 10 and 11 fall outside
+the framework; they suit courses in money and banking and in economic
+history.
 
 AP® is a trademark registered by the College Board, which is not
 affiliated with, and does not endorse, this guide.

@@ -290,10 +290,22 @@ def test_g8b_second_read_additions():
         assert sum(int(n[f"m10.pts_{t}_{city}"]) for t in tags) == int(n[f"m10.{city}_points"])
         outside = sum(int(n[f"m10.pts_{t}_{city}"]) for t in tags if t not in ("md", "va"))
         assert outside == int(n[f"m10.outside_{city}_points"])
-    # Module 12: the stock-to-stock comparison replaces the flow-to-stock one.
+    # Module 12: no ratio of stocks dated differently, nor of a flow to a stock (G8e).
     n = balance_sheet.numbers()
-    assert "m12.emergency_ratio" not in n
-    assert n["m12.emergency_left_ratio"] == "26"
+    assert "m12.emergency_ratio" not in n and "m12.emergency_left_ratio" not in n
     # Module 13: the quarters' largest output is below the smooth cycle's height.
     n = policy_tools.numbers()
     assert float(n["m13.q_peak_output"]) < float(n["m13.amp_lag2"])
+
+
+def test_g8e_third_read_additions():
+    """Figures added in G8e, after the third blind read."""
+    # Module 11: the brief's eight figures, six in the table and two in the text, add to its total.
+    n = networks.numbers()
+    tags = ("minnesota", "north_dakota", "south_dakota", "montana", "wisconsin", "iowa", "washington", "other")
+    total = sum(int(n[f"m11.t_{t}_accounts"].replace(",", "")) for t in tags)
+    assert f"{total:,}" == n["m11.accounts_total"] == "3,329"
+    # Module 10: the day's cost as printed: checks x rate / 365.
+    n = market_areas.numbers()
+    checks = float(n["m10.checks_per_day"].strip("$").replace(",", ""))
+    assert f"{checks * float(n['m10.rate']) / 365:.2f}" == n["m10.day_cost"]

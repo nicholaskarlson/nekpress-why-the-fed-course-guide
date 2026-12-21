@@ -37,6 +37,7 @@ for (h in HEAD_OFFICE_HOURS) out[paste0("m10.edge_h", sprintf("%.0f", h))] <- sp
 daily <- CHECKS_PER_DAY * RATE / 365
 out["m10.checks_per_day"] <- money(CHECKS_PER_DAY)
 out["m10.rate_pct"] <- sprintf("%.0f", RATE * 100)
+out["m10.rate"] <- sprintf("%.2f", RATE)
 out["m10.business_days"] <- sprintf("%d", BUSINESS_DAYS)
 out["m10.day_cost"] <- sprintf("%.2f", daily)
 out["m10.year_cost"] <- money(daily * BUSINESS_DAYS)

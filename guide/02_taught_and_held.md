@@ -21,11 +21,12 @@ teaching a school, whose syllabi are sampled, how a survey question is
 worded. Reasonable people dispute those choices. Where a school has
 objected to a measure, its objection is given beside it.
 
-## Two questions
+## Three questions
 
-*Taught* asks what students meet: courses, textbooks, exams. *Held* asks
-what working economists accept, or use in their work. The two can
-differ. An instructor may teach the textbook a department has chosen
+*Taught* asks what students meet: courses, textbooks, exams. *Accepted*
+asks what working economists believe. *Used* asks what methods their
+work relies on. The three can differ, and each is measured and reported
+on its own. An instructor may teach the textbook a department has chosen
 while holding other views, and a reader may know a school well without
 accepting it. A firm's forecasting model shows the methods its
 forecasts use, and one model can combine parts of several schools; what
@@ -57,11 +58,13 @@ own population and date:
   degrees.[^tg4] 22 states required an economics course for high-school
   graduation in 2026, 4 fewer than in 2024.[^tg5]
 - **Readers in business and public life who study economics on their
-  own.** No count exists.
+  own.** We have found no reliable count of this group as defined here,
+  and the attention measures below do not count anyone who holds a
+  view.
 
 What could show each group's answer:
 
-| Group | What is taught | What is held or used |
+| Group | What is taught | What is accepted, or used in work |
 | ------------------ | ---------------------------- | ---------------------------------------- |
 | College teachers | Syllabi, textbook pages, named courses in catalogs | Surveys of economists; what each school publishes |
 | Government economists | — | The models agencies publish and use |
@@ -97,8 +100,13 @@ belongs to:
 
 The plan leads with agreement. Each statement is to be drawn from the
 school's own works (the reading list on the page "Schools of Thought on
-Money and Banking") and worded so that the school's defenders would sign
-it. A first draft of the statements, the codebook, is open for comment
+Money and Banking") and tried with several of the school's own writers
+and readers. No one statement can win every defender's assent, so
+disagreements about wording are published beside the counts, and
+agreement is reported for each statement, never as one share for a
+whole school. Where a school's position joins two claims, such as
+lending to sound banks in a run and insurance of deposits, each is
+asked separately. A first draft of the statements, the codebook, is open for comment
 (see "How to take part" below); no count will be made until it has been.
 
 The wording decides the result, as two cases show. In March 2019 the
@@ -111,10 +119,11 @@ country can pay for as much real spending as it likes by creating money.
 None of the panel members who answered agreed with either.[^tg6] Writers
 associated with Modern Monetary Theory replied that neither statement
 was a claim their school makes.[^tg7] A poll can measure agreement only
-with the statements it asks. Since the school's proponents do not
-accept those two statements as their view, the replies measure
-rejection of the statements, not of Modern Monetary Theory as its
-proponents state it. A codebook has to begin from claims that each
+with the statements it asks. Where the school's own writers reject the
+statements as descriptions of their view, as the reply cited does, the
+panel's answers show disagreement with those statements, not with a
+statement of Modern Monetary Theory that its proponents have accepted
+as theirs. A codebook has to begin from claims that each
 school's own proponents recognize.
 
 The same hazard caught this guide. A blind reader of an earlier draft
@@ -130,10 +139,10 @@ rewritten, and every finding and its answer are in the repository's
 | ---------------- | ------------------ | ---------------------------------------- |
 | Syllabi | Which books courses assign | Only syllabi posted in public. Open Syllabus, the largest collection, puts its coverage at around 6 per cent of the US curricular universe, cannot map its syllabi to class size or enrollment, and does not know how representative they are.[^tg8] A book on a syllabus may be there to be argued with. |
 | Textbook pages | The space each school is given in sampled assigned books | Space is attention, not agreement, and not a record of what students read |
-| College catalogs (a random sample, planned) | Courses named for a school | Most teaching of the schools happens inside general courses |
+| College catalogs (a random sample, planned) | Courses named for a school | Teaching of the schools may also happen inside general courses, which a catalog does not show; the content coding will estimate how much |
 | Surveys of economists | Agreement with each statement | Who answers may differ from who does not: a 2020–21 survey of members of the American Economic Association went to about 8,100 people and drew 1,770 replies[^tg9] |
 | Surveys of business economists | Agreement in business | Small panels: the February 2026 policy survey of the National Association for Business Economics summarized 152 members' replies[^tg10] |
-| Research by field code | What researchers publish on | A code names a topic, not a belief. One code of the *Journal of Economic Literature*, E12, covers Keynesian, Post-Keynesian and Modern Monetary Theory work together, so counts by code need sorting by hand[^tg11] |
+| Research by field code | What researchers publish on | A code names a topic, not a belief. One code of the *Journal of Economic Literature*, E12, covers Keynesian, Post-Keynesian and Modern Monetary Theory work together,[^tg11] and work on a school can also sit under other codes (papers on Modern Monetary Theory, for example, under E62 and B52 as well[^tg18]), so the relevant codes are searched and each work is read; no count by code is a count of adherents |
 | Attention | What readers look at | Attention is not agreement: a school in the news draws its critics' attention too |
 
 ## What will be reported, and when
@@ -272,3 +281,11 @@ it cannot.
 
 [^tg17]: Zenodo, "About communities," read 20 December 2026,
   <https://help.zenodo.org/docs/communities/about-communities>.
+
+[^tg18]: Codes as the authors gave them: L. Randall Wray, "Fiscal Reform
+  to Benefit State and Local Governments: The Modern Money Theory
+  Approach," Levy Economics Institute Working Paper 936 (2019), E62,
+  <https://levyweb.bard.edu/wp-content/uploads/2024/02/wp_936.pdf>; L.
+  Randall Wray, "The 'Kansas City' Approach to Modern Money Theory,"
+  Levy Economics Institute Working Paper 961 (2020), B52 and E12,
+  <https://www.levyinstitute.org/pubs/wp_961.pdf>.

@@ -123,6 +123,9 @@ d9 <- seq_len(length(acc) - 1)
 out["m11.rho_counts_d9"] <- sprintf("%.2f", spearman(acc[d9], votes[d9]))
 out["m11.rho_shares_d9"] <- sprintf("%.2f", spearman(acc[d9], (votes / ballots)[d9]))
 out["m11.accounts_total"] <- formatC(sum(accounts), format = "f", digits = 0, big.mark = ",")
+for (k in c("washington", "other")) {
+  out[paste0("m11.t_", k, "_accounts")] <- formatC(accounts[[k]], format = "f", digits = 0, big.mark = ",")
+}
 out["m11.accounts_mn_pct"] <- sprintf("%.1f", accounts[["minnesota"]] / sum(accounts) * 100)
 out["m11.iowa_chicago_pct"] <- sprintf("%.1f", other[["iowa_chicago"]] / other[["iowa_total"]] * 100)
 out["m11.iowa_twin"] <- sprintf("%.0f", other[["iowa_minneapolis"]] + other[["iowa_twin_cities"]])

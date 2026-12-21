@@ -60,6 +60,7 @@ def numbers() -> dict[str, str]:
     daily = CHECKS_PER_DAY * RATE / 365
     out["m10.checks_per_day"] = money(CHECKS_PER_DAY)
     out["m10.rate_pct"] = f"{RATE * 100:.0f}"
+    out["m10.rate"] = f"{RATE:.2f}"
     out["m10.business_days"] = str(BUSINESS_DAYS)
     out["m10.day_cost"] = f"{daily:.2f}"
     out["m10.year_cost"] = money(daily * BUSINESS_DAYS)

@@ -108,6 +108,12 @@ share *f* > *π* withdraws early, the bank must cut short
 
 $$c_2(f) = \frac{\left(I - \frac{Nfr - C}{L}\right) R}{N(1-f)}.$$
 
+Here *f* is the share that withdraws early and is paid in full, the
+bank cutting short as much of the project as it must. Put in the cases
+of the table above: *f* = 0.40 gives *c*~2~ = ${{m0.case40_waiter}} and
+*f* = 0.45 gives ${{m0.case45_waiter}}. The first is more than the
+promised ${{m0.r1}}, the second less, so the crossing lies between them.
+
 Setting *c*~2~(*f*) = *r* and solving for *f* gives the threshold
 
 $$f^{*} = \frac{rN - IR - CR/L}{rN\,(1 - R/L)},$$
@@ -249,12 +255,18 @@ could test.
 - **Keynesian.** A run cuts lending, and with it spending and jobs.
   *Prediction:* output falls with lending, and support for spending
   shortens the slump.
-- **Austrian.** Banks that lend long against short deposits, in a boom
-  fed by easy credit, are fragile by design. *Prediction:* runs follow
-  booms in credit.
+- **Austrian.** Credit made unusually cheap relative to voluntary saving
+  draws investment into long projects that cannot all be finished; banks
+  that funded such projects with deposits payable on demand are exposed
+  when that is found out. A run is the last step, not the test.
+  *Prediction:* the banks run on in a panic had lent more heavily into
+  projects begun when credit was unusually easy relative to saving, and
+  those projects later proved impossible to sustain.
 - **Public choice.** A guarantee changes who decides which banks
   survive, and officials answer to their own incentives. *Prediction:*
-  rescues favor banks with political weight.
+  among banks of like solvency, size and place in the payment system,
+  those with closer ties to the officials deciding were more likely to
+  be rescued.
 - **Modern Monetary Theory.** A government that issues its own currency
   can always make deposits good in that currency; the limit is real
   resources and inflation, and prices can rise where particular goods or

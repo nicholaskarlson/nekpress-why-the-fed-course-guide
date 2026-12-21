@@ -266,31 +266,42 @@ order, each set beside the schools page:
 - **Keynesian.** Spending can fall short of what the economy could
   produce, and a central bank should lean against slumps and booms with
   its judgment, acting on forecasts and alongside automatic stabilizers
-  in the budget. *Prediction:* early easing in a downturn shortens it,
-  and more so where forecasts were good.
+  in the budget. Uncertainty can raise the demand for liquidity and
+  weaken investment, so easing works only as far as those respond.
+  *Prediction:* where demand was clearly deficient, early easing
+  shortened the downturn, more so where forecasts were good.
 - **Monetarist.** Judgment acts with lags that are long, uncertain and
   changing, so even well-meant action can add to the swings it means to
   calm (the lag model above). Well-timed judgment can calm them; the
   claim is that a steady, announced rate of money growth does better on
-  average. *Prediction:* the worst slumps follow large mistakes in the
-  quantity of money.
-- **Austrian.** Credit created by a central bank beyond what savers
-  provide pushes interest rates below the rate that saving alone would
-  set; firms start long-lived projects that saving cannot finish, and
-  the boom must be corrected. *Prediction:* booms that end in busts are
-  preceded by credit growing faster than saving, with the excess going
-  into long-lived investment, and booms financed from saving end without
-  a comparable bust.
+  average. *Prediction:* the worst slumps follow large monetary
+  disturbances: falls in money relative to the demand to hold it,
+  including failures to meet a sharp rise in that demand.
+- **Austrian.** Sustained credit expansion by a central bank can hold
+  borrowing rates below the level consistent with voluntary saving; it
+  draws investment into a pattern of long-lived projects that cannot all
+  be completed or kept up, and the boom ends when that is found out.
+  *Prediction:* in busts attributed to credit-driven malinvestment,
+  credit expansion had pushed borrowing rates below levels consistent
+  with saving and induced investment that could not all be sustained
+  when financing conditions changed; booms financed from saving end
+  without a comparable bust.
 - **Public choice.** Officials at a central bank
   answer to their own incentives and to whoever can reward or punish
   them, so the rules that govern the bank matter as much as its theory.
-  *Prediction:* policy bends toward whoever holds power over the bank.
-- **Modern Monetary Theory.** A government that issues its own currency
-  is limited by what the economy can produce, not by its taxes, and the
-  central bank should keep borrowing cheap while the government spends
-  toward full employment. *Prediction:* such spending raises prices
-  first in the sectors whose capacity runs short, and more widely as
-  more of the economy's capacity comes into use.
+  *Prediction:* changes in who can reward or punish the bank's officials,
+  or in the rules they decide by, are followed by changes in policy that
+  the bank's stated goals alone do not explain.
+- **Modern Monetary Theory.** For the issuer of a currency that floats
+  and is not convertible, the limit on spending is real resources and
+  inflation, not tax revenue. Fiscal policy should aim at full
+  employment within those limits, adjusting spending and taxes when
+  resources or prices bind; many of the school's writers propose a
+  public job guarantee as an anchor for both employment and prices.
+  *Prediction:* when public spending, given taxes and other demand,
+  presses on the labor and materials available, prices rise broadly and
+  persist; bottlenecks and import costs can also start rises that
+  spread, so each rise is traced to its source.
 
 Two schools of the guide are not in the box, because the epilogue's
 question is how to use the tools, not whether to have them:
@@ -321,8 +332,11 @@ currency, rediscounting, the supervision of banking, and rates set to
 accommodate commerce and business. Its purposes were about the working
 of banks and credit; the goals of 1977 are about the whole economy. (3)
 The monetarist school's: growth of the money and credit aggregates in
-line with the economy's potential to produce is close to a money-growth
-rule. (4) 1933: who decides, by creating a committee for open market
+line with the economy's potential to produce is the language of a
+money-growth rule. The section stopped short of one, though: it also
+said that nothing in it required the ranges to be met if the Board and
+the committee judged that, because of changing conditions, they could
+not or should not be. (4) 1933: who decides, by creating a committee for open market
 operations. 1935: who decides again, by making the Board wholly
 appointed, removing the two Treasury officers and fixing the committee's
 membership. 1977: what it is for, by naming goals, and to whom it

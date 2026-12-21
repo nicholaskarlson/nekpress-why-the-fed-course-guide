@@ -59,7 +59,10 @@ Follow D's certificates from start to finish. *Issue:* D brings
 collateral worth {{m3.collateral}} to the committee and receives
 {{m3.debit}} of certificates. *Settlement:* at the clearing D hands them
 in where it would have paid cash, and they pass to the banks that are
-owed on net, here B and C. *Interest:* while they are out, D pays
+owed on net, here B and C. Bank A, the other bank that owes on net,
+settles in cash: A {{m3.net_A}}. So B and C together receive D's
+{{m3.debit}} in certificates and A's cash: B {{m3.net_B}} and C
+{{m3.net_C}}. *Interest:* while they are out, D pays
 {{m3.interest_month}} a month, which the holders earn. *Cancellation:*
 when D can pay its debt in cash, the certificates are paid off and
 cancelled, and D gets its collateral back. Nothing new is lent to
@@ -221,9 +224,12 @@ securities.[^m3f]
   restrict cash payments, and their own reserves were at stake.
   *Prediction:* the restriction protected member banks more than the
   interior correspondents that depended on them.
-- **Modern Monetary Theory.** Private money filled a gap the public
-  currency left. *Prediction:* where a public issuer can supply currency
-  on demand, private emergency money is not needed.
+- **Modern Monetary Theory.** Private emergency money filled a gap that
+  the public currency, tied to gold and bonds, left in 1907.
+  *Prediction:* where a public issuer supplies enough of the asset banks
+  settle in, on demand, emergency substitutes such as clearinghouse
+  certificates and pay checks are not needed, while ordinary bank
+  deposits and lending go on as before.
 
 **Exercise.** Take the second and fifth readings. Andrew named 53 cities
 whose banks never restricted payments; say how you would use them to test

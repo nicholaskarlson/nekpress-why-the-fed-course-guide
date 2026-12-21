@@ -64,9 +64,13 @@ keep gold from leaving the country or to draw gold in.[^m4b] Take a made-up
 lender with £100,000 who can lend for three months in London or in
 another money market at 4 per cent a year. Moving the money to London
 means shipping and insuring gold, at a made-up cost of half of one per
-cent of the sum: £{{m4.ship_cost}}.
+cent of the sum: £{{m4.ship_cost}}. A second made-up assumption keeps
+the table simple: that the lender earns the Bank's own rate in London.
+Market rates in London need not equal the Bank's rate, so in a fuller
+version the extra interest depends on how far the Bank's rate pulled
+market rates up with it.
 
-| London's bank rate | Extra interest from lending in London for three months | Worth moving the gold? |
+| London's rate (assumed equal to the bank rate) | Extra interest from lending in London for three months | Worth moving the gold? |
 | ---: | ---: | --- |
 | 4½ per cent | £{{m4.extra_45}} | no: less than the £{{m4.ship_cost}} it costs |
 | 7 per cent | £{{m4.extra_70}} | yes |
@@ -102,6 +106,10 @@ pounds.[^m4c]
 | 11 December | | £{{m4.gold_dec11_m}} million | 47 per cent |
 | End of January 1908 | 4 (reduced "gradually") | £{{m4.gold_jan_end_m}} million | 56.6 per cent |
 
+A London cable of 23 January 1908, printed in a newspaper two days
+later, also gives the rate as 4 per cent, the third cut since 1
+January.[^m4g]
+
 1. What happened to the Bank's gold in the week after its first increase
    of the rate? What happened in the five weeks after 7 November?
 2. The Bank said that from 7 November the inflow of gold was greater
@@ -124,8 +132,8 @@ comparison shows what changed. It shows a cause only if nothing else
 that matters changed at the same time. Here are the Bank's own figures,
 worked:
 
-- In the week from 31 October to 7 November, while the rate rose three
-  times, the Bank's gold *fell* by £{{m4.fall_m}} million,
+- From 31 October, when the rate went from 4½ to 5½ per cent, to 7
+  November, while it rose twice more, to 7 per cent, the Bank's gold *fell* by £{{m4.fall_m}} million,
   {{m4.fall_pct}} per cent.
 - In the {{m4.days_dec}} days from 7 November to 11 December it rose by
   £{{m4.rise_dec_m}} million, {{m4.rise_dec_pct}} per cent, or about
@@ -210,8 +218,12 @@ The same autumn of 1907 in London, read by each school.
   *Prediction:* a country with large branch banks and no central bank,
   such as Canada, came through 1907 about as well.
 - **Monetarist.** Under the gold standard, the Bank's rate served the
-  gold reserve, and the quantity of money followed. *Prediction:* the
-  money supply in Britain moved with the Bank's gold.
+  gold reserve; what matters for spending is how gold flows, the Bank's
+  reserve and bank deposits together changed the quantity of money
+  relative to the demand for it. *Prediction:* any slowing of British
+  spending after November 1907 followed a fall in money relative to the
+  demand for it, traced through gold, the Bank's reserve and bank
+  deposits.
 - **Keynesian.** A 7 per cent rate to defend gold raised the cost of
   borrowing for trade at home. *Prediction:* British trade and output
   slowed in the months after November 1907.
@@ -311,6 +323,10 @@ history and on monetary policy.
   <https://www.bankofengland.co.uk/about/history>; *Interviews*, printed
   p. 8.
 [^m4e]: Bank of England, "Our History," entry for 1946.
+[^m4g]: *Dominion* (Wellington), 25 January 1908, p. 5, "Financial
+  Outlook," cable from London dated 23 January, read in Papers Past
+  20 December 2026,
+  <https://paperspast.natlib.govt.nz/newspapers/DOM19080125.2.17>.
 [^m4f]: Bank of England, "Monetary policy," page last updated 16
   December 2026, read 18 December 2026, with its listed announcements of
   5 November and 17 December 2026,

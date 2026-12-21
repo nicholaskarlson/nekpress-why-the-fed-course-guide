@@ -28,8 +28,12 @@ rights* are the say in how it is run. Under the Act of 1913:
 | Cash-flow rights | A dividend of 6 per cent a year on paid-in stock, cumulative, and no more | Everything above the dividend, after half went to the surplus, as a franchise tax; whatever was left if a Reserve Bank closed |
 | Control rights | All the voting stock; they elected six of each Reserve Bank's nine directors | The Board of seven, appointed or sitting by office, with powers over the whole system; three directors at each Reserve Bank |
 
-The *residual claimant*, the one who takes what is left after everyone
-else is paid, was the United States, which took the rest as a franchise
+Follow one made-up year under the law. On {{m6.capital}} of capital
+the Reserve Banks earn {{m6.earnings}}. The member banks' dividend comes
+first, {{m6.law_dividend}}; half of what remains, {{m6.law_surplus}},
+goes to surplus; the other {{m6.law_us}} goes to the United States. The
+*residual claimant*, the one who takes what is left after everyone else
+is paid, was the United States, which took the rest as a franchise
 tax.[^m6a] That is a statement
 about who received the leftover earnings under the law, not about who
 benefited from the Reserve Banks' work.
@@ -171,8 +175,11 @@ dissolved has never been amended.[^m6c]
 ## How each school reads it
 
 - **Public backstop.** The Reserve Banks were public bodies with bank
-  shareholders. *Prediction:* when a Reserve Bank and the Board
-  disagreed, the Board's decision stood (Chapter 8 tests one case).
+  shareholders; what matters is whether their credit reached solvent
+  banks in a strain, quickly and on fair terms, whoever owned the stock.
+  *Prediction:* in the strains after 1914, otherwise similar member
+  banks got Reserve Bank credit with like speed and on like terms,
+  whatever their district's directors preferred.
 - **Free banking and private order.** National banks had to join or give
   up their charters, and the new body held public powers, the issue of
   Federal reserve notes among them. That is not a cooperative the banks
@@ -186,12 +193,14 @@ dissolved has never been amended.[^m6c]
 - **Keynesian.** What matters in a slump is whether credit and spending
   are kept up. A capped return to shareholders leaves a Reserve Bank
   freer to do that, though governance alone does not decide it.
-  *Prediction:* in the strains after 1914, Reserve Bank credit rose as
-  member banks' own lending fell, and sooner than private lenders'
-  did.
-- **Austrian.** Bank-owned lenders backed by public power lend cheaply to
-  their owners. *Prediction:* member banks borrowed most where Reserve
-  Bank rates were set lowest relative to market rates.
+  *Prediction:* in the strains after 1914, Reserve Bank credit helped
+  keep total credit and spending up, compared with a fair comparison
+  such as similar banks or regions with less access to it.
+- **Austrian.** Bank-owned lenders backed by public power can keep
+  credit cheaper than voluntary saving would. *Prediction:* where
+  Reserve Bank credit was cheapest relative to a rate consistent with
+  saving, member banks' lending grew most and shifted toward long-lived
+  projects that later proved impossible to sustain.
 - **Public choice.** Directors elected by members serve members.
   *Prediction:* where member-elected directors dominated, discount rates
   were set below what the Board preferred.
@@ -203,10 +212,11 @@ dissolved has never been amended.[^m6c]
   Banks, interest the Treasury pays on securities the Reserve Banks hold
   comes back to it, less costs and the dividend.
 
-**Exercise.** The public-choice and public-backstop readings predict
-opposite things about who prevailed when member-elected directors and
-the Board disagreed. Name the record, from Chapter 6's verdict, that
-would decide between them.
+**Exercise.** The public-choice reading predicts that member-elected
+directors set discount rates below what the Board preferred. Name the
+record, from Chapter 6's verdict, that would test it, and say what the
+public-backstop reading would want to know about the same months
+instead.
 
 ## Answers and further reading
 

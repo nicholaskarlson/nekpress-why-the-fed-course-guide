@@ -57,9 +57,14 @@ city stays a claim it can make; it is not cash the country bank holds.
 The cash that stands behind its reserve, in its own vault and in the two
 vaults above it, comes to {{m2.cash_total}} at the legal minimums:
 {{m2.cash_share_pct}} per cent.
-That is what the book's box means when it says the same cash in one New
-York vault can stand behind reserves counted by three banks. Each bank's
-reserve was real money under the law. The last line of the table is not
+Read it as claims and cash. The country bank holds a claim of $15,000 on
+the reserve city bank. That bank holds {{m2.rc_cash}} in its vault and a
+claim of {{m2.ny_deposit}} on the New York bank, which holds
+{{m2.ny_cash}} in its vault. Each bank counts its claims as reserve, but
+any given dollar of cash sits in one vault only. That is what the
+book's box means when it says the same cash in one New York vault can
+stand behind reserves counted by three banks. Each bank's reserve was
+real money under the law. The last line of the table is not
 what the country bank could draw: it could ask for its whole $15,000.
 It is the cash that would be on hand in the two city vaults, at the
 legal minimums, if every bank up the chain asked at once. What the
@@ -224,9 +229,12 @@ records could test.
   rose each autumn with the demand for it, the part of the seasonal swing
   in interest rates that came from scarce cash was smaller; seasonal
   demand for credit and risk could still move rates.
-- **Keynesian.** A higher interest rate in the autumn cut borrowing for
-  trade and investment. *Prediction:* business activity dipped when the
-  autumn rate rose most.
+- **Keynesian.** Where credit grew scarce and dear in the autumn,
+  borrowers who could not get it spent less, and the cut could spread
+  through incomes. A harvest raises both activity and the demand for
+  credit, so the season alone does not test this. *Prediction:* among
+  borrowers facing like seasonal demand, those with less access to
+  credit when rates rose cut their spending and output more.
 - **Austrian.** Reserves lent out in New York's call market were credit
   resting on other banks' reserves, not on savings. *Prediction:* call
   loans grew fastest when bankers' balances in New York were highest,

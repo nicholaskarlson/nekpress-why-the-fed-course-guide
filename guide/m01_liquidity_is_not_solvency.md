@@ -223,9 +223,10 @@ Questions:
 - **Keynesian.** The run cut lending and spending far from New York.
   *Prediction:* business activity fell where credit was cut, even where
   no bank failed.
-- **Austrian.** Credit grew faster than saving before the panic, and
-  the trust companies funded long and risky assets with deposits payable
-  on demand. *Prediction:* the institutions that failed held more assets
+- **Austrian.** The Austrian account holds that credit had grown faster
+  than voluntary saving before the panic, a premise the records must
+  test first, and that the trust companies funded long and risky assets
+  with deposits payable on demand. *Prediction:* the institutions that failed held more assets
   tied to the boom, such as loans against speculative securities, and
   less cash, than those that survived; growth alone does not test it.
 - **Public choice.** The remedies of 1907 were chosen by the people with

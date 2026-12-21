@@ -84,12 +84,12 @@ public. Whose interests each feature served is a separate question
 (Module 6 takes up one part of it). Four features, coded in the guide's
 data file (which writes the codes as *capture*, *mixed* and *public*):
 
-| Feature | 1912 plan | Code | 1913 law | Code |
-| --- | --- | --- | --- | --- |
-| Who drafted it | A senator and five others, three from New York banking houses, in a private week | banker | Committees of the House and Senate, reporting to Congress | public |
-| Who owned it | National banks only, 20 per cent of their capital | banker | Member banks, 6 per cent of capital and surplus | banker |
-| Who chose the district directors | Member banks elected all of them | banker | Member banks elected six of nine; the Board appointed three | mixed |
-| Who sat on the top board | Forty-six members, with government officers and members for interests other than banking; the President to choose the governor from the board's list | mixed | Seven: the Secretary of the Treasury, the Comptroller and five appointed by the President with the Senate's consent | public |
+| Feature (what it records) | 1912 plan | Code | 1913 law | Code |
+| -------------------- | ------------------------------ | -------- | ------------------------------ | -------- |
+| Who drafted it (process) | A senator and five others, three from New York banking houses, in a private week | banker | Committees of the House and Senate, reporting to Congress | public |
+| Who owned it (ownership) | National banks only, 20 per cent of their capital | banker | Member banks, 6 per cent of capital and surplus | banker |
+| Who chose the district directors (authority) | Member banks elected all of them | banker | Member banks elected six of nine; the Board appointed three | mixed |
+| Who sat on the top board (authority) | Forty-six members, with government officers and members for interests other than banking; the President to choose the governor from the board's list | mixed | Seven: the Secretary of the Treasury, the Comptroller and five appointed by the President with the Senate's consent | public |
 
 The tally, with the one hard case coded both ways:
 
@@ -99,9 +99,15 @@ The tally, with the one hard case coded both ways:
 | 1913 law, directors coded mixed (as above) | {{m5.law_capture}} | {{m5.law_mixed}} | {{m5.law_public}} |
 | 1913 law, directors coded banker control | {{m5.law_recoded_capture}} | {{m5.law_recoded_mixed}} | {{m5.law_recoded_public}} |
 
-Between 1912 and 1913 the score moved away from banker control on
-either coding.[^m5a] Whether the law then leans toward public control
-or ends in a tie depends on how the district directors are coded: by who elected them, member banks chose six of
+Read the rows one at a time first. They record different things: how
+the text was drafted, who owned the banks, and two kinds of authority.
+The drafting row also compares two different stages, a private first
+draft and Congress's public process. Row by row, three of the four
+moved away from banker control and none moved toward it.[^m5a] The tally
+adds the rows with equal weights; it is an exercise in coding, not a
+measure of overall control. On that tally, whether the law leans toward
+public control or ends in a tie depends on how the district directors
+are coded: by who elected them, member banks chose six of
 nine; by whom they were meant to represent, only three (Try it). Report
 both.
 
@@ -219,9 +225,11 @@ question.
   cured them without a new public body. *Prediction:* a country that had
   those freedoms and no central bank, such as Canada, showed few of the
   defects the commission listed in 1912.
-- **Monetarist.** Who drafted matters less than the rules for money the
-  law contained. *Prediction:* the law's rules on notes and reserves,
-  not its governance, explain what the system did in its first crises.
+- **Monetarist.** The rules for money the law contained matter most,
+  together with how the bodies that applied them carried them out.
+  *Prediction:* the law's note and reserve rules, as the Board and the
+  Reserve Banks applied them, explain what the system did in its first
+  crises better than who drafted the law.
 - **Keynesian.** The question is whether the new body could lean against
   a slump. *Prediction:* the 1913 law gave its banks tools for crises
   and seasons, not a mandate for employment or output.
@@ -229,10 +237,13 @@ question.
   easier terms than savers alone would supply. *Prediction:* after 1914,
   bank credit grew faster than saving, and the extra went mostly into
   long-lived investment and assets whose prices later fell.
-- **Public choice.** The capture theory itself. *Prediction:* across
-  the draft, the law's provisions, the first appointments and the
-  Board's early decisions, the choices favored the largest banks more
-  than the defects of 1912 required.
+- **Public choice.** The question is how the incentives of bankers,
+  legislators and officials, under the rules by which each stage was
+  decided, shaped the law. Capture is one result it tests for, not its
+  premise. *Prediction:* each change between the private draft and the
+  law moved toward the interests of those who decided at that stage,
+  and the provisions kept for the largest banks went further than the
+  defects of 1912 required.
 - **Modern Monetary Theory.** Money is a system of obligations: the
   government's own, and bank deposits that settle in them. The contest
   was over whose obligation would stand at the top of that system, an

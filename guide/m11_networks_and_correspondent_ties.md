@@ -142,6 +142,10 @@ Minneapolis, St. Paul or the "Twin Cities" as a vote for the Twin Cities:
 | Wisconsin | {{m11.t_wisconsin_accounts}} | {{m11.t_wisconsin_votes}} | {{m11.t_wisconsin_ballots}} | {{m11.t_wisconsin_share}} |
 | Iowa | {{m11.t_iowa_accounts}} | {{m11.t_iowa_votes}} | {{m11.t_iowa_ballots}} | {{m11.t_iowa_share}} |
 
+The brief's other two figures, {{m11.t_washington_accounts}} accounts
+in Washington and {{m11.t_other_accounts}} elsewhere, complete its
+{{m11.accounts_total}}.
+
 Two cautions. Wisconsin's accounts are for the whole state, but only its
 northern part voted in District No. 9. Iowa voted in District No. 7,
 Chicago's.
@@ -153,8 +157,11 @@ difference *d* between each state's two ranks, and compute Spearman's
 $$\rho = 1 - \frac{6\sum d^2}{n(n^2 - 1)},$$
 
 which is 1 when the two orders agree exactly and −1 when they are
-reversed. Accounts against votes gives $\rho =$ {{m11.rho_counts}}. Accounts
-against the share of a state's ballots gives {{m11.rho_shares}}.
+reversed. Accounts against votes gives $\rho =$ {{m11.rho_counts}}
+(six states; the accounts and the votes need not come from the same
+banks; both counts grow with a state's size, as the next paragraph
+shows). Accounts against the share of a state's ballots gives
+{{m11.rho_shares}}.
 
 Why does the agreement fall? Both counts grow with the number of banks
 in a state: a state with more banks has more accounts in Minneapolis and
@@ -289,7 +296,8 @@ assets and ranked {{m11.mpls_rank_2026}} (Module 8's file).[^m11m]
 - **Monetarist.** Reserves pyramided on a few hubs made the money stock
   swing when country banks pulled their balances (Module 2).
   *Prediction:* as reserves moved from correspondents to the Reserve
-  Banks, the autumn swings in country banks' reserves shrank.
+  Banks, the autumn swings in the money stock and in spending shrank; a
+  change in where reserves were held would not show this by itself.
 - **Keynesian.** A network spreads a shock from its hub to every spoke;
   a central bank can stop the spread by lending to the hub. *Prediction:*
   in later banking troubles, lending by country banks fell less where

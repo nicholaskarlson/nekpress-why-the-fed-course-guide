@@ -147,6 +147,8 @@ def numbers() -> dict[str, str]:
     out["m11.rho_counts_d9"] = f"{spearman(accounts[:-1], votes[:-1]):.2f}"
     out["m11.rho_shares_d9"] = f"{spearman(accounts[:-1], shares[:-1]):.2f}"
     out["m11.accounts_total"] = f"{sum(ACCOUNTS.values()):,.0f}"
+    for k in ("washington", "other"):
+        out[f"m11.t_{k}_accounts"] = f"{ACCOUNTS[k]:,.0f}"
     out["m11.accounts_mn_pct"] = f"{ACCOUNTS['minnesota'] / sum(ACCOUNTS.values()) * 100:.1f}"
     out["m11.iowa_chicago_pct"] = f"{OTHER['iowa_chicago'] / OTHER['iowa_total'] * 100:.1f}"
     out["m11.iowa_twin"] = f"{OTHER['iowa_minneapolis'] + OTHER['iowa_twin_cities']:.0f}"
