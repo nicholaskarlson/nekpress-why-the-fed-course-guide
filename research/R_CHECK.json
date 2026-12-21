@@ -1,24 +1,24 @@
 {
  "checked": "2026-12-20",
  "match": true,
- "numbers": 757,
- "numbers_sha256": "2eda814925cf2d348612d9405700b747b3142c7ea16f7b6a2b45cdea278cd1fb",
+ "numbers": 801,
+ "numbers_sha256": "a6ff99188dd5896c266b417a6aad53f4480f23721abb727444993961d70470df",
  "r_code_sha256": {
-  "balance_sheet.R": "80d438fbb60de526f62615489fc097318c4f434a348ff8e7fe742c4154db8b64",
+  "balance_sheet.R": "d250c124271941b97de6657e5f1cd33abda7278520eb2daf18a1aa0a92b74631",
   "bank_stress.R": "bca05f5838d30f3851e37d4c1bbcf7d2195df59c83485b1c180f1d840e6c2ac6",
   "central_bank.R": "cbd5d6daa23190bfb8e59b44a9c5539503cb41de184548af4e3d8e7b07973770",
   "clearing.R": "0b5ab0d92eb886d0d0de92e61b0511f8c1fe9ebcf3531364737f6649c0a8652f",
-  "districts.R": "e84a70f5c41f8952c8d1a51c3175abaff0de1c2ad71a3851c2533e74277ea0cf",
+  "districts.R": "68d24fda72e513f45491b08c0ce37ea555572e2a746450dca0f015639ea2f7ff",
   "farm_credit.R": "b2c205f21d55f8bb92870b9c6c30f23cc9b2a30c83770ea079b486b01a49d547",
   "guide_data.R": "2220182755c641f40ed1877a946075b97dec1878ba1d4b7b213879e27fe6c331",
-  "market_areas.R": "475c1113e2246d7046abc0bb46b9dae9a774c82d6fd47ae5f5aa404ba8035adb",
+  "market_areas.R": "8fc697c62b4efa255ad4f089e8e9b5b79c8f3b52ef0151d98c84a3d8e47fd77a",
   "networks.R": "2332a19a1eb33b90e40237c59f1c4db89627d0e789fa61a19d0a4918730acfe0",
   "note_issue.R": "da64d630f67915bc753e55e6134658cd32020f745054296d322721add7fbe755",
-  "ownership.R": "412e1a20d345d53a3a1164ab04b2fdfee8743aa96dee8a2f03acadf825f7ee25",
-  "policy_tools.R": "52f2485c51970ce1b1850b6963a3f0a47bebf9aada05aaae6b71edbcce5c0626",
+  "ownership.R": "a54560328e5af966dd4242a3b1e0c40fcce14159b4cb9afa82545350288d051d",
+  "policy_tools.R": "35f8ea9c214b34695c80030a0fda35806f2cd032fb10efdc92ba3f4677d97a0d",
   "regulation.R": "e33a906ed7bc58b7896925699282ce3684a3f52c2024a76b3e8c872296feb59c",
   "reserves.R": "23b3955ca7b1d322dd10bb6923e7df81613c00b5db2c01cf53a4709c1a6442c9",
-  "run_model.R": "3a500ed05c12b5ce0296f801f85ce863dee7d3c1415325b006831e0aa51ef626"
+  "run_model.R": "fa880ece8b19feacaf702e54b6649cffb060d47f9b139e31ad5bee8359262442"
  },
  "r_version": "R scripting front-end version 4.1.2 (2021-11-01)"
 }

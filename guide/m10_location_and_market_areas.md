@@ -48,8 +48,9 @@ office was better "because that is the court of last resort."[^m10c]
 Write their claim as a number. Suppose dealing with the head office,
 rather than a branch, is worth *h* hours of mail to a bank. If the head
 office is at Richmond and Baltimore has a branch, a bank deals with
-Richmond whenever ({{m10.line_hours}} − *x*) − *h* < *x*. The edge moves
-toward Baltimore by *h*/2:
+Richmond whenever ({{m10.line_hours}} − *x*) − *h* < *x*, that is,
+whenever *x* > ({{m10.line_hours}} − *h*)/2. The edge moves toward
+Baltimore by *h*/2:
 
 | Head office worth, in hours | 0 (the Secretary) | 1 | 2 |
 | --- | ---: | ---: | ---: |
@@ -69,9 +70,11 @@ mail that left his town at seven in the evening reached Richmond the next
 morning, but reached Baltimore about noon, "most too late for the
 clearing."[^m10d] Missing the clearing cost a day. Take a made-up bank
 with {{m10.checks_per_day}} of checks in the mail each day and money worth
-{{m10.rate_pct}} per cent a year. A day's delay costs ${{m10.day_cost}} on
-each day's checks, or {{m10.year_cost}} over {{m10.business_days}}
-business days. Small for one bank; summed over hundreds of banks and
+{{m10.rate_pct}} per cent a year. A day's delay costs one day's
+interest, 1/365 of a year's, on each day's checks: ${{m10.day_cost}}.
+Over {{m10.business_days}} business days that comes to
+{{m10.year_cost}} (computed before the day's cost is rounded to the
+cent). Small for one bank; summed over hundreds of banks and
 every year, it is what the delegations meant by service.
 
 ::: further
@@ -195,6 +198,19 @@ each, and Baltimore still has {{m10.baltimore_points_worst}} to
 Richmond's {{m10.richmond_points}}. The points result does not hang on
 the edge of the table.
 
+The points each state's banks gave the two leading candidates (3 for
+a first choice, 2 for a second, 1 for a third):
+
+| Banks of | Richmond | Baltimore |
+| --- | ---: | ---: |
+| District of Columbia | {{m10.pts_dc_richmond}} | {{m10.pts_dc_baltimore}} |
+| Maryland | {{m10.pts_md_richmond}} | {{m10.pts_md_baltimore}} |
+| Virginia | {{m10.pts_va_richmond}} | {{m10.pts_va_baltimore}} |
+| West Virginia | {{m10.pts_wv_richmond}} | {{m10.pts_wv_baltimore}} |
+| North Carolina | {{m10.pts_nc_richmond}} | {{m10.pts_nc_baltimore}} |
+| South Carolina | {{m10.pts_sc_richmond}} | {{m10.pts_sc_baltimore}} |
+| All six | {{m10.richmond_points}} | {{m10.baltimore_points}} |
+
 **Try it.** Leave out Maryland and Virginia and count points again. Who
 wins? (Answer: Richmond, {{m10.outside_richmond_points}} to
 {{m10.outside_baltimore_points}}. Baltimore's lead on points comes from
@@ -232,17 +248,19 @@ by March 2010 almost all were processed as images.[^m10k]
 ## How each school reads it
 
 - **Public backstop.** A lender of last resort must reach the district's
-  banks quickly in a run, so service decides. *Prediction:* in the
-  strains after 1914, banks nearer a head office borrowed sooner and more
-  than banks of the same size served by a branch.
+  banks quickly in a run, so service decides: how soon a bank can get
+  credit, and on what terms. *Prediction:* in the strains after 1914,
+  banks near a head office got credit sooner, or on easier terms, than
+  banks of the same size whose nearest office was a branch.
 - **Free banking and private order.** The banks' own trade had already
   drawn the market areas; the poll and the balances were the map.
   *Prediction:* when counties later asked to move from one district to
   another, they moved toward the city where their banks kept balances.
 - **Monetarist.** What matters is the quantity of money for the whole
   country; where a head office sits changes little. *Prediction:* after
-  1914, prices and bank deposits grew at about the same rate in the
-  Baltimore branch's territory and in Richmond's own.
+  1914, money and prices in the district moved with the nation's, and
+  bank deposits and prices grew at about the same rate in the Baltimore
+  branch's territory and in Richmond's own.
 - **Keynesian.** A lender close to a region's trade can keep credit
   flowing when its trade slumps. *Prediction:* in regional downturns of
   the 1920s, discounts rose most where the Reserve Bank's office sat in
@@ -285,7 +303,8 @@ balances. A loan shows where Richmond's banks reached; a balance shows
 where the southern banks chose to keep money, and a balance kept where it
 could not count as a reserve cost the bank something, so it is a revealed
 preference. Both figures are the committee's own, from reports it did not
-print. (4) Each candidate city's own state votes heavily for it, as a
+print, so both stand on the committee's word until the Comptroller's
+special reports of 13 January 1914 are found and the sums redone. (4) Each candidate city's own state votes heavily for it, as a
 candidate votes for himself. Leaving those states out asks how the rest
 of the district ranked the two, and the answer, about three to one, is
 the committee's.

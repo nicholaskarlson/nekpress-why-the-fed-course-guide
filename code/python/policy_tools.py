@@ -93,12 +93,15 @@ def numbers() -> dict[str, str]:
     # A worked case, quarter by quarter: lag 2, one whole cycle.
     w = 2 * math.pi / PERIOD
     out["m13.worked_lag"] = str(WORKED_LAG)
+    peak = 0.0
     for t in range(PERIOD):
         cycle = math.sin(w * t)
         effect = -STRENGTH * math.sin(w * (t - WORKED_LAG))
         out[f"m13.q{t}_cycle"] = f"{round(cycle, 10) + 0.0:.2f}"
         out[f"m13.q{t}_effect"] = f"{round(effect, 10) + 0.0:.2f}"
         out[f"m13.q{t}_output"] = f"{round(cycle + effect, 10) + 0.0:.2f}"
+        peak = max(peak, abs(cycle + effect))
+    out["m13.q_peak_output"] = f"{peak:.2f}"
     for lag in LAGS:
         out[f"m13.amp_lag{lag}"] = f"{amplitude(lag):.2f}"
         ratio, rho = simulate(lag)

@@ -55,7 +55,13 @@ group each gain *g* from a rule, and let *m* people each bear a cost *c*,
 with *ng* = *mc*. Suppose organizing costs each member *k*. Members of
 the first group organize if *g* > *k*; the second, only if *c* > *k*.
 With *n* small and *m* large, *g* = *mc*/*n* is large and *c* = *ng*/*m*
-is small, so for most values of *k* only the first group organizes. The
+is small, so for most values of *k* only the first group organizes.
+The rule that a group organizes if *g* > *k* is a simplification: a member may still wait
+for the others to pay, hoping to gain *g* without spending *k* (the
+*free-rider problem*), so even the small group may fail to act. Olson's
+point is that a small group overcomes it more easily, because each
+member's share of the gain is large and the others can see who did not
+pay. The
 public-interest theory needs a reason for the outcome to differ: for
 example, elected officials who answer to the many, or a crisis that
 makes the cost to the many visible all at once.
@@ -65,33 +71,37 @@ makes the cost to the many visible all at once.
 
 The book's box warns against declaring a winner. A careful reader keeps
 score feature by feature. That means turning words into data: reading
-each feature of the 1912 plan and the 1913 law and coding it by the
-theory it fits. The rule used here: a feature is coded *capture* if it
-puts the power it describes with banks or bankers, or was settled in
-private by a group drawn largely from banking; *public* if officials who
-answer to the President or Congress hold that power, or Congress settled
-it in public; and *mixed* if the power is split between the two. Four features, coded in the guide's data
-file:
+each feature of the 1912 plan and the 1913 law and coding who controls
+it, which is where each theory says to look first. The rule used here:
+a feature is coded *banker control* if it puts the power it describes
+with banks or bankers, or was settled in private by a group drawn
+largely from banking; *public control* if officials who answer to the
+President or Congress hold that power, or Congress settled it in public;
+and *mixed* if the power is split between the two. The codes record
+control and process, not results: a feature under public control can
+still serve the banks, and one under banker control can still serve the
+public. Whose interests each feature served is a separate question
+(Module 6 takes up one part of it). Four features, coded in the guide's
+data file (which writes the codes as *capture*, *mixed* and *public*):
 
 | Feature | 1912 plan | Code | 1913 law | Code |
 | --- | --- | --- | --- | --- |
-| Who drafted it | A senator and five others, three from New York banking houses, in a private week | capture | Committees of the House and Senate, reporting to Congress | public |
-| Who owned it | National banks only, 20 per cent of their capital | capture | Member banks, 6 per cent of capital and surplus | capture |
-| Who chose the district directors | Member banks elected all of them | capture | Member banks elected six of nine; the Board appointed three | mixed |
+| Who drafted it | A senator and five others, three from New York banking houses, in a private week | banker | Committees of the House and Senate, reporting to Congress | public |
+| Who owned it | National banks only, 20 per cent of their capital | banker | Member banks, 6 per cent of capital and surplus | banker |
+| Who chose the district directors | Member banks elected all of them | banker | Member banks elected six of nine; the Board appointed three | mixed |
 | Who sat on the top board | Forty-six members, with government officers and members for interests other than banking; the President to choose the governor from the board's list | mixed | Seven: the Secretary of the Treasury, the Comptroller and five appointed by the President with the Senate's consent | public |
 
 The tally, with the one hard case coded both ways:
 
-| | Capture | Mixed | Public |
+| | Banker control | Mixed | Public control |
 | --- | ---: | ---: | ---: |
 | 1912 plan | {{m5.plan_capture}} | {{m5.plan_mixed}} | {{m5.plan_public}} |
 | 1913 law, directors coded mixed (as above) | {{m5.law_capture}} | {{m5.law_mixed}} | {{m5.law_public}} |
-| 1913 law, directors coded capture | {{m5.law_recoded_capture}} | {{m5.law_recoded_mixed}} | {{m5.law_recoded_public}} |
+| 1913 law, directors coded banker control | {{m5.law_recoded_capture}} | {{m5.law_recoded_mixed}} | {{m5.law_recoded_public}} |
 
-Between 1912 and 1913 the score moved away from the capture theory on
-either coding.[^m5a] Whether the law then leans toward the
-public-interest theory or ends in a tie depends on how the district
-directors are coded: by who elected them, member banks chose six of
+Between 1912 and 1913 the score moved away from banker control on
+either coding.[^m5a] Whether the law then leans toward public control
+or ends in a tie depends on how the district directors are coded: by who elected them, member banks chose six of
 nine; by whom they were meant to represent, only three (Try it). Report
 both.
 
@@ -163,11 +173,11 @@ banks elected six of nine ({{m5.law_elected_pct}} per cent). But by
 statute only the three in class A represented the banks
 ({{m5.law_represent_banks_pct}} per cent); the three in class B had to
 be engaged in commerce, agriculture or another industry.[^m5c] Recode
-the feature from "mixed" to "capture", as a reader who counts who
-*elected* the directors might, and run the program. (Answer: the law
-becomes {{m5.law_recoded_capture}} capture and {{m5.law_recoded_public}}
-public, a tie. One coding choice decides whether the law leans toward
-one theory or neither.)
+the feature from "mixed" to banker control (`capture` in the data
+file), as a reader who counts who *elected* the directors might, and
+run the program. (Answer: the law becomes {{m5.law_recoded_capture}}
+banker control and {{m5.law_recoded_public}} public control, a tie. One
+coding choice decides whether the law leans one way or neither.)
 
 ## Then and now
 
@@ -197,9 +207,11 @@ belong to public choice and its critics; the others ask a different
 question.
 
 - **Public backstop.** The draft answered the defects the commission had
-  found (Module 4), whoever held the pen. *Prediction:* the plan's
-  features follow from the defects listed in 1912, not from the
-  drafters' interests.
+  found (Module 4), whoever held the pen. A feature can answer a defect
+  and serve its drafters too, so the test looks for features that
+  separate the two. *Prediction:* where a feature that answered a
+  listed defect cost the drafters' banks something, it stayed in the
+  plan.
 - **Free banking and private order.** The defects the commission listed
   came from law: unit banking, notes tied to bonds, and reserves pushed
   up a pyramid. Repealing those laws, and letting banks branch, issue
@@ -221,10 +233,12 @@ question.
   the draft, the law's provisions, the first appointments and the
   Board's early decisions, the choices favored the largest banks more
   than the defects of 1912 required.
-- **Modern Monetary Theory.** The real contest was over who would create
-  money: an association of banks, or the government. *Prediction:* the
-  fight between plan and law centered on whose obligation the notes would
-  be (Chapter 7).
+- **Modern Monetary Theory.** Money is a system of obligations: the
+  government's own, and bank deposits that settle in them. The contest
+  was over whose obligation would stand at the top of that system, an
+  association of banks' or the government's. *Prediction:* the fight
+  between plan and law centered on whose obligation the notes would be
+  (Chapter 7), and on how bank deposits would settle in them.
 
 **Exercise.** Take the public-choice reading. Using the scorecard above,
 say which features support it and which do not.
@@ -247,9 +261,12 @@ not draw the line.
 **Chapter 5's review questions.**
 
 1. The scorecard above gives the two columns. Ownership by banks and
-   election of directors by banks fit the capture theory; the public
-   Board appointed by the President and confirmed by the Senate fits the
-   public-interest theory; the plan's mixed national board fits both.
+   election of directors by banks put control with bankers, which is
+   what the capture theory looks for; the public Board appointed by the
+   President and confirmed by the Senate puts control with officials,
+   which is what the public-interest theory looks for; the plan's mixed
+   national board fits both. Neither column shows whose interests the
+   features served.
 2. Accept, from Warburg, who was there: that a week of work produced an
    agreed rough draft, that the meeting was kept secret, and that he
    disagreed on several points. Want a record of 1910 to confirm, from

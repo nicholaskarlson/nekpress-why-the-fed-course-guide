@@ -164,7 +164,9 @@ the state's ballots takes size out of one side. (Taking it out of the
 other would need the number of national banks in each state, which these
 files do not hold.) The agreement that is left is still strong: where
 more banks kept accounts in Minneapolis, a larger share voted for it.
-That is a statement about states, not about banks. A correlation across
+It is a description, not an estimate of cause: the accounts are still
+raw counts, not adjusted for the number of banks, and six states is a
+small number. It is also a statement about states, not about banks. A correlation across
 states cannot say that the banks with accounts in Minneapolis were the
 ones that voted for it; the accounts and the votes could come from
 different banks in the same state. Reading a link between individuals
@@ -298,9 +300,10 @@ assets and ranked {{m11.mpls_rank_2026}} (Module 8's file).[^m11m]
   ties did.
 - **Public choice.** The banks voted to keep their hubs, and a committee
   that wanted approval ratified their choice; the network's incumbents
-  shaped the map. *Prediction:* the cities that held the most bankers'
-  balances in 1913 got head offices, whatever their service (the box's
-  second view).
+  shaped the map alongside whatever service they gave. *Prediction:* the
+  cities that held the most bankers' balances in 1913 got head offices
+  even where measured service favored a rival (the box's second
+  view).
 - **Modern Monetary Theory.** Balances between banks are claims in a
   payments system that the currency's issuer can settle on its own books.
   *Prediction:* once the Reserve Banks settled payments between districts,

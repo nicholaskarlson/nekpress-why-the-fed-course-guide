@@ -84,7 +84,6 @@ for (i in seq_len(nw)) {
   out[paste0("m12.w", i, "_total")] <- mill(num(i, "total_resources"))
   out[paste0("m12.w", i, "_ok")] <- if (ok[i]) "yes" else "no"
 }
-out["m12.emergency_ratio"] <- sprintf("%.0f", other[["emergency_currency"]] / num(nw, "notes"))
 left <- other[["emergency_currency"]] - other[["emergency_withdrawn"]]
 out["m12.emergency_left_ratio"] <- sprintf("%.0f", left / num(nw, "notes"))
 out["m12.state_members"] <- sprintf("%.0f", other[["state_banks_joined"]] + other[["trust_companies_joined"]])

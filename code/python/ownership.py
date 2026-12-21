@@ -56,8 +56,10 @@ def numbers() -> dict[str, str]:
             out[f"m6.{v}_full_{part}"] = money(x)
         out[f"m6.{v}_small_dividend"] = money(PAID_IN * RULES[v]["dividend_pct"] / 100)
     for v in ("house", "law"):
+        base = split(v, CAPITAL * RATE)
         for part, x in split(v, CAPITAL * 0.12).items():
             out[f"m6.try12_{v}_{part}"] = money(x)
+            out[f"m6.try12_{v}_{part}_more"] = money(x - base[part])
     saving = MEMBER_LOANS * RATE_CUT
     out["m6.rate_cut_saving"] = money(saving)
     out["m6.rate_cut_law_us_loss"] = money(saving * RULES["law"]["excess_us_pct"] / 100)

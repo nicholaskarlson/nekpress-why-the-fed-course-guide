@@ -54,6 +54,8 @@ for (name in c("resources_1914", "capital_1914", "assets_2026", "capital_2026"))
   out[paste0("m8.", name, "_hhi")] <- sprintf("%.3f", cc[["hhi"]])
   out[paste0("m8.", name, "_eff")] <- sprintf("%.1f", cc[["eff"]])
   out[paste0("m8.", name, "_gap")] <- sprintf("%.0f", abs(cc[["total"]] - totals[[name]]))
+  out[paste0("m8.", name, "_ny_share")] <- sprintf("%.4f", ny / cc[["total"]])
+  out[paste0("m8.", name, "_ny_sq")] <- sprintf("%.4f", (ny / cc[["total"]])^2)
 }
 out["m8.resources_1914_total_m"] <- sprintf("%.1f", totals[["resources_1914"]] * 1e3 / 1e6)
 out["m8.assets_2026_total_tn"] <- sprintf("%.2f", totals[["assets_2026"]] / 1e6)
@@ -65,6 +67,7 @@ for (i in seq_len(nrow(banks))) {
   out[paste0("m8.t_", k, "_r90_nov16")] <- sprintf("%g", as.numeric(rates$r90_nov16[j]))
   out[paste0("m8.t_", k, "_r90_jan1")] <- sprintf("%g", as.numeric(rates$r90_jan1[j]))
   out[paste0("m8.t_", k, "_farm_jan1")] <- sprintf("%g", as.numeric(rates$farm_jan1[j]))
+  out[paste0("m8.t_", k, "_r90_changes")] <- sprintf("%d", as.integer(rates$r90_changes[j]))
   for (col in c("resources_1914", "capital_1914", "assets_2026", "capital_2026")) {
     out[paste0("m8.t_", k, "_", col)] <- formatC(as.numeric(banks[[col]][i]), format = "f", digits = 0, big.mark = ",")
   }

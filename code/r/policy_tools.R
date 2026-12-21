@@ -70,13 +70,16 @@ out["m13.cycles"] <- sprintf("%d", QUARTERS %/% PERIOD)
 out["m13.strength"] <- sprintf("%.1f", STRENGTH)
 w <- 2 * pi / PERIOD
 out["m13.worked_lag"] <- sprintf("%d", WORKED_LAG)
+peak <- 0
 for (t in 0:(PERIOD - 1)) {
   cyc <- sin(w * t)
   eff <- -STRENGTH * sin(w * (t - WORKED_LAG))
   out[paste0("m13.q", t, "_cycle")] <- sprintf("%.2f", round(cyc, 10) + 0)
   out[paste0("m13.q", t, "_effect")] <- sprintf("%.2f", round(eff, 10) + 0)
   out[paste0("m13.q", t, "_output")] <- sprintf("%.2f", round(cyc + eff, 10) + 0)
+  peak <- max(peak, abs(cyc + eff))
 }
+out["m13.q_peak_output"] <- sprintf("%.2f", peak)
 for (lag in LAGS) {
   out[paste0("m13.amp_lag", lag)] <- sprintf("%.2f", amplitude(lag))
   s <- simulate(lag)

@@ -64,7 +64,14 @@ owed on net, here B and C. *Interest:* while they are out, D pays
 when D can pay its debt in cash, the certificates are paid off and
 cancelled, and D gets its collateral back. Nothing new is lent to
 anyone outside the association: the certificates only move a settlement
-from today to later.
+from today to later. In this example they pass only among the member
+banks, at the clearing.
+
+| Step | D's collateral | The certificates | Who is owed what |
+| --- | --- | --- | --- |
+| Issue | Held by the committee | Held by D | Nothing yet |
+| Settlement | Held by the committee | Held by B and C, the banks owed on net | B and C hold claims on D, through the certificates, earning interest |
+| Cancellation | Back with D | Paid off and cancelled | Nothing: D has paid in cash |
 
 The 75 per cent is a cushion. The collateral could lose a quarter of its
 market value before the certificates stopped being covered. Chicago's
@@ -188,8 +195,12 @@ securities.[^m3f]
 
 - **Public backstop.** The clearinghouses helped their members, but the
   trust companies and the interior were outside the circle, and New
-  York's restriction cut the interior off. *Prediction:* panics ended
-  sooner once a public lender could reach every bank.
+  York's restriction cut the interior off. Which banks a public lender
+  can reach, directly or through a correspondent, decides how much it
+  helps; the Reserve Banks of 1914 lent only to their member banks.
+  *Prediction:* in later strains, banks with access to a Reserve Bank,
+  as members or through a member correspondent, fared better than
+  comparable banks without it.
 - **Free banking and private order.** The clearinghouses did much of a
   central bank's work without one. *Prediction:* cities that issued
   certificates early saw fewer failures than cities that did not (the

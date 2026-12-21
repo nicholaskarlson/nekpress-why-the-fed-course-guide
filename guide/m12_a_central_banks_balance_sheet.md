@@ -89,11 +89,13 @@ opening, {{m12.did_national}} per cent, while state banks' loans in the
 same towns rose from $20.0 million to $20.8 million, {{m12.did_state}}
 per cent. The state banks' change stands in for what would have
 happened to the national banks without the cut, and the difference,
-{{m12.did}} points, is the estimate of the cut's effect. Statisticians
+{{m12.did_national}} − {{m12.did_state}} = {{m12.did}} percentage
+points, is the estimate of the cut's effect. Statisticians
 call this a *difference in differences*.
 
 The test rests on one assumption: without the cut, the two groups'
-lending would have moved alike. Weekly figures from before 16 November
+lending would have grown at the same percentage rate (a *parallel
+trend*, here in percentage growth). Weekly figures from before 16 November
 can check whether they did. The test is also weakened if the comparison
 group gets part of the treatment, and in Portland it could: state and
 private banks could share in the new system through the national
@@ -111,8 +113,9 @@ banks (On the records, question 4).
 2. **How elastic?** On 31 December the Reserve Banks had
    ${{m12.notes_dec31}} million of Federal reserve notes in circulation.
    The Treasury had issued about $380,000,000 of emergency currency in
-   1914, roughly {{m12.emergency_ratio}} times as much; some $280,000,000 had been
-   withdrawn by the time of the report.[^m12e] What does the comparison
+   1914; by the time of the report some $280,000,000 had been withdrawn,
+   leaving less than $100,000,000 in circulation.[^m12e] Which two of
+   these amounts can fairly be compared, and what does the comparison
    say about where the country's elastic currency came from in 1914?
 3. **The Board's account.** The Board credited the fall in interest rates
    to "the added strength brought to our banking organization through the
@@ -152,7 +155,8 @@ weeks:[^m12i]
 | 31 Dec. | {{m12.w7_cash}} | {{m12.w7_bills}} | {{m12.w7_deposits}} | {{m12.w7_notes}} | {{m12.w7_total}} | {{m12.w7_ok}} |
 
 Millions of dollars; the Board printed thousands. Capital and other
-resources are in the data file.
+resources are in the data file. The last column checks every line of
+each week's sheet in the data file, not only the columns shown here.
 
 Of the {{m12.weeks}} weeks, {{m12.weeks_balanced}} balance. On 4
 December the printed system total of reserve deposits is
@@ -251,11 +255,14 @@ interest of 4.15 per cent on reserve balances.[^m12k]
 - **Free banking and private order.** The emergency of 1914 was met by
   private and Treasury tools before the Reserve Banks opened, and the new
   banks' first sheet shows little use. A fair test sets strains of like
-  size side by side, not a calm year against a panic. *Prediction:* in a
-  later strain of comparable size, such as 1920, clearing-house members
-  outside the System and member banks of like size came through with
-  similar losses, so the discount window added little that the clearing
-  houses could not supply.
+  size side by side, not a calm year against a panic, and compares what
+  each arrangement offered: who could get help, against what collateral,
+  with what restrictions on paying out cash, and with what losses.
+  *Prediction:* in a later strain of comparable size, such as 1920,
+  clearing-house members outside the System and member banks of like
+  size came through with similar access to cash, similar restrictions
+  and similar losses, so the discount window added little that the
+  clearing houses could not supply.
 - **Monetarist.** What matters is what the sheet does to the quantity of
   money: the reserves and notes it supplies. *Prediction:* changes in
   the Reserve Banks' reserve deposits and notes came before changes in
@@ -287,8 +294,15 @@ which held, and say what each reading predicts it would show.
 loans, which should not rise faster than before; the Board's in the
 member banks' borrowing from the Reserve Banks, which should stay small,
 and in their reserves above the new minimum. Both need weekly figures
-from before and after 16 November. (2) Most of the country's elastic
-currency in 1914 came from the old system's tool, the Treasury's
+from before and after 16 November. (2) Compare stock with stock: less
+than $100 million of emergency currency still out against
+${{m12.notes_dec31}} million of new notes, at most about
+{{m12.emergency_left_ratio}} times as much. The dates are close, not
+identical (the notes are for 31 December, the withdrawals as of the
+report). The $380,000,000 is what was issued over the year, a flow, and
+cannot fairly be set against the notes out on one day. Either way, most
+of the country's elastic currency in 1914 came from the old system's
+tool, the Treasury's
 emergency currency under the Act of 1908, not from the new notes, which
 began only in November. (3) The gold fund, whose work was done before
 the opening, when the premium on exchange had gone; the cotton loan

@@ -52,9 +52,11 @@ vault.[^m2b] At the legal minimums:
 | Cash the New York bank must hold against that deposit (25 per cent) | {{m2.ny_cash}} |
 | Cash in the two city vaults behind the country bank's $15,000 | {{m2.behind_balance}} |
 
-The country bank counts $25,000 of reserve. The cash that stands behind
-it, in its own vault and in the two vaults above it, comes to
-{{m2.cash_total}} at the legal minimums: {{m2.cash_share_pct}} per cent.
+The country bank counts $25,000 of reserve. Its $15,000 in the reserve
+city stays a claim it can make; it is not cash the country bank holds.
+The cash that stands behind its reserve, in its own vault and in the two
+vaults above it, comes to {{m2.cash_total}} at the legal minimums:
+{{m2.cash_share_pct}} per cent.
 That is what the book's box means when it says the same cash in one New
 York vault can stand behind reserves counted by three banks. Each bank's
 reserve was real money under the law. The last line of the table is not
@@ -233,9 +235,14 @@ records could test.
   balances. *Prediction:* the New York banks that paid interest on
   bankers' balances opposed changing the reserve rules.
 - **Modern Monetary Theory.** A currency tied to bonds and gold cannot
-  follow what the economy needs. *Prediction:* an issuer able to supply
-  currency on demand removes the seasonal squeeze without lasting
-  inflation.
+  follow what the economy needs. An issuer able to supply currency as
+  seasonal demand rises, and withdraw it as demand falls, can remove the
+  squeeze; whether prices rise then depends on spare capacity, on
+  bottlenecks at harvest, and on how the issue is withdrawn.
+  *Prediction:* after an elastic currency arrived, the seasonal swing in
+  interest rates shrank, and any rise in prices at harvest began where
+  labor, transport or other capacity ran short, spreading further only
+  where demand pressed on capacity more widely.
 
 **Exercise.** Choose the first two readings. Name the record, of 1907 or
 of the years after 1914, that would show which prediction held. (Further

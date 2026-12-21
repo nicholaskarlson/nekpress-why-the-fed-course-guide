@@ -55,7 +55,7 @@ quarters after the swing it answers. Running the model forward:
 
 | Lag, quarters | 0 | 1 | 2 | 3 | 4 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Size of the swings with policy | {{m13.amp_lag0}} | {{m13.amp_lag1}} | {{m13.amp_lag2}} | {{m13.amp_lag3}} | {{m13.amp_lag4}} |
+| Size of the swings with policy (the smooth cycle's height) | {{m13.amp_lag0}} | {{m13.amp_lag1}} | {{m13.amp_lag2}} | {{m13.amp_lag3}} | {{m13.amp_lag4}} |
 
 To see how a lag turns help into harm, follow one cycle quarter by
 quarter with a lag of {{m13.worked_lag}}. Each quarter, the policy's
@@ -73,8 +73,10 @@ In quarter 1 the economy is already rising, but the policy is still
 answering the fall of two quarters before, so it pushes output up
 further: {{m13.q1_output}} against {{m13.q1_cycle}} without policy. In
 quarter 3 it leans against the rise just as the rise is fading. The
-quarters sample the cycle; between them the swings reach
-{{m13.amp_lag2}}, the figure in the table above. Over the whole cycle
+quarters only sample the cycle. The largest output in this table is
+{{m13.q_peak_output}}; between the quarters the smooth cycle with
+policy reaches {{m13.amp_lag2}}, the size of the swings in the table
+above, at moments that fall between two quarters. Over the whole cycle
 the policy's effect is as often with the cycle as against it (their
 correlation is {{m13.rho_lag2}}; see Work the numbers), so it adds swings
 of its own and takes none away.
@@ -265,10 +267,12 @@ order, each set beside the schools page:
   its judgment, acting on forecasts and alongside automatic stabilizers
   in the budget. *Prediction:* early easing in a downturn shortens it,
   and more so where forecasts were good.
-- **Monetarist.** Judgment acts with long and uncertain
-  lags and is as likely to add to swings as to calm them; money should
-  grow at a steady, announced rate. *Prediction:* the worst slumps follow
-  large mistakes in the quantity of money.
+- **Monetarist.** Judgment acts with lags that are long, uncertain and
+  changing, so even well-meant action can add to the swings it means to
+  calm (the lag model above). Well-timed judgment can calm them; the
+  claim is that a steady, announced rate of money growth does better on
+  average. *Prediction:* the worst slumps follow large mistakes in the
+  quantity of money.
 - **Austrian.** Credit created by a central bank beyond what savers
   provide pushes interest rates below the rate that saving alone would
   set; firms start long-lived projects that saving cannot finish, and
@@ -306,10 +310,12 @@ reading needs the answer to be.
 
 ## Answers and further reading
 
-**"On the records".** (1) "A regulator that acts": the Board wanted the
-Reserve Banks' funds employed even when no member asked, which is the
-Board's view of Chapter 12 that a Reserve Bank must always be in the
-market. (2) None of them by name. The law of 1913 named an elastic
+**"On the records".** (1) "A regulator that acts", in a balanced sense:
+the Board said a Reserve Bank's resources should not lie idle, nor
+should all of them be in use all the time; a considerable part should
+normally be kept invested, even when no member asked, so that the bank
+was always in the market.[^m13m] That is the Board's view of Chapter
+12. (2) None of them by name. The law of 1913 named an elastic
 currency, rediscounting, the supervision of banking, and rates set to
 accommodate commerce and business. Its purposes were about the working
 of banks and credit; the goals of 1977 are about the whole economy. (3)
@@ -380,6 +386,7 @@ readings on the page "Schools of Thought on Money and Banking".
   for Wednesday, 16 December 2026, read 20 December 2026,
   <https://www.federalreserve.gov/releases/h41/current/h41.htm>.
 [^m13d]: *First Annual Report*, printed p. 16.
+[^m13m]: *First Annual Report*, printed p. 18.
 [^m13e]: *Federal Reserve Act*, Public Law 43 (23 December 1913), title,
   <https://fraser.stlouisfed.org/files/docs/historical/fr_act/1913_fedresact_publiclaw43.pdf>;
   § 14(d), as quoted in the *First Annual Report*, printed p. 10.

@@ -26,7 +26,7 @@ its own lender.[^m9a]
 
 | Need | Section | Lender | Longest term | Other limits |
 | --- | --- | --- | --- | --- |
-| Working capital: seed, feed and wages, repaid from the crop | § 13 | A Reserve Bank, rediscounting a member bank's paper | 90 days; {{m9.ag_months}} months for agricultural and live-stock paper | The Board set the room for longer farm paper at 25 per cent of each Reserve Bank's paid-in capital (Regulation No. 5, November 1914) |
+| Working capital: seed, feed and wages, repaid from the crop | § 13 | A Reserve Bank, rediscounting a member bank's paper | 90 days; {{m9.ag_months}} months for agricultural and live-stock paper | Farm paper of up to 90 days was rediscounted like other commercial paper; the Board limited farm paper of more than three but less than six months to 25 per cent of each Reserve Bank's paid-in capital (Regulation No. 5, November 1914) |
 | Land and improvements | § 24 | A national bank outside the central reserve cities, lending its own money | {{m9.land_years}} years | No more than half the land's actual value; a limit on the bank's total of such loans |
 
 ### A crop note
@@ -78,15 +78,17 @@ discount rate understates the cost of borrowing.
 
 ## On the records
 
-1. **Room for farm paper.** Regulation No. 5 let each Reserve Bank hold
-   six-month farm and live-stock paper up to 25 per cent of its paid-in
-   capital.[^m9b] At the end of 1914 that came to {{m9.reg5_total}} for
-   all twelve banks together, {{m9.reg5_of_resources_pct}} per cent of
-   their total resources, and {{m9.reg5_minneapolis}} at Minneapolis.
-   The House committee had guessed that loans on farm land under its
-   own section "might run as high as $150,000,000."[^m9c] How many times
-   the Reserve Banks' room for farm paper was that guess? What does the
-   comparison say about where the Act put farm credit?
+1. **Room for longer farm paper.** Regulation No. 5 let each Reserve
+   Bank rediscount farm and live-stock paper of more than three but less
+   than six months up to 25 per cent of its paid-in capital; the
+   regulation did not limit shorter farm paper.[^m9b] At the end of 1914 the limit came to
+   {{m9.reg5_total}} for all twelve banks together,
+   {{m9.reg5_of_resources_pct}} per cent of their total resources, and
+   {{m9.reg5_minneapolis}} at Minneapolis. The House committee had
+   guessed that loans on farm land by national banks under its own
+   section "might run as high as $150,000,000."[^m9c] How many times the
+   Reserve Banks' room for the longer farm paper was that guess? What
+   does the comparison say about where the Act put long farm credit?
 2. **Two lists of rates.** The Board printed separate tables for paper
    of over 60 to 90 days and for live-stock and agricultural paper of
    over 90 days.[^m9d] On 16 November 1914 each bank charged the same
@@ -184,8 +186,12 @@ Board's own table printed for that Wednesday.
 **Try it.** Find the peak month for each year separately. Does it move?
 (Answer: {{m9.sc_peak_month_2024}} in 2024, {{m9.sc_peak_month_2025}} in
 2025 and {{m9.sc_peak_month_2026}} in 2026. The peaks themselves shrank,
-from {{m9.sc_max_2024}} million dollars to {{m9.sc_max_2025}} and then
-{{m9.sc_max_2026}}: a season can hold steady while its size changes.)
+from {{m9.sc_max_2024}} million dollars (week of
+{{m9.sc_max_2024_date}}) to {{m9.sc_max_2025}} (week of
+{{m9.sc_max_2025_date}}) and then {{m9.sc_max_2026}} (week of
+{{m9.sc_max_2026_date}}): a season can hold steady while its size
+changes. The weekly figures are in the data file; the monthly averages
+in the table above cannot show a single week's peak.)
 
 ## Then and now
 
@@ -243,9 +249,11 @@ below the primary credit rate of {{m9.primary_rate_2026}}.[^m9h]
 - **Modern Monetary Theory.** Credit that finances real production while
   workers and land would otherwise sit idle need not raise prices in
   general, though prices of inputs that run short at harvest, such as
-  railway cars or hired labor, can still rise. *Prediction:* during the
-  seasonal peak in Reserve Bank credit, price rises were confined to
-  inputs in short supply.
+  railway cars or hired labor, can still rise, and the rise can spread
+  through costs and spending. *Prediction:* during the seasonal peak in
+  Reserve Bank credit, price pressure began in inputs in short supply,
+  and spread to prices in general only where demand pressed on capacity
+  more widely.
 
 **Exercise.** The book's box gives two readings of the farm sections,
 "the banker's rule" and "the farm vote." Name one record of 1915 that
@@ -255,8 +263,14 @@ show.
 ## Answers and further reading
 
 **"On the records".** (1) About {{m9.guess_over_reg5}} times. The Act
-put long farm credit with the member banks, on their own money, and gave
-the Reserve Banks only a small window for short farm paper. (2) At
+put long farm credit, on land, with the member banks and their own
+money. At the Reserve Banks, farm paper of up to 90 days could be
+rediscounted like other commercial paper; only the longer farm paper,
+of more than three but less than six months, was held to the 25 per
+cent limit, a small window
+beside the committee's guess for land loans. The comparison is of
+scale, not of like with like: land loans and crop paper of a few months are
+different credit. (2) At
 {{m9.spread_jan1_positive}} banks: by one point at
 {{m9.spread_jan1_one_banks}}, and by half a point at
 {{m9.spread_jan1_half_banks}}. Every bank charged 6 per cent for farm paper; the difference came

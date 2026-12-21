@@ -121,20 +121,20 @@ redone by hand:[^m8t]
 
 Discount rates, per cent a year:
 
-| Reserve Bank | 90 days, 16 Nov. 1914 | 90 days, 1 Jan. 1915 | Farm paper, 1 Jan. 1915 |
-| ---------------- | ---------: | ---------: | ---------: |
-| Boston | {{m8.t_boston_r90_nov16}} | {{m8.t_boston_r90_jan1}} | {{m8.t_boston_farm_jan1}} |
-| New York | {{m8.t_new_york_r90_nov16}} | {{m8.t_new_york_r90_jan1}} | {{m8.t_new_york_farm_jan1}} |
-| Philadelphia | {{m8.t_philadelphia_r90_nov16}} | {{m8.t_philadelphia_r90_jan1}} | {{m8.t_philadelphia_farm_jan1}} |
-| Cleveland | {{m8.t_cleveland_r90_nov16}} | {{m8.t_cleveland_r90_jan1}} | {{m8.t_cleveland_farm_jan1}} |
-| Richmond | {{m8.t_richmond_r90_nov16}} | {{m8.t_richmond_r90_jan1}} | {{m8.t_richmond_farm_jan1}} |
-| Atlanta | {{m8.t_atlanta_r90_nov16}} | {{m8.t_atlanta_r90_jan1}} | {{m8.t_atlanta_farm_jan1}} |
-| Chicago | {{m8.t_chicago_r90_nov16}} | {{m8.t_chicago_r90_jan1}} | {{m8.t_chicago_farm_jan1}} |
-| St. Louis | {{m8.t_st_louis_r90_nov16}} | {{m8.t_st_louis_r90_jan1}} | {{m8.t_st_louis_farm_jan1}} |
-| Minneapolis | {{m8.t_minneapolis_r90_nov16}} | {{m8.t_minneapolis_r90_jan1}} | {{m8.t_minneapolis_farm_jan1}} |
-| Kansas City | {{m8.t_kansas_city_r90_nov16}} | {{m8.t_kansas_city_r90_jan1}} | {{m8.t_kansas_city_farm_jan1}} |
-| Dallas | {{m8.t_dallas_r90_nov16}} | {{m8.t_dallas_r90_jan1}} | {{m8.t_dallas_farm_jan1}} |
-| San Francisco | {{m8.t_san_francisco_r90_nov16}} | {{m8.t_san_francisco_r90_jan1}} | {{m8.t_san_francisco_farm_jan1}} |
+| Reserve Bank | 90 days, 16 Nov. 1914 | 90 days, 1 Jan. 1915 | Times the 90-day rate changed in between | Farm paper, 1 Jan. 1915 |
+| ---------------- | ---------: | ---------: | ---------: | ---------: |
+| Boston | {{m8.t_boston_r90_nov16}} | {{m8.t_boston_r90_jan1}} | {{m8.t_boston_r90_changes}} | {{m8.t_boston_farm_jan1}} |
+| New York | {{m8.t_new_york_r90_nov16}} | {{m8.t_new_york_r90_jan1}} | {{m8.t_new_york_r90_changes}} | {{m8.t_new_york_farm_jan1}} |
+| Philadelphia | {{m8.t_philadelphia_r90_nov16}} | {{m8.t_philadelphia_r90_jan1}} | {{m8.t_philadelphia_r90_changes}} | {{m8.t_philadelphia_farm_jan1}} |
+| Cleveland | {{m8.t_cleveland_r90_nov16}} | {{m8.t_cleveland_r90_jan1}} | {{m8.t_cleveland_r90_changes}} | {{m8.t_cleveland_farm_jan1}} |
+| Richmond | {{m8.t_richmond_r90_nov16}} | {{m8.t_richmond_r90_jan1}} | {{m8.t_richmond_r90_changes}} | {{m8.t_richmond_farm_jan1}} |
+| Atlanta | {{m8.t_atlanta_r90_nov16}} | {{m8.t_atlanta_r90_jan1}} | {{m8.t_atlanta_r90_changes}} | {{m8.t_atlanta_farm_jan1}} |
+| Chicago | {{m8.t_chicago_r90_nov16}} | {{m8.t_chicago_r90_jan1}} | {{m8.t_chicago_r90_changes}} | {{m8.t_chicago_farm_jan1}} |
+| St. Louis | {{m8.t_st_louis_r90_nov16}} | {{m8.t_st_louis_r90_jan1}} | {{m8.t_st_louis_r90_changes}} | {{m8.t_st_louis_farm_jan1}} |
+| Minneapolis | {{m8.t_minneapolis_r90_nov16}} | {{m8.t_minneapolis_r90_jan1}} | {{m8.t_minneapolis_r90_changes}} | {{m8.t_minneapolis_farm_jan1}} |
+| Kansas City | {{m8.t_kansas_city_r90_nov16}} | {{m8.t_kansas_city_r90_jan1}} | {{m8.t_kansas_city_r90_changes}} | {{m8.t_kansas_city_farm_jan1}} |
+| Dallas | {{m8.t_dallas_r90_nov16}} | {{m8.t_dallas_r90_jan1}} | {{m8.t_dallas_r90_changes}} | {{m8.t_dallas_farm_jan1}} |
+| San Francisco | {{m8.t_san_francisco_r90_nov16}} | {{m8.t_san_francisco_r90_jan1}} | {{m8.t_san_francisco_r90_changes}} | {{m8.t_san_francisco_farm_jan1}} |
 
 Size: the 1914 figures are for 31 December 1914, in thousands of
 dollars; the 2026 figures are for 16 December 2026, in millions of
@@ -167,8 +167,9 @@ January 1915.[^m8f] For paper of over 60 to 90 days:
 | Range (points) | {{m8.r90_nov16_range}} | {{m8.r90_jan1_range}} |
 
 In six weeks {{m8.r90_banks_changed}} of the twelve banks changed this
-rate, {{m8.r90_changes}} times in all, each on its own date, and every
-change was a cut. Rates fell and spread apart: the range doubled.
+rate, {{m8.r90_changes}} times in all (the column of changes in the
+first table), each on its own date, and every change was a cut; the
+dates are in the data file. Rates fell and spread apart: the range doubled.
 
 **The weight, two dates.** The same report prints each bank's total
 resources and capital paid in at the end of each week; the table uses
@@ -182,6 +183,13 @@ assets and capital paid in; the table uses Wednesday, 16 December
 | Capital paid in, 1914 | {{m8.capital_1914_ny_pct}} | {{m8.capital_1914_hhi}} | {{m8.capital_1914_eff}} |
 | Total assets, 2026 | {{m8.assets_2026_ny_pct}} | {{m8.assets_2026_hhi}} | {{m8.assets_2026_eff}} |
 | Capital paid in, 2026 | {{m8.capital_2026_ny_pct}} | {{m8.capital_2026_hhi}} | {{m8.capital_2026_eff}} |
+
+One index worked through: in 1914 New York held a share of
+{{m8.resources_1914_ny_share}} of total resources; squared, that is
+{{m8.resources_1914_ny_sq}}. Doing the same for each of the twelve banks
+and adding the squares gives the Herfindahl index,
+{{m8.resources_1914_hhi}}, and 1 ÷ {{m8.resources_1914_hhi}} gives the
+effective number, {{m8.resources_1914_eff}}.
 
 Measured by resources, the twelve banks of 1914 were worth about
 {{m8.resources_1914_eff}} equal banks; measured by the capital the
@@ -282,10 +290,12 @@ New York.[^m8l]
 - **Public choice.** Each body seeks room for its own judgment, and
   crises are when the center gains power. *Prediction:* the laws that
   moved decisions to Washington followed crises.
-- **Modern Monetary Theory.** The rate is a policy choice of the
-  currency's issuer, and differences between districts add nothing.
-  *Prediction:* when rates became uniform, lending in each district
-  followed local demand, not a local rate.
+- **Modern Monetary Theory.** The policy rate is a choice of the
+  currency's issuer and is best set once for the whole country; local
+  conditions still shape who can borrow, and on what terms.
+  *Prediction:* when rates became uniform, local differences in lending
+  persisted, and followed local demand and access to credit rather than
+  the district rate.
 
 **Exercise.** The public-backstop and free-banking readings predict
 opposite things about district rates. Name the record of 1915 or 1916,

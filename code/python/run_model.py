@@ -74,6 +74,8 @@ def numbers() -> dict[str, str]:
         "m0.cash": f"{s['cash']:.2f}",
         "m0.invested": f"{s['invested']:.2f}",
         "m0.good_patient": f"{good:.2f}",
+        "m0.project_return": f"{s['invested'] * R:.2f}",
+        "m0.n_patient": f"{N * (1 - PI):.0f}",
         "m0.fstar_pct": f"{fstar * 100:.1f}",
         "m0.run_available": f"{run['available']:.2f}",
         "m0.run_paid": f"{int(run['paid_in_full'])}",

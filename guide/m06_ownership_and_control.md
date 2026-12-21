@@ -29,7 +29,10 @@ rights* are the say in how it is run. Under the Act of 1913:
 | Control rights | All the voting stock; they elected six of each Reserve Bank's nine directors | The Board of seven, appointed or sitting by office, with powers over the whole system; three directors at each Reserve Bank |
 
 The *residual claimant*, the one who takes what is left after everyone
-else is paid, was the public.[^m6a]
+else is paid, was the United States, which took the rest as a franchise
+tax.[^m6a] That is a statement
+about who received the leftover earnings under the law, not about who
+benefited from the Reserve Banks' work.
 
 ### One rule, three versions
 
@@ -128,12 +131,18 @@ split_earnings <- function(v, earnings, capital = CAPITAL, surplus_full = FALSE)
 ```
 
 **Try it.** Raise the earning rate from 9 to 12 per cent and run the
-program again. How much more does the United States get under the law,
-and how much do the member banks get by their balances under the House
-bill? (Answer: under the law, {{m6.try12_law_us}} to the United States;
-under the House bill, {{m6.try12_house_us}} to the United States and
-{{m6.try12_house_banks}} to member banks. The higher the earnings, the
-more the House's balance-sharing would have been worth to the banks.)
+program again. What does the United States get under the law, and what
+do the United States and the member banks (by their balances) get under
+the House bill, and how much more is each than at 9 per cent?
+
+| At 12 per cent | Amount | More than at 9 per cent |
+| ---------------------------------------------- | ---------------: | ---------------------: |
+| The law: the United States | {{m6.try12_law_us}} | {{m6.try12_law_us_more}} |
+| The House bill: the United States | {{m6.try12_house_us}} | {{m6.try12_house_us_more}} |
+| The House bill: member banks, by their balances | {{m6.try12_house_banks}} | {{m6.try12_house_banks_more}} |
+
+(The higher the earnings, the more the House's balance-sharing would
+have been worth to the banks.)
 
 ## Then and now
 
@@ -174,9 +183,12 @@ dissolved has never been amended.[^m6c]
 - **Monetarist.** Who owned the stock mattered less than the rules for
   the quantity of money. *Prediction:* the earnings rule made little
   difference to how much the Reserve Banks lent.
-- **Keynesian.** A capped return freed the Reserve Banks from having to
-  maximize profit. *Prediction:* in crises they lent on terms that a
-  profit-seeking bank would refuse.
+- **Keynesian.** What matters in a slump is whether credit and spending
+  are kept up. A capped return to shareholders leaves a Reserve Bank
+  freer to do that, though governance alone does not decide it.
+  *Prediction:* in the strains after 1914, Reserve Bank credit rose as
+  member banks' own lending fell, and sooner than private lenders'
+  did.
 - **Austrian.** Bank-owned lenders backed by public power lend cheaply to
   their owners. *Prediction:* member banks borrowed most where Reserve
   Bank rates were set lowest relative to market rates.

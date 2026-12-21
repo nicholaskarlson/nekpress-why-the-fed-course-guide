@@ -39,9 +39,11 @@ numbers).[^m4a]
 A *rediscount* turns a bank's good loan into cash. Take a made-up
 country bank that lends a customer {{m4.face}} on a bill due in three
 months, at 6 per cent a year. It pays the customer {{m4.to_customer}}:
-the face less three months' interest. If the bank needs cash before the
-bill is due, it can sell the bill to a central bank, which pays the face
-less three months' interest at *its* rate.
+the face less three months' interest: {{m4.face}} × 6 per cent × 3/12
+taken off the face. Suppose the bank needs cash at once, on the day it
+made the loan, so that all three months still remain. It can sell the
+bill to a central bank, which pays the face less three months' interest
+at *its* rate: {{m4.face}} × the rate × 3/12 taken off.
 
 | The central bank's rate | It pays the country bank | The country bank's gain or loss |
 | --- | ---: | ---: |
@@ -197,9 +199,10 @@ had set on 5 November.[^m4f]
 
 The same autumn of 1907 in London, read by each school.
 
-- **Public backstop.** One reserve and a lender ready to discount good
-  bills are what calmed London, on this reading; the warning about
-  before and after (Work the numbers) applies to it. *Prediction:* countries
+- **Public backstop.** On this reading, one reserve and a lender ready
+  to discount good bills are what calmed London, though the
+  before-and-after figures in Work the numbers cannot by themselves show
+  that they caused the calm. *Prediction:* countries
   with such a bank had fewer and shorter suspensions of payment (the
   book's Chapter 4 box).
 - **Free banking and private order.** London had other advantages:
@@ -212,12 +215,15 @@ The same autumn of 1907 in London, read by each school.
 - **Keynesian.** A 7 per cent rate to defend gold raised the cost of
   borrowing for trade at home. *Prediction:* British trade and output
   slowed in the months after November 1907.
-- **Austrian.** A lender that stands behind the banks lets them lend
-  on easier terms than savers alone would offer, and the cheap credit
-  goes into long projects that cannot all be finished. *Prediction:*
-  after such backing became expected, credit grew faster than saving,
-  and the extra credit went mostly into long-lived investment and
-  assets whose prices later fell.
+- **Austrian.** Lending to a sound bank in a panic, at a high rate and
+  on good security, is not the danger. The danger is that a lender
+  standing behind the banks comes to keep credit cheap in ordinary
+  times, below the rate that voluntary saving would set, and draws
+  investment into long projects that cannot all be finished.
+  *Prediction:* after such backing became expected, interest rates in
+  ordinary times fell below their earlier relation to saving,
+  investment shifted toward long-lived projects, and many of those
+  projects were later abandoned or left unfinished.
 - **Public choice.** Concentrating a country's reserve concentrates
   power. *Prediction:* the central bank's choices favored the largest
   banks and cities (the book's Chapter 4 box).

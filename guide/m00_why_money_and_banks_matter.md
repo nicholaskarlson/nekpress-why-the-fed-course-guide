@@ -50,9 +50,12 @@ returns ${{m0.R}} in period 2, but only ${{m0.L}} if the bank must cut
 the project short in period 1, as a bank must sell loans in a hurry.
 
 **When no one panics.** Only the early group withdraws. The project pays
-off, and each of the depositors who waited receives
-${{m0.good_patient}}, more than the ${{m0.r1}} they could have taken
-early. Waiting pays, so the patient wait.
+off: ${{m0.invested}} × {{m0.R}} = ${{m0.project_return}}, shared among
+the {{m0.n_patient}} depositors who waited, or ${{m0.good_patient}} each,
+more than the ${{m0.r1}} they could have taken early. Waiting pays, so
+the patient wait. In this model a bank is *sound* if it can pay every
+depositor what it promised when only those who truly need their money
+take it early; this bank can.
 
 **When enough people fear a run.** Suppose a depositor who could wait
 expects many others to withdraw early. Every early withdrawal beyond the
@@ -76,8 +79,10 @@ withdrawing at once than by waiting. So everyone runs.
 **The full run.** If all {{m0.n}} come in period 1, the bank has its
 cash plus the cut-short project: ${{m0.run_available}}. It pays
 {{m0.run_paid}} depositors in full, the next one ${{m0.run_partial}},
-and {{m0.run_nothing}} nothing. Nothing about the project changed. The
-bank was sound; it failed because people expected it to.
+and {{m0.run_nothing}} nothing. Nothing about the project changed.
+Inside the model, the bank was sound by the test above, and it failed
+because people expected it to. Whether real banks have failed this way,
+and how often, is a question for the records, not for the model.
 
 **Two ways to stop it.** In this model, a bank that pays only the first
 {{m0.pi_pct}} depositors who ask, and then suspends payment until period
@@ -85,8 +90,8 @@ bank was sound; it failed because people expected it to.
 That works only if the bank knows how many people truly need their money
 early. If it does not, suspension may turn away people in real need. A
 public guarantee of deposits, paid for by taxes if it is ever called on,
-also removes the reason to run, and it does not need to know that
-number. Each remedy has a cost. Suspension leaves some people without
+also removes the reason to run in the model, and it does not need to
+know that number. Each remedy has a cost. Suspension leaves some people without
 cash when they need it; a guarantee can let banks take risks they would
 not take if their depositors were watching. Diamond and Dybvig worked
 out this comparison in general. The 1907 chapters show the first remedy
@@ -126,8 +131,12 @@ The prologue's evidence comes from three kinds of record: a writer of
    three years after it, measured against the economy's earlier trend.
    In the median crisis the loss came to about 32 per cent of a year's
    trend output in high-income countries and about 11 per cent in low-
-   and middle-income countries.[^m0c] Why might a median be a better
-   summary than an average for losses like these?
+   and middle-income countries.[^m0c] (An example: if trend output is
+   $100 a year, four years' shortfalls that add up to $32 make a loss of
+   32 per cent of a year's output; that is not a fall of 32 per cent in
+   each year, and the authors do not say all of it was caused by the
+   crisis.) Why might a median be a better summary than an average for
+   losses like these?
 3. The same authors warn that the losses happened around the crises and
    were not all caused by them. Name two other things that could lower
    a country's output in the same years.
@@ -225,9 +234,14 @@ could test.
   way. Whether a given panic happened like that is for the records to
   show. *Prediction:* runs on banks that later proved solvent are rarer
   where depositors are insured.
-- **Free banking and private order.** Contracts and clearinghouses can
-  stop runs; suspension clauses are private remedies. *Prediction:*
-  where the law allows such private remedies, runs end sooner.
+- **Free banking and private order.** The rules banks work under shape
+  both the chance of a run and the harm it does: banks that may branch
+  hold varied loans and can move cash among offices, notes redeemable on
+  demand discipline issuers, clearinghouses pool reserves, and contracts
+  such as suspension clauses limit the damage once fear starts.
+  *Prediction:* banking systems whose laws allowed branching, note
+  issue and clearing arrangements had fewer and less harmful runs than
+  otherwise similar systems that did not.
 - **Monetarist.** A run matters most when it shrinks the quantity of
   money, as people swap deposits for cash. *Prediction:* the damage
   tracks the fall in money, and a central bank that replaces the lost

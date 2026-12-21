@@ -76,6 +76,14 @@ out["m10.outside_baltimore"] <- sprintf("%d", balt_out)
 out["m10.outside_ratio"] <- sprintf("%.1f", rich_out / balt_out)
 out["m10.outside_richmond_points"] <- sprintf("%.0f", score("richmond", POINTS, outside))
 out["m10.outside_baltimore_points"] <- sprintf("%.0f", score("baltimore", POINTS, outside))
+state_tags <- list(c("District of Columbia", "dc"), c("Maryland", "md"), c("Virginia", "va"),
+                   c("West Virginia", "wv"), c("North Carolina", "nc"), c("South Carolina", "sc"))
+for (pair in state_tags) {
+  rows <- poll[poll$state == pair[1], ]
+  for (city in c("richmond", "baltimore")) {
+    out[paste0("m10.pts_", pair[2], "_", city)] <- sprintf("%.0f", score(city, POINTS, rows))
+  }
+}
 for (pair in list(c("Maryland", "md"), c("Virginia", "va"))) {
   rows <- poll[poll$state == pair[1], ]
   out[paste0("m10.", pair[2], "_margin")] <- sprintf("%.0f", abs(score("baltimore", POINTS, rows) - score("richmond", POINTS, rows)))

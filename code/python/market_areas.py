@@ -30,6 +30,8 @@ BUSINESS_DAYS = 300
 CITIES = ("richmond", "baltimore", "washington")
 POINTS = (3, 2, 1)
 HOME = ("Maryland", "Virginia")  # the two candidates' own states
+STATE_TAGS = (("District of Columbia", "dc"), ("Maryland", "md"), ("Virginia", "va"),
+              ("West Virginia", "wv"), ("North Carolina", "nc"), ("South Carolina", "sc"))
 
 
 def edge(head_office_hours: float, line: float = LINE_HOURS) -> float:
@@ -100,6 +102,11 @@ def numbers() -> dict[str, str]:
     out["m10.outside_ratio"] = f"{rich_out / balt_out:.1f}"
     out["m10.outside_richmond_points"] = f"{score('richmond', POINTS, outside):.0f}"
     out["m10.outside_baltimore_points"] = f"{score('baltimore', POINTS, outside):.0f}"
+    # Points by state, so the Try it can be redone by hand.
+    for state, tag in STATE_TAGS:
+        rows = [r for r in POLL if r["state"] == state]
+        for city in ("richmond", "baltimore"):
+            out[f"m10.pts_{tag}_{city}"] = f"{score(city, POINTS, rows):.0f}"
     for state, tag in (("Maryland", "md"), ("Virginia", "va")):
         rows = [r for r in POLL if r["state"] == state]
         out[f"m10.{tag}_margin"] = f"{abs(score('baltimore', POINTS, rows) - score('richmond', POINTS, rows)):.0f}"

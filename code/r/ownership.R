@@ -38,8 +38,12 @@ for (v in rules$key) {
   out[paste0("m6.", v, "_small_dividend")] <- money(PAID_IN * pct_of(v, "dividend_pct"))
 }
 for (v in c("house", "law")) {
+  base <- split_earnings(v, CAPITAL * RATE)
   s <- split_earnings(v, CAPITAL * 0.12)
-  for (p in PARTS) out[paste0("m6.try12_", v, "_", p)] <- money(s[[p]])
+  for (p in PARTS) {
+    out[paste0("m6.try12_", v, "_", p)] <- money(s[[p]])
+    out[paste0("m6.try12_", v, "_", p, "_more")] <- money(s[[p]] - base[[p]])
+  }
 }
 saving <- MEMBER_LOANS * RATE_CUT
 out["m6.rate_cut_saving"] <- money(saving)

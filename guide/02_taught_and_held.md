@@ -2,9 +2,11 @@
 
 ## A note before the numbers
 
-How many people teach or hold a view says nothing about whether it is
-right. This guide tests each school by its predictions against the
-records, not by its following.
+How widely a view is taught or held does not establish that it is
+right; the reasons and evidence behind its acceptance have to be weighed
+on their own. This guide compares each school's stated predictions with
+the records, and says where the records cannot tell the explanations
+apart.
 
 This page sets out how one could measure how widely each school is
 taught and held in the United States. It is a plan, published before any
@@ -25,25 +27,32 @@ objected to a measure, its objection is given beside it.
 what working economists accept, or use in their work. The two can
 differ. An instructor may teach the textbook a department has chosen
 while holding other views, and a reader may know a school well without
-accepting it. An economist who forecasts for a living shows a school in
-the model the firm runs as much as in anything said on a survey, and one
-model can combine parts of several schools.
+accepting it. A firm's forecasting model shows the methods its
+forecasts use, and one model can combine parts of several schools; what
+the firm's economists believe takes a separate question.
 
 ## Five groups of people
 
 The answers differ from one group to another, so each group is measured
-on its own. How many there are, where a count exists:
+on its own. The groups are illustrative and partly overlap: a
+government economist may also teach, and a student may also read on
+the side. How many there are, where a count exists, with each count's
+own population and date:
 
 - **Economists who teach in colleges and universities.** 12,210
-  economics teachers in May 2023: 10,830 at colleges, universities and
-  professional schools and 1,360 at junior colleges.[^tg1]
+  postsecondary economics teachers in the United States in May 2023.
+  The two largest industries the Bureau lists, colleges, universities
+  and professional schools (10,830) and junior colleges (1,360), account
+  for 12,190 of them; the Bureau's industry figures need not add to the
+  national total.[^tg1]
 - **Economists in government.** Of about 18,600 economist jobs in 2025,
   26 per cent were in the federal government, 14 per cent in state and
   9 per cent in local government.[^tg2]
 - **Economists in business.** From the same count, 22 per cent were in
   consulting firms and 9 per cent in finance and insurance.
-- **Students.** 176,938 students sat the AP Macroeconomics exam in May
-  2025, worldwide.[^tg3] 30,232 economics degrees went to US citizens and
+- **Students.** 176,938 students worldwide sat the AP Macroeconomics
+  exam in May 2025; the table gives no figure for the United States
+  alone.[^tg3] 30,232 economics degrees went to US citizens and
   permanent residents in 2023–24, 92.2 per cent of them bachelor's
   degrees.[^tg4] 22 states required an economics course for high-school
   graduation in 2026, 4 fewer than in 2024.[^tg5]
@@ -61,23 +70,30 @@ What could show each group's answer:
 | Readers on their own | — | Attention, not belief: bestseller lists, library holdings, page views, search interest; for public life, mentions in the *Congressional Record* and who testifies before Congress |
 
 The Bureau of Labor Statistics counts college teachers of economics
-apart from economists, which happens to match the first three groups.
-Many people trained in economics work under other titles, such as
-analyst or strategist, and are in neither count.
+apart from economists. Its categories are job titles, not the groups
+above: many people trained in economics work under other titles, such
+as analyst or strategist, and are in neither count.
 
 ## What counts as each school
 
 There are three ways to decide what a course, a person or a model
 belongs to:
 
-1. **Self-description.** Each person names a school. The categories are
-   clear, but few surveys ask, and many economists would name none.
+1. **Self-description.** Each person names a school, several, or none.
+   The labels are ambiguous and overlap ("public backstop" names a
+   policy position, "public choice" an approach to institutions), so
+   they are recorded as given, without forcing one school on anyone.
+   Few surveys ask.
 2. **Agreement.** Each school's central claims are written as
    statements, and the measure is how many agree with each. Many
    economists will agree with statements from several schools, so the
-   shares need not add to 100 per cent. That is a finding, not a flaw.
+   shares need not add to 100 per cent. Agreeing with a statement is not
+   the same as holding a school's theory, so the plan reports agreement
+   with each statement as worded and labels no one an adherent.
 3. **Content.** Pages of a textbook, courses in a catalog, equations in a
-   model.
+   model. Content shows the methods and topics in use, not anyone's
+   commitments; it is coded separately, and the coding rules and the
+   uncertain cases are published.
 
 The plan leads with agreement. Each statement is to be drawn from the
 school's own works (the reading list on the page "Schools of Thought on
@@ -94,9 +110,12 @@ worry about deficits because it can always create money, and that such a
 country can pay for as much real spending as it likes by creating money.
 None of the panel members who answered agreed with either.[^tg6] Writers
 associated with Modern Monetary Theory replied that neither statement
-was a claim their school makes.[^tg7] Which side described the school
-correctly is the kind of question a codebook has to settle before any
-count is made.
+was a claim their school makes.[^tg7] A poll can measure agreement only
+with the statements it asks. Since the school's proponents do not
+accept those two statements as their view, the replies measure
+rejection of the statements, not of Modern Monetary Theory as its
+proponents state it. A codebook has to begin from claims that each
+school's own proponents recognize.
 
 The same hazard caught this guide. A blind reader of an earlier draft
 found that it gave rival schools predictions their defenders would not
@@ -109,26 +128,31 @@ rewritten, and every finding and its answer are in the repository's
 
 | Measure | What it shows | Its known lean |
 | ---------------- | ------------------ | ---------------------------------------- |
-| Syllabi | Which books courses assign | Only syllabi posted in public; Open Syllabus, the largest collection, estimates that it holds about 6 per cent of US courses.[^tg8] A book on a syllabus may be there to be argued with. |
-| Textbook pages | What students read | Pages measure attention, not agreement |
+| Syllabi | Which books courses assign | Only syllabi posted in public. Open Syllabus, the largest collection, puts its coverage at around 6 per cent of the US curricular universe, cannot map its syllabi to class size or enrollment, and does not know how representative they are.[^tg8] A book on a syllabus may be there to be argued with. |
+| Textbook pages | The space each school is given in sampled assigned books | Space is attention, not agreement, and not a record of what students read |
 | College catalogs (a random sample, planned) | Courses named for a school | Most teaching of the schools happens inside general courses |
 | Surveys of economists | Agreement with each statement | Who answers may differ from who does not: a 2020–21 survey of members of the American Economic Association went to about 8,100 people and drew 1,770 replies[^tg9] |
 | Surveys of business economists | Agreement in business | Small panels: the February 2026 policy survey of the National Association for Business Economics summarized 152 members' replies[^tg10] |
-| Research by field code | What researchers publish | One code of the *Journal of Economic Literature*, E12, covers Keynesian, Post-Keynesian and Modern Monetary Theory work together, so counts by code need sorting by hand[^tg11] |
+| Research by field code | What researchers publish on | A code names a topic, not a belief. One code of the *Journal of Economic Literature*, E12, covers Keynesian, Post-Keynesian and Modern Monetary Theory work together, so counts by code need sorting by hand[^tg11] |
 | Attention | What readers look at | Attention is not agreement: a school in the news draws its critics' attention too |
 
 ## What will be reported, and when
 
-- For each group and each school, a range across the measures, not a
-  single number.
+- Each measure on its own, with its unit, population, date and
+  uncertainty. A range is given only for measures of the same quantity
+  with comparable denominators.
 - No totals across groups. The groups differ in size and in kind, so
   their figures are never added together.
-- Where the measures disagree, the page says so; the disagreement is
-  itself a finding.
-- Earlier years, with the same tools, where the records allow. The
-  survey of economists, for one, goes back to 1976.[^tg12]
-- Every school measured with the same instruments, and no labels for
-  today's political camps.
+- Where the measures disagree, the page says so, and asks first whether
+  the disagreement comes from different populations, different concepts
+  (teaching, use, attention and belief are different things) or error
+  in measurement, before reading anything into it.
+- Earlier years only where the questions and populations can be shown
+  to be comparable; other rounds are given as historical context. The
+  survey of economists, for one, has rounds back to 1976.[^tg12]
+- The same rules of sampling and reporting for every school, with
+  questions that each school recognizes beside the common ones, and no
+  labels for today's political camps.
 
 The plan is in this version. The counts come in a later version, after
 readers have had time to object to the plan.
@@ -137,14 +161,14 @@ readers have had time to object to the plan.
 
 The discussion, and every file behind this page, are on **GitHub**, at
 <https://github.com/nicholaskarlson/econ-ideas>. GitHub is a free website where
-people keep files in public along with a record of every change ever
-made to them. The plan, the codebook, the data and the programs sit
-beside the conversation, so anyone who disputes a figure can point to
-the file and line it came from, and nothing can be quietly changed.
+people keep files in public, together with a public record of each
+change saved there. The plan, the codebook, the data and the programs
+sit beside the conversation, so anyone who disputes a figure can point
+to the file and line it came from, and see when it changed.
 Anyone can read it without an account; to post, you need a free GitHub
 account, and your user name is public. Each release is also archived on
-Zenodo with its own DOI, so the record does not depend on any one
-website.
+Zenodo with its own DOI, a fixed copy that later changes do not touch,
+so the record does not depend on any one website.
 
 What the buttons on a GitHub repository do:
 
@@ -156,12 +180,13 @@ What the buttons on a GitHub repository do:
   school can propose fairer wording), and General.[^tg14]
 - **Issues** is for a single, specific error.
 - **Watch** sends you a notice of new activity.[^tg15]
-- **Star** saves the repository to your list and shows the author it was
-  useful.[^tg16] If you find the work useful, please star it.
+- **Star** saves the repository to your list and shows its author that
+  you are interested; it is a bookmark, not a sign of agreement or
+  use.[^tg16] If you would like to follow the work, please star it.
 
-The rules of the discussion are the series' own: name ideas, not
-tribes; no party politics; give a source for any claim of fact; disagree
-with claims, not people.
+The rules of the discussion are the series' own: discuss claims and
+evidence, not people or affiliations; no party politics; give a source
+for any claim of fact.
 
 If you publish your own counts or replications on Zenodo, you can submit
 them to the NEKpress Research community there,

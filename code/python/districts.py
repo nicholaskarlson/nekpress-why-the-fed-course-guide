@@ -81,6 +81,8 @@ def numbers() -> dict[str, str]:
         out[f"m8.{name}_hhi"] = f"{hhi:.3f}"
         out[f"m8.{name}_eff"] = f"{eff:.1f}"
         out[f"m8.{name}_gap"] = f"{abs(total - TOTALS[name]):.0f}"
+        out[f"m8.{name}_ny_share"] = f"{ny / total:.4f}"
+        out[f"m8.{name}_ny_sq"] = f"{(ny / total) ** 2:.4f}"
     out["m8.resources_1914_total_m"] = f"{TOTALS['resources_1914'] * 1e3 / 1e6:.1f}"
     out["m8.assets_2026_total_tn"] = f"{TOTALS['assets_2026'] / 1e6:.2f}"
     out["m8.equal_share_pct"] = f"{100 / len(BANKS):.1f}"
@@ -92,6 +94,7 @@ def numbers() -> dict[str, str]:
         out[f"m8.t_{k}_r90_nov16"] = f"{float(rate[k]['r90_nov16']):g}"
         out[f"m8.t_{k}_r90_jan1"] = f"{float(rate[k]['r90_jan1']):g}"
         out[f"m8.t_{k}_farm_jan1"] = f"{float(rate[k]['farm_jan1']):g}"
+        out[f"m8.t_{k}_r90_changes"] = str(int(rate[k]["r90_changes"]))
         for col in ("resources_1914", "capital_1914", "assets_2026", "capital_2026"):
             out[f"m8.t_{k}_{col}"] = f"{float(b[col]):,.0f}"
     return out

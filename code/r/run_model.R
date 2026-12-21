@@ -53,6 +53,8 @@ out <- c(
   "m0.cash" = sprintf("%.2f", s$cash),
   "m0.invested" = sprintf("%.2f", s$invested),
   "m0.good_patient" = sprintf("%.2f", patient_payout(PI)),
+  "m0.project_return" = sprintf("%.2f", s$invested * R),
+  "m0.n_patient" = sprintf("%.0f", N * (1 - PI)),
   "m0.fstar_pct" = sprintf("%.1f", run_threshold() * 100),
   "m0.run_available" = sprintf("%.2f", available),
   "m0.run_paid" = sprintf("%d", as.integer(paid)),

@@ -263,3 +263,37 @@ def test_g8_blind_read_additions():
         c, e, o = (float(n[f"m13.q{t}_{part}"]) for part in ("cycle", "effect", "output"))
         assert abs(c + e - o) <= 0.011
     assert n["m13.q1_output"] == "1.06"
+
+
+def test_g8b_second_read_additions():
+    """Figures added in G8b, after the second blind read."""
+    n = run_model.numbers()
+    # The worked line of the sound bank: invested × R, shared among the patient.
+    ret = float(n["m0.project_return"])
+    assert abs(ret / float(n["m0.n_patient"]) - float(n["m0.good_patient"])) < 0.005
+    # Try it in Module 6: the increases are the 12 per cent levels less the 9 per cent levels.
+    n = ownership.numbers()
+    assert n["m6.try12_law_us_more"] == "$1,500,000"
+    assert n["m6.try12_house_us_more"] == "$900,000"
+    assert n["m6.try12_house_banks_more"] == "$600,000"
+    # Module 8: the column of changes adds to the count in the text.
+    n = districts.numbers()
+    keys = [k for k in n if k.startswith("m8.t_") and k.endswith("_r90_changes")]
+    assert len(keys) == 12
+    assert sum(int(n[k]) for k in keys) == int(n["m8.r90_changes"])
+    assert sum(1 for k in keys if int(n[k]) > 0) == int(n["m8.r90_banks_changed"])
+    assert n["m8.resources_1914_ny_sq"] == f"{float(n['m8.resources_1914_ny_share']) ** 2:.4f}"
+    # Module 10: the points by state add to the totals, and to the Try it.
+    n = market_areas.numbers()
+    tags = ("dc", "md", "va", "wv", "nc", "sc")
+    for city in ("richmond", "baltimore"):
+        assert sum(int(n[f"m10.pts_{t}_{city}"]) for t in tags) == int(n[f"m10.{city}_points"])
+        outside = sum(int(n[f"m10.pts_{t}_{city}"]) for t in tags if t not in ("md", "va"))
+        assert outside == int(n[f"m10.outside_{city}_points"])
+    # Module 12: the stock-to-stock comparison replaces the flow-to-stock one.
+    n = balance_sheet.numbers()
+    assert "m12.emergency_ratio" not in n
+    assert n["m12.emergency_left_ratio"] == "26"
+    # Module 13: the quarters' largest output is below the smooth cycle's height.
+    n = policy_tools.numbers()
+    assert float(n["m13.q_peak_output"]) < float(n["m13.amp_lag2"])

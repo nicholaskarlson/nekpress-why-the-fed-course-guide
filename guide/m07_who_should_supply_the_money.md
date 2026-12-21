@@ -113,10 +113,12 @@ stock of notes stays fixed.
 | Fixed stock of notes | 1.000 | {{m7.fx_p1}} | {{m7.fx_p2}} | {{m7.fx_p5}} | {{m7.fx_p6}} | {{m7.fx_p10}} |
 
 Under the real bills rule each shock stays, and the two together leave
-prices {{m7.rb_p10}} times where they began: the shocks are permanent,
-and fed random shocks instead of two fixed ones, the price level would
-be a random walk. With a fixed stock of notes, each shock fades by half
-each period: mean reversion. The
+prices {{m7.rb_p10}} times where they began: in this toy path the
+shocks persist. (Fed random shocks instead of two fixed ones, it is the
+logarithm of the price level that would follow a random walk, since
+each shock multiplies prices rather than adding to them.) With a fixed
+stock of notes, each shock fades by half each period: mean
+reversion. The
 model is made up and far simpler than any economy; it shows the logic of
 the critics' argument, not what happened after 1914.
 
@@ -186,9 +188,11 @@ securities were {{m7.h41_securities_pct}} per cent.[^m7c]
 ## How each school reads it
 
 - **Public backstop.** Notes issued by a central bank under public rules,
-  against collateral and gold, are safer than either alternative.
-  *Prediction:* the new notes kept their value better than the bank
-  notes they replaced.
+  against collateral and gold, are safer than either alternative, and
+  their test is whether people can get them and pay with them in a run.
+  *Prediction:* in later strains, banks and the public could obtain the
+  new notes when they needed them, and fewer payments failed than in
+  the panics under the old notes.
 - **Free banking and private order.** Banks that must redeem their own
   notes on demand cannot overissue for long. *Prediction:* where banks
   issued their own notes under strict redemption, overissue was rare.
@@ -200,9 +204,11 @@ securities were {{m7.h41_securities_pct}} per cent.[^m7c]
 - **Keynesian.** A note supply that stretches with trade steadies credit
   and output. *Prediction:* the seasonal swing in interest rates shrank
   after 1914 (Module 2).
-- **Austrian.** A note that cannot be turned into gold invites the issue
-  of too many. *Prediction:* the dollar's purchasing power fell faster
-  after notes stopped being redeemable in gold.
+- **Austrian.** A note that cannot be turned into gold removes a check on
+  the issue of credit beyond what saving provides. *Prediction:* after
+  redemption in gold ended, credit grew faster relative to saving than
+  before, and the price level rose faster, once other shocks to prices
+  (wars, harvests, supply) are allowed for.
 - **Public choice.** Board members are appointed by the President with
   the Senate's consent and answer to Congress, so those who appoint and
   oversee them can press them. *Prediction:* the supply of notes and

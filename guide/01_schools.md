@@ -1,27 +1,34 @@
 # Schools of Thought on Money and Banking
 
-Economists of every school agree that banks are fragile and that a
-collapse of money and banking is costly. They disagree about where the
-fragility comes from and what to do about it. The book describes these
+All seven schools below take disruptions to banking and payments
+seriously. They disagree about whether banks are prone to runs by their
+nature or by the rules they work under, and about which arrangements
+make banking more or less resilient. The book describes these
 positions by what they claim, without names; the guide names them, so
 that readers can find each school's own work.
 
-Each school below gets its strongest case and a prediction that records
-could test. None is a party line, and each is tested the same way. How
-widely each school is taught and held, and how that could be measured,
-is the subject of the next page.
+The table gives a short, charitable statement of each school and an
+illustrative prediction. The modules take up the qualifications, and
+say where the records cannot tell the explanations apart. None is a
+party line, and each is held to the same standard. How widely each
+school is taught and held, and how that could be measured, is the
+subject of the next page.
 
-| School | Its core claim about money and banking | A prediction the records can test |
-| --- | --- | --- |
-| **Public backstop** | Banks turn deposits payable on demand into long loans, so a run can bring down a sound bank; a lender of last resort and deposit insurance prevent runs. | Systems with a credible backstop have fewer and shorter runs and suspensions. |
-| **Free banking and private order** | Panics came largely from laws, such as rules that kept banks small and single-office or tied their notes to bonds; clearinghouses and competition can supply cash in a crisis. | Countries with fewer such rules had fewer panics. |
-| **Monetarist** | The quantity of money drives total spending; the worst slumps follow large monetary mistakes; steady, announced rules beat discretion. | Deep depressions are preceded by large falls in the quantity of money. |
-| **Keynesian** | Total spending can fall short of what the economy could produce, for long periods; policy should lean against slumps and booms. | Early easing, monetary or fiscal, shortens a downturn. |
-| **Austrian** | Credit created beyond what savers provide distorts investment and sets off booms that must end in busts. | Booms that end in busts are preceded by credit growing faster than saving, with the excess going into long-lived investment. |
-| **Public choice** | Officials and lawmakers respond to incentives, as buyers and sellers do; outcomes depend on the rules of the game. | Policy bends toward whoever holds power over the agency. |
-| **Modern Monetary Theory** | A government that issues its own currency is limited by what the economy can produce and by inflation, not by its tax revenue. | Spending paid for with new money raises prices first in the sectors whose capacity runs short, and more widely as more capacity comes into use. |
+| School | Its core claim about money and banking | An illustrative prediction |
+| ------------------ | -------------------------------------------------------- | ---------------------------------- |
+| **Public backstop** | Banks turn deposits payable on demand into long loans, so fear alone can start a run on a sound bank. A credible lender of last resort can supply cash to solvent banks in a run; credible deposit insurance can reduce insured depositors' reason to run. The two answer different problems, and both have limits. | Other conditions comparable, a credible, well-designed backstop means fewer runs driven by fear that sound banks cannot pay. |
+| **Free banking and private order** | In the historical systems at issue, such as the United States before 1914, laws that kept banks small and single-office or tied their notes to bonds amplified panics. Branch networks, competing note issue and clearinghouses could supply means of payment and pool reserves in a crisis, within the limits that redemption sets. | Among otherwise similar systems, those with freer branching, note issue and clearing had fewer and milder disruptions. |
+| **Monetarist** | Changes in the quantity of money, relative to the demand to hold it, strongly affect total spending in money terms. A contraction of money can greatly deepen a downturn, and a steady, predictable monetary framework keeps policy itself from becoming a source of disturbance. | In severe downturns, a sustained fall in the quantity of money preceded or accompanied the deepening, and other shocks do not explain it away. |
+| **Keynesian** | Total spending can fall short of what the economy could produce, for long periods. When deficient demand holds output and employment below capacity, timely fiscal support or effective monetary easing can make a downturn shallower or shorter. | Where demand was clearly deficient, timely support reduced a downturn's depth or length, by amounts that depend on how it reached spending, its timing and limits of supply. |
+| **Austrian** | Sustained credit expansion that holds borrowing rates below the level consistent with voluntary saving induces investment plans that cannot all be completed or kept up; the boom it sets off ends when that is found out. | Booms that ended in busts began with unusually easy credit relative to saving and a shift in the kinds of investment undertaken, and the projects it induced later proved impossible to complete or keep up. |
+| **Public choice** | Officials, lawmakers, voters and organized groups respond to incentives, as buyers and sellers do; what a policy becomes depends on the rules under which they decide. | The incentives of those who made a policy explain its design better than its stated purpose alone. |
+| **Modern Monetary Theory** | For the issuer of a currency that floats and is not convertible, tax revenue sets no mechanical limit on spending in its own currency; real resources, inflation and its own institutions do. Taxes help create demand for the currency and manage spending. A promise to convert the currency into gold, as in 1914, adds a constraint. | Sustained, broad inflation follows when total spending, public and private, presses on the labor and materials available; a bottleneck alone may change only particular prices. |
 
-## Where the series tests them
+## Where the series discusses them
+
+Four schools appear in this volume only in the epilogue, which cannot
+give them the examination a chapter gives. Their fuller assessment
+waits for the later books.
 
 | School | *Why the Fed Was Built* | Later books in the series |
 | --- | --- | --- |

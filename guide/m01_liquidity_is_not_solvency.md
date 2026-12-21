@@ -22,13 +22,15 @@ After this module a reader should be able to:
 Chapter 1's *Economics* box invents a country bank of 1907. Set out as a
 balance sheet, it looks like this.
 
-| What the bank owns (assets) | | What the bank owes (liabilities) | |
+| What the bank owns (assets) | | What the bank owes (liabilities), and its owners' equity | |
 | --- | ---: | --- | ---: |
 | Cash in its vault | {{m1.vault}} | Deposits | {{m1.deposits}} |
 | Balance with a bank in Portland | {{m1.portland}} | | |
 | Loans to farmers and merchants | {{m1.loans}} | Owners' equity (the difference) | {{m1.equity}} |
 
-The bank is *solvent*: it owns {{m1.equity}} more than it owes. Whether
+Owners' equity is not a debt: it is what would be left for the owners
+if every debt were paid, so assets = liabilities + equity. The bank is
+*solvent*: it owns {{m1.equity}} more than it owes. Whether
 it is *liquid* depends on how much it can pay today. On the first day of
 trouble it can pay {{m1.first_day}} from its vault, or {{m1.with_portland}}
 if Portland sends the balance at once. Beyond that, the money must come
@@ -108,8 +110,9 @@ works by keeping the discount small for a bank that is solvent.
    from the newspapers? What would you look for to decide?
 3. **Which ranking?** The dispatch ranked the Knickerbocker as New
    York's second largest financial institution; Sprague called it "the
-   third largest trust company in New York." Can both be right? What
-   would each ranking be measured by?
+   third largest trust company in New York." Can both be right if they
+   use the same measure on the same date? What would each ranking be
+   measured by?
 4. **"Perfectly solvent."** The trust's officers said so during the run.
    What record, made later, could show whether they were right?
 
@@ -229,9 +232,13 @@ Questions:
   most at stake. *Prediction:* the institutions saved were the ones
   closest to the decision makers.
 - **Modern Monetary Theory.** The trouble in 1907 was a shortage of the
-  money that banks and people would accept, under a currency that could
-  not grow. *Prediction:* more currency would have ended the scramble
-  without raising prices for long.
+  money that banks and people would accept, under a currency tied to
+  gold and bonds. The limits on any issue are real resources and
+  inflation, and in 1907 the promise to pay in gold as well.
+  *Prediction:* with output falling and capacity idle, currency supplied
+  to meet the demand to hold it, and withdrawn as that demand fell,
+  would have ended the scramble without a lasting rise in prices, within
+  what the gold promise allowed.
 
 **Exercise.** For the Silicon Valley Bank figures above, write the
 prediction of any two schools, and name a record that could test each.
@@ -244,10 +251,13 @@ gives no source for the run on that page, and the figure is the one the
 trust itself announced as its cash on hand, so agreement between him and
 the dispatch may mean only that both repeated the trust. A source he
 names elsewhere, or a figure from the trust's own books, would settle
-it. (3) Both can be
-right only if they measure different things: a ranking of trust
-companies by deposits is not a ranking of all financial institutions,
-which would include the large banks. (4) Sprague reported that the
+it. (3) Not on the same measure and date. Trust companies are among
+the financial institutions, so a company second among all of them could
+be no lower than second among the trust companies. Both can be right
+only if they rank by different measures (deposits, say, against total
+resources) or at different dates. Neither source says which, so until a
+record such as a list of the trust companies' resources settles it, the
+two rankings stand as conflicting testimony. (4) Sprague reported that the
 company resumed business the following March under a plan agreed by
 its depositors and shareholders, so its assets "could not have been
 hopelessly unsatisfactory," though the plan showed them "even then far
