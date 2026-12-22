@@ -252,3 +252,11 @@ def test_release_file_holds_what_reproducing_promises():
     left = set(files) - taken
     assert all(f.startswith(("docs/", ".github/")) or f in {"README.md", ".gitignore"}
                or f.startswith(("research/BLIND_READ", "research/NICK_READ")) for f in left), sorted(left)
+
+
+def test_concept_doi_is_recorded_beside_the_version_doi():
+    """After publication the concept DOI (all versions) is in guide.json and CITATION.cff (G9d)."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    assert re.fullmatch(r"10\.5281/zenodo\.\d+", g["concept_doi"]) and g["concept_doi"] != g["doi"]
+    cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    assert f"value: {g['concept_doi']}" in cff and f"doi: {g['doi']}" in cff

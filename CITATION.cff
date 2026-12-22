@@ -18,5 +18,11 @@ keywords:
   - bank runs
   - economic history
   - course guide
-# doi above is version 1.0's. When 1.0 is published, add the concept DOI
-# (all versions) under identifiers, and in guide.json and the book.
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25515495
+    description: "All versions (the concept DOI); always resolves to the newest"
+  - type: doi
+    value: 10.5281/zenodo.25515496
+    description: "Version 1.0"
+# doi above is this version's; the book cites the concept DOI.

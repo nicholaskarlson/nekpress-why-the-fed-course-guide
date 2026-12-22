@@ -15,8 +15,8 @@
   "records": "public domain"
  },
  "doi": "10.5281/zenodo.25515496",
- "concept_doi": "",
- "doi_note": "doi is this version's DOI, reserved on Zenodo on 21 December 2026 and printed on the title page and in 'This version'. concept_doi (all versions; it always resolves to the newest) is registered when version 1.0 is published: add it here, in CITATION.cff and in the book.",
+ "concept_doi": "10.5281/zenodo.25515495",
+ "doi_note": "doi is this version's DOI, reserved on Zenodo on 21 December 2026 and printed on the title page and in 'This version'. concept_doi (all versions; it always resolves to the newest) was registered when version 1.0 was published on 22 December 2026; the book and CITATION.cff cite it. A new version gets a new doi; concept_doi stays.",
  "front": [
   "00_how_to_use.md",
   "00b_the_story.md",

@@ -11,8 +11,11 @@ Python and R programs, one idea about working with data, a check and a
 change to try); a dated "then and now"; how each school of thought reads
 the evidence; and answers, open assignments and further reading.
 
-**Status:** version 1.0, DOI
-[10.5281/zenodo.25515496](https://doi.org/10.5281/zenodo.25515496).
+**Status:** version 1.0, published on Zenodo on 22 December 2026, DOI
+[10.5281/zenodo.25515496](https://doi.org/10.5281/zenodo.25515496). To
+cite every version, use the concept DOI
+[10.5281/zenodo.25515495](https://doi.org/10.5281/zenodo.25515495), which
+always leads to the newest; the book cites that one.
 All fourteen modules (0–13) and the front and back pages are checked
 (`guide.json` says what "checked" means). The Zenodo record holds the
 PDF, the web (HTML) edition, and the data and code: a file built from the
