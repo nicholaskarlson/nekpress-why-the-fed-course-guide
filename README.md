@@ -21,9 +21,19 @@ All fourteen modules (0–13) and the front and back pages are checked
 PDF, the web (HTML) edition, and the data and code: a file built from the
 tag `v1.0` by `scripts/release_zip.py` with what "Reproducing This Guide"
 promises (data, programs, text and layout sources, and the records of
-the checks). This repository keeps the rest: the history, the blind-read
-records and the working notes in `docs/`. `docs/RELEASE.md` is the
-release procedure.
+the checks). This repository holds the same files, with the history of
+every change to them.
+
+**Review records:** the guide's text names two files that are not in
+this repository: `docs/BLIND_READ.md`, the prompt for the blind reads,
+and `research/BLIND_READ_FIXES.md`, each finding and its answer. On 22
+December 2026 they were moved, with the three blind-read replies and the
+author's working notes, to a private archive, and this repository's
+history was rewritten without them; the files of version 1.0 are
+unchanged (the release file on Zenodo, rebuilt from the tag `v1.0`, is
+identical byte for byte). What the blind reads found is stated in the
+guide itself, under "This version". The next version will no longer
+name those files.
 
 **Taking part:** errors in the guide go to this repository's Issues.
 Discussion of the schools of thought, and of how widely each is taught
@@ -69,7 +79,7 @@ computed. A missing value stops the build.
 
 ## Rules
 
-The series' rules apply: every claim cited; every quotation read on the
+The series' rules apply: claims of fact cited to their sources; every quotation read on the
 page it comes from (for a printed record, an image of its page; for a
 web page, the page itself); records, US government works and works of
 1930 or earlier quoted, other later works paraphrased apart from titles

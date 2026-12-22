@@ -250,8 +250,16 @@ def test_release_file_holds_what_reproducing_promises():
     assert named and all(n in taken for n in named), named
     assert "research/SOURCES.csv" in taken and any(f.startswith("research/PAGE_CHECKS_") for f in taken)
     left = set(files) - taken
-    assert all(f.startswith(("docs/", ".github/")) or f in {"README.md", ".gitignore"}
-               or f.startswith(("research/BLIND_READ", "research/NICK_READ")) for f in left), sorted(left)
+    assert all(f.startswith(".github/") or f in {"README.md", ".gitignore"} for f in left), sorted(left)
+
+
+def test_public_repository_holds_no_working_notes():
+    """Since G9e the public repository holds the guide's files only; notes and review records are kept privately."""
+    stray = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file()
+             and not p.relative_to(ROOT).as_posix().startswith((".git/", ".venv/", "build/"))
+             and (p.relative_to(ROOT).as_posix().startswith("docs/")
+                  or p.name.startswith(("BLIND_READ", "NICK_READ", "DROPIN_")))]
+    assert not stray, f"working notes belong in the private archive, not here: {stray}"
 
 
 def test_concept_doi_is_recorded_beside_the_version_doi():

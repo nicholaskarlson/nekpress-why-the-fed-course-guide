@@ -9,8 +9,8 @@ rebuild it from a clean copy. Every file is read from the tag itself (`git show`
 working tree, so the zip is exactly that version. A README and a list of SHA-256 fingerprints are
 added; the dates inside the zip are the tag's, so building it twice gives the same bytes.
 
-Working notes (docs/), the blind-read transcripts and replies, the author's reading notes and the
-CI settings stay in the public repository, which keeps the whole history at the same tag.
+The public repository holds the same files with their history, plus its README and CI settings.
+Working notes and review records are kept privately (since 22 December 2026, drop-in G9e).
 """
 
 from __future__ import annotations
@@ -96,11 +96,9 @@ page with pandoc and XeLaTeX.
 Text is licensed CC BY 4.0, code MIT and data CC BY 4.0 (`LICENSE`); records
 of the time are in the public domain. To cite the guide, see `CITATION.cff`.
 
-The guide's public repository keeps everything else at the tag `{tag}`: the
-history of every change, the blind-read prompt and replies with the answer
-to each finding (`docs/BLIND_READ.md` and `research/BLIND_READ_FIXES.md`,
-which the guide's text mentions), and the working notes. Corrections and
-suggestions are welcome there:
+The guide's public repository holds the same files, with the history of
+every change to them, at the tag `{tag}`. Corrections and suggestions are
+welcome there:
 <{REPOSITORY}>.
 """
 
