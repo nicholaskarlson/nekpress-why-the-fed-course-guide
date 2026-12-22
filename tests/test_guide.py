@@ -224,3 +224,11 @@ def test_the_doi_is_on_the_title_page_and_in_this_version():
     zen = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
     assert f'version: "{g["version"]}"' in cff and f"doi: {g['doi']}" in cff
     assert zen["version"] == g["version"] and zen["doi"] == g["doi"]
+
+
+def test_the_book_year_is_the_same_everywhere():
+    """The guide and its Zenodo record give the book's year alike (G9b: 2026)."""
+    how = (ROOT / "guide" / "00_how_to_use.md").read_text(encoding="utf-8")
+    zen = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["description"]
+    years = re.findall(r"1907–1914\* \(NEKpress,\s+(\d{4})\)", how)
+    assert years and re.findall(r"NEKpress Economics Series, (\d{4})", zen) == years

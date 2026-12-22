@@ -2,7 +2,7 @@
 
 This guide goes with *Why the Fed Was Built: A Banking Panic, a Secret
 Meeting, and the Fight for America's Central Bank, 1907–1914* (NEKpress,
-2027). The book tells the story from the records. The guide adds what a
+2026). The book tells the story from the records. The guide adds what a
 class or a curious reader may want next: the economic models in full,
 exercises built on the book's own records, the data and the code to work
 the numbers yourself, the same questions asked of recent events, and the
