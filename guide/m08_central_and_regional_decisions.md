@@ -323,37 +323,30 @@ cannot answer.
 **Chapter 8's review questions.**
 
 1. The power to permit or require one Reserve Bank to rediscount the
-   paper of another. The House bill allowed it only in time of
-   emergency, by a unanimous vote of the reserve board, and with a charge
-   of 1 to 3 per cent above the going rate.
+   paper of another; the House bill's limits are in answer (1) above.
 2. The Secretary of the Treasury, the Secretary of Agriculture and the
    Comptroller of the Currency, with four members chosen by the
-   President. The law dropped the Secretary of Agriculture. The
-   committee had included him because conditions in the producing
-   regions would deserve special consideration, and he was their natural
-   representative.
+   President. The law dropped the Secretary of Agriculture, whom the
+   committee had included to speak for the producing regions.
 3. The Reserve Banks proposed 5 to 7 per cent for 90-day paper; the
    Board, deciding to act with prudence and conservatism, fixed the
    rates at 5½ to 6½. It narrowed the range without making the rates
-   uniform, so it fits neither reading cleanly: between the two, as the
-   box says. The Board's exhibit adds that in the next six weeks the
+   uniform: between the two readings, as the box says. The Board's exhibit adds that in the next six weeks the
    banks cut their rates on their own dates and the range doubled, which
    leans toward "twelve banks."
 4. The Board's weekly statements, with a column for each Reserve Bank,
-   and the date each opened. All twelve opened for business on 16
-   November 1914, so the prediction that the other districts would drop
-   out did not come true.
+   and the date each opened. All twelve opened on 16 November 1914, so
+   the prediction that other districts would drop out failed.
 5. *(normative)* No single answer. A good answer chooses, gives
-   reasons, and marks which parts evidence could test (for example,
-   whether district rates followed local conditions) and which rest on
-   values (for example, whether a region should have a voice of its own
-   in national decisions).
+   reasons, and marks which parts evidence could test (whether district
+   rates followed local conditions) and which rest on values (whether a
+   region should have its own voice in national decisions).
 
 **Open assignments (no answer printed).**
 
-- The Board's *Second Annual Report* (1915) continues the table of rate
-  changes. Extend the table above to the end of 1915. Did the twelve
-  rates move together or apart, and when?
+- Extend the table of rate changes to the end of 1915 from the Board's
+  *Second Annual Report*. Did the twelve rates move together or apart,
+  and when?
 - Recompute the concentration measures for December 2026 using Federal
   Reserve notes instead of total assets (H.4.1, table 6). Which bank's
   share changes most, and why might it?
@@ -361,8 +354,8 @@ cannot answer.
 **Further reading.** The book's Chapter 8. Federal Reserve Board, *First
 Annual Report* (1914), pp. 7–23 and Exhibits K and M. House Report No. 69
 (1913), pp. 11–18 and 43–45. The Board's page on the Federal Open
-Market Committee. On the Herfindahl index and its use in judging
-concentration among firms, any textbook of industrial organization.
+Market Committee. On the Herfindahl index, any industrial organization
+textbook.
 
 [^m8a]: *Federal Reserve Act* (23 December 1913), § 14(d), 38 Stat.
   265,

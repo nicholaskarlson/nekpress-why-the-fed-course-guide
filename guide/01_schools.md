@@ -26,22 +26,6 @@ subject of the next page.
 | **Public choice** | Officials, lawmakers, voters and organized groups respond to incentives, as buyers and sellers do; what a policy becomes depends on the rules under which they decide. | The decision rules and the spread of a provision's benefits and costs explain its design: the design they predict under other rules or alignments of interests differs from the one adopted. |
 | **Modern Monetary Theory** | For the issuer of a currency that floats and is not convertible, tax revenue sets no mechanical limit on spending in its own currency; real resources, inflation and its own institutions do. Taxes help create demand for the currency and manage spending. A promise to convert the currency into gold, as in 1914, adds a constraint. | When public spending, given taxes and other demand, presses on the labor and materials available, prices rise broadly and persist; bottlenecks in particular sectors can start rises before the economy as a whole reaches full capacity, so each rise is traced to its source. |
 
-## Where the series discusses them
-
-Four schools appear in this volume only in the epilogue, which cannot
-give them the examination a chapter gives. Their assessment here is
-left open, and their fuller treatment waits for the later books.
-
-| School | *Why the Fed Was Built* | Later books in the series |
-| --- | --- | --- |
-| Public backstop | Chapters 1, 4 and 12 | *Why the Banks Failed* (deposit insurance) |
-| Free banking and private order | Chapters 2 and 3 | *Why the Banks Failed* |
-| Monetarist | The epilogue | *Why the Banks Failed*; the 1977–1980 book |
-| Keynesian | The epilogue | *Why the Banks Failed*; the 1977–1980 book |
-| Austrian | The epilogue | *Why the Banks Failed* (the 1920s) |
-| Public choice | Chapters 5, 6 and 10 | The 1951 accord book |
-| Modern Monetary Theory | The epilogue | The 1951 accord book (wartime finance) |
-
 ## Where to read each school
 
 - **Public backstop.** Walter Bagehot, *Lombard Street* (1873), quoted in
@@ -81,6 +65,22 @@ Monetary History of the United States*, *Free Banking in Britain*,
 check, and Stigler's article was checked only through the passages
 that later scholars quote. The record, page by page, is
 `research/PAGE_CHECKS_G7b.md` in the guide's repository.
+
+## Where the series discusses them
+
+Four schools appear in this volume only in the epilogue, which cannot
+give them the examination a chapter gives. Their assessment here is
+left open, and their fuller treatment waits for the later books.
+
+| School | *Why the Fed Was Built* | Later books in the series |
+| --- | --- | --- |
+| Public backstop | Chapters 1, 4 and 12 | *Why the Banks Failed* (deposit insurance) |
+| Free banking and private order | Chapters 2 and 3 | *Why the Banks Failed* |
+| Monetarist | The epilogue | *Why the Banks Failed*; the 1977–1980 book |
+| Keynesian | The epilogue | *Why the Banks Failed*; the 1977–1980 book |
+| Austrian | The epilogue | *Why the Banks Failed* (the 1920s) |
+| Public choice | Chapters 5, 6 and 10 | The 1951 accord book |
+| Modern Monetary Theory | The epilogue | The 1951 accord book (wartime finance) |
 
 ## An exercise for any chapter
 

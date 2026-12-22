@@ -300,8 +300,9 @@ order, each set beside the schools page:
   public job guarantee as an anchor for both employment and prices.
   *Prediction:* when public spending, given taxes and other demand,
   presses on the labor and materials available, prices rise broadly and
-  persist; bottlenecks and import costs can also start rises that
-  spread, so each rise is traced to its source.
+  persist; bottlenecks in particular sectors can start rises before the
+  economy as a whole reaches full capacity, so each rise is traced to
+  its source.
 
 Two schools of the guide are not in the box, because the epilogue's
 question is how to use the tools, not whether to have them:
@@ -359,11 +360,12 @@ answers, by requiring the Board to consult Congress twice a year.
 3. For example: Keynesian, the dates of the Federal Reserve's first
    easing in each downturn set beside the downturn's length;
    monetarist, the quantity of money before and during the depression of
-   the 1930s; Austrian, the growth of bank credit before each collapse;
-   public choice, the Federal Reserve's decisions set beside the dates
-   and pressures of elections or of Treasury borrowing; Modern Monetary
-   Theory, prices during periods of government spending financed with
-   new money, set beside measures of idle capacity.
+   the 1930s; Austrian, bank credit beside saving before busts and before
+   booms that saving paid for; public choice, the Federal Reserve's
+   decisions set beside the dates and pressures of elections or of
+   Treasury borrowing; Modern Monetary Theory, prices and shortages in
+   particular industries set beside idle labor and capacity as spending
+   rose.
 4. Supports: the Board, of public officials, could review and determine
    discount rates and appointed three of each Reserve Bank's nine
    directors, and earnings above the capped dividend went to the United
@@ -388,7 +390,7 @@ answers, by requiring the Board to consult Congress twice a year.
 **Further reading.** The book's epilogue and its page "From 1914 to
 Today". Federal Reserve Board, *First Annual Report* (1914), pp. 16–18.
 The Banking Acts of 1933 and 1935 and the Federal Reserve Reform Act of
-1977, in the *Statutes at Large*. Milton Friedman, "The Effects of a
+1977. Milton Friedman, "The Effects of a
 Full-Employment Policy on Economic Stability: A Formal Analysis," in
 *Essays in Positive Economics* (1953). For each school, the
 readings on the page "Schools of Thought on Money and Banking".

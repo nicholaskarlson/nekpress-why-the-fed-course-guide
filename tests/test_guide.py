@@ -173,3 +173,15 @@ def test_accessible_edition_is_linked_from_the_site():
     assert "use the web (HTML) edition, linked from <https://nekpress.ca/fed-guide>" in flat
     z = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
     assert "linked from nekpress.ca/fed-guide" in z["description"]
+
+
+def test_mmt_prediction_is_the_same_wherever_it_appears():
+    """G7b dropped "import costs" from the schools page; Module 13 follows (G8g)."""
+    m13 = " ".join((ROOT / "guide" / "m13_monetary_policy_then_and_now.md").read_text(encoding="utf-8").split())
+    schools = " ".join((ROOT / "guide" / "01_schools.md").read_text(encoding="utf-8").split())
+    for path in sorted((ROOT / "guide").glob("*.md")):
+        assert "import costs" not in path.read_text(encoding="utf-8"), path.name
+    phrase = "bottlenecks in particular sectors can start rises before the economy as a whole reaches full capacity"
+    assert phrase in m13 and phrase in schools
+    # The book's epilogue box (044a) no longer predicts busts before "each collapse".
+    assert "before each collapse" not in m13
