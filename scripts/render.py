@@ -41,7 +41,8 @@ def status_note(guide: dict) -> str:
     version = guide["version"]
     draft = "draft" in version.lower()
     checks = guide.get("checks", {})
-    out = [f"Version {version}."]
+    doi = guide.get("doi", "")
+    out = [f"Version {version}, DOI {doi}." if doi else f"Version {version}."]
     if all(m.get("status") == "checked" for m in guide["modules"]):
         out.append("All fourteen modules, 0 to 13, are checked, and every quotation in them has been read on the "
                    "page it comes from.")
@@ -66,7 +67,19 @@ def status_note(guide: dict) -> str:
                "version.")
     if draft:
         out.append("This is a draft: cite it by version, and expect changes before release.")
+    else:
+        out.append("Later versions will correct what readers find, each with its own DOI; the guide's Zenodo "
+                   "record lists them all.")
     return " ".join(out)
+
+
+def title_date(guide: dict) -> str:
+    """The title page's line under the author: the version and, once reserved, its DOI as a link (G9)."""
+    line = f"Version {guide['version']}"
+    doi = guide.get("doi", "")
+    if doi:
+        line += f" · DOI [{doi}](https://doi.org/{doi})"
+    return line
 
 
 def source_lists() -> dict[str, str]:
@@ -143,7 +156,7 @@ def metadata(guide: dict) -> str:
             f"title: {q(guide['title'])}",
             f"subtitle: {q(guide['subtitle'])}",
             f"author: {q(guide['author'])}",
-            f"date: {q('Version ' + guide['version'])}",
+            f"date: {q(title_date(guide))}",
             "lang: en-US",
             "---",
             "",

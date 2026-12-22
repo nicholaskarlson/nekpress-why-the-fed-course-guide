@@ -3,7 +3,7 @@
  "subtitle": "Theory, Data and Debates",
  "author": "Nicholas Elliott Karlson",
  "publisher": "NEKpress",
- "version": "0.1 (draft)",
+ "version": "1.0",
  "book": {
   "title": "Why the Fed Was Built: A Banking Panic, a Secret Meeting, and the Fight for America's Central Bank, 1907–1914",
   "series": "NEKpress Economics Series"
@@ -14,7 +14,9 @@
   "data": "CC BY 4.0",
   "records": "public domain"
  },
- "doi": "",
+ "doi": "10.5281/zenodo.25515496",
+ "concept_doi": "",
+ "doi_note": "doi is this version's DOI, reserved on Zenodo on 21 December 2026 and printed on the title page and in 'This version'. concept_doi (all versions; it always resolves to the newest) is registered when version 1.0 is published: add it here, in CITATION.cff and in the book.",
  "front": [
   "00_how_to_use.md",
   "00b_the_story.md",
@@ -30,106 +32,106 @@
    "book_part": "Prologue: The Map on the Table",
    "title": "Why Money and Banks Matter",
    "file": "m00_why_money_and_banks_matter.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "1",
    "book_part": "1. When a Trust Closed",
    "title": "Liquidity Is Not Solvency",
    "file": "m01_liquidity_is_not_solvency.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "2",
    "book_part": "2. The Money That Could Not Move",
    "title": "Reserves and an Inelastic Currency",
    "file": "m02_reserves_and_an_inelastic_currency.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "3",
    "book_part": "3. A Temporary Kind of Money",
    "title": "Private Money and the Clearinghouse",
    "file": "m03_private_money_and_the_clearinghouse.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "4",
    "book_part": "4. Congress Sends Investigators",
    "title": "What a Central Bank Does",
    "file": "m04_what_a_central_bank_does.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "5",
    "book_part": "5. The Meeting on an Island",
    "title": "Two Theories of Regulation",
    "file": "m05_two_theories_of_regulation.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "6",
    "book_part": "6. Whose Bank Would It Be?",
    "title": "Ownership and Control",
    "file": "m06_ownership_and_control.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "7",
    "book_part": "7. The Substance and the Shadow",
    "title": "Who Should Supply the Money?",
    "file": "m07_who_should_supply_the_money.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "8",
    "book_part": "8. One Board, Many Banks",
    "title": "Central and Regional Decisions",
    "file": "m08_central_and_regional_decisions.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "9",
    "book_part": "9. Paper from the Field",
    "title": "Seasonal Credit and the Farm",
    "file": "m09_seasonal_credit_and_the_farm.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "10",
    "book_part": "10. Every City Makes Its Case",
    "title": "Location and Market Areas",
    "file": "m10_location_and_market_areas.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "11",
    "book_part": "11. Why Minneapolis?",
    "title": "Networks and Correspondent Ties",
    "file": "m11_networks_and_correspondent_ties.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "12",
    "book_part": "12. The Doors Open",
    "title": "A Central Bank's Balance Sheet",
    "file": "m12_a_central_banks_balance_sheet.md",
-   "status": "drafted"
+   "status": "checked"
   },
   {
    "number": "13",
    "book_part": "Epilogue: The Institution We Inherited",
    "title": "Monetary Policy, Then and Now",
    "file": "m13_monetary_policy_then_and_now.md",
-   "status": "drafted"
+   "status": "checked"
   }
  ],
  "pages_status": {
-  "00_how_to_use.md": "drafted",
+  "00_how_to_use.md": "checked",
   "01_schools.md": "checked",
-  "99_sources.md": "drafted",
-  "00b_the_story.md": "drafted",
-  "02_taught_and_held.md": "drafted"
+  "99_sources.md": "checked",
+  "00b_the_story.md": "checked",
+  "02_taught_and_held.md": "checked"
  },
  "checks": {
   "schools_sources": {
@@ -144,5 +146,6 @@
    "status": "pending",
    "note": "The sources page and the Zenodo record send readers to the web (HTML) edition 'linked from nekpress.ca/fed-guide'. W2 adds 'Read online (accessible edition)' on that page, pointing to the release HTML, which shows its version and links the DOI. Mark done when the link is live."
   }
- }
+ },
+ "checked_means": "For version 1.0 (21 December 2026), 'checked' means: read by Nick on 21 December and three times blind by GPT-6 Sol, with every row answered in research/BLIND_READ_FIXES.md; every number computed in Python and matched in R (research/R_CHECK.json); every source registered in research/SOURCES.csv; every quotation of five words or more recorded in a research/PAGE_CHECKS file or listed as exempt; the schools page checked against its works (research/PAGE_CHECKS_G7b.md). It does not mean free of error: readers' corrections go to the repository's Issues."
 }

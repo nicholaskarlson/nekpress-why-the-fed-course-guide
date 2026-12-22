@@ -11,9 +11,12 @@ Python and R programs, one idea about working with data, a check and a
 change to try); a dated "then and now"; how each school of thought reads
 the evidence; and answers, open assignments and further reading.
 
-**Status:** version 0.1 (draft). All fourteen modules (0–13) are
-written; the schools page check and the blind reads come next (see
-`docs/PLAN.md`).
+**Status:** version 1.0, DOI
+[10.5281/zenodo.25515496](https://doi.org/10.5281/zenodo.25515496).
+All fourteen modules (0–13) and the front and back pages are checked
+(`guide.json` says what "checked" means); the PDF, the web (HTML)
+edition and a copy of this repository at the tag `v1.0` are in the
+Zenodo record. `docs/RELEASE.md` is the release procedure.
 
 **Taking part:** errors in the guide go to this repository's Issues.
 Discussion of the schools of thought, and of how widely each is taught
@@ -52,16 +55,18 @@ computed. A missing value stops the build.
 | `guide.json` | Title, version, the plan of modules, status and release checks |
 | `code/python`, `code/r` | The programs behind every number |
 | `data/` | Small CSV files, each row with its source |
-| `research/` | Source register and page checks (every quotation read on its page) |
+| `research/` | Source register and page checks (every quotation read on the page it comes from) |
 | `scripts/` | Render, checks, release gate |
 | `latex/`, `css/` | PDF and HTML styling |
 | `tests/` | Anchors, data–code agreement, R parity, rendering and checks |
 
 ## Rules
 
-The series' rules apply: every claim cited; every quotation read on an
-image of its page; works of 1930 or earlier quoted, later works
-paraphrased; ideas named, not today's political camps. The guide aims
+The series' rules apply: every claim cited; every quotation read on the
+page it comes from (for a printed record, an image of its page; for a
+web page, the page itself); records, US government works and works of
+1930 or earlier quoted, other later works paraphrased apart from titles
+and a short official phrase; ideas named, not today's political camps. The guide aims
 to give each school its strongest case and a prediction the records
 could test. That aim is hard to meet and never finished: readers are
 invited to say, on GitHub, where a school is not given its due, and the

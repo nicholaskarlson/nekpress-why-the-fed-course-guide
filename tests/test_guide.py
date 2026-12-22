@@ -2,6 +2,7 @@
 called a release while it is a draft."""
 
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -27,7 +28,8 @@ def test_render_fills_every_key():
     assert "{{" not in text
     assert "40.9 per cent" in text
     assert "$56,667" in text
-    assert "Version 0.1 (draft)" in text
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    assert f"Version {g['version']}" in text
 
 
 def test_negative_numbers_print_a_true_minus_sign():
@@ -79,9 +81,21 @@ def _with_front(name):
 
 def test_release_blocked_while_draft():
     g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
-    found = release_check.release_problems(g)
+    g["version"] = "0.9 (draft)"
+    g["doi"] = ""
+    found = release_check.release_problems(g, r_problems=[])
     assert any("draft" in p for p in found)
     assert any("DOI" in p for p in found)
+
+
+def test_version_1_0_waits_only_on_pending_checks():
+    """G9: the version, the DOI and every part's status are set; what is left is a check still pending."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    assert g["version"] == "1.0" and re.fullmatch(r"10\.5281/zenodo\.\d+", g["doi"])
+    found = release_check.release_problems(g, r_problems=[])
+    assert all(p.startswith("check ") for p in found), found
+    pending = [name for name, c in g["checks"].items() if c["status"] != "done"]
+    assert set(pending) <= {"site_accessible_link"}
 
 
 def test_release_passes_when_everything_is_done():
@@ -115,7 +129,7 @@ def test_status_note_follows_guide_json():
     """'This version' is written from guide.json, so a release cannot carry draft words (G8f)."""
     g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
     note = render.status_note(g)
-    assert note.startswith(f"Version {g['version']}.")
+    assert note.startswith(f"Version {g['version']}, DOI {g['doi']}." if g["doi"] else f"Version {g['version']}.")
     assert ("still to be checked" in note) == (g["checks"]["schools_sources"]["status"] != "done")
     g["version"] = "1.0"
     for m in g["modules"]:
@@ -185,3 +199,28 @@ def test_mmt_prediction_is_the_same_wherever_it_appears():
     assert phrase in m13 and phrase in schools
     # The book's epilogue box (044a) no longer predicts busts before "each collapse".
     assert "before each collapse" not in m13
+
+
+def test_mark_check_sets_done_with_a_dated_note():
+    """scripts/mark_check.py closes a release check and keeps its history (G9)."""
+    import mark_check
+
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    g = mark_check.mark(g, "site_accessible_link", "the link is live", "2026-12-22")
+    assert g["checks"]["site_accessible_link"]["status"] == "done"
+    assert g["checks"]["site_accessible_link"]["note"].endswith("Done 2026-12-22: the link is live")
+    with pytest.raises(SystemExit):
+        mark_check.mark(g, "no_such_check", "x", "2026-12-22")
+
+
+def test_the_doi_is_on_the_title_page_and_in_this_version():
+    """Version 1.0 prints its own DOI, reserved before the files were built (G9)."""
+    g = json.loads((ROOT / "guide.json").read_text(encoding="utf-8"))
+    text = render.render()
+    head = text.split("---", 2)[1]
+    assert f"DOI [{g['doi']}](https://doi.org/{g['doi']})" in head
+    assert f"Version {g['version']}, DOI {g['doi']}." in text
+    cff = (ROOT / "CITATION.cff").read_text(encoding="utf-8")
+    zen = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))
+    assert f'version: "{g["version"]}"' in cff and f"doi: {g['doi']}" in cff
+    assert zen["version"] == g["version"] and zen["doi"] == g["doi"]

@@ -1,6 +1,8 @@
 {
   "title": "Why the Fed Was Built: Course Guide. Theory, Data and Debates",
   "upload_type": "lesson",
+  "version": "1.0",
+  "doi": "10.5281/zenodo.25515496",
   "description": "A free course guide to the book Why the Fed Was Built (NEKpress Economics Series, 2027), in paperback and Kindle: one module for each part of the book, each with a model, an exercise on the records of 1907–1914, a dated then-and-now, how each school of thought reads the evidence, answers and open assignments. It can be used without the book: a short page tells the book's story. Includes the data and the Python and R programs behind every number, and an accessible HTML edition beside the PDF. It aims to give each school of thought its strongest case and the prediction it makes; neutrality is hard to reach, and readers who think a school is not given its due are invited to say so in the guide's repository on GitHub, where the guide is revised in versions. For the most accessible reading, use the web (HTML) edition, linked from nekpress.ca/fed-guide.",
   "creators": [
     {
@@ -22,7 +24,7 @@
       "identifier": "nekpress"
     }
   ],
-  "notes": "The book cites this guide by its concept DOI, which always resolves to the latest version. At release (G9), the book's ISBN replaces the web address as the work this guide supplements.",
+  "notes": "Version 1.0. Its DOI was reserved on the Zenodo draft before the files were built, so the PDF and the web edition print it. The book cites this guide by its concept DOI, which always resolves to the latest version. When the book's ISBN is assigned, it is added (record metadata can be edited after publication) as the work this guide supplements, beside the web address.",
   "related_identifiers": [
     {
       "identifier": "https://nekpress.ca/fed-guide",
