@@ -232,3 +232,23 @@ def test_the_book_year_is_the_same_everywhere():
     zen = json.loads((ROOT / ".zenodo.json").read_text(encoding="utf-8"))["description"]
     years = re.findall(r"1907–1914\* \(NEKpress,\s+(\d{4})\)", how)
     assert years and re.findall(r"NEKpress Economics Series, (\d{4})", zen) == years
+
+
+def test_release_file_holds_what_reproducing_promises():
+    """The Zenodo release file takes data, programs, sources and check records, and leaves working notes (G9c)."""
+    import release_zip
+
+    files = [p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file()]
+    files = [f for f in files if not f.startswith((".git/", "build/", ".venv/", ".pytest_cache/", ".ruff_cache/"))
+             and "__pycache__" not in f]
+    taken = {f for f in files if release_zip.included(f)}
+    for folder in ("data/", "code/python/", "code/r/", "scripts/", "tests/", "guide/", "latex/", "css/"):
+        assert all(f in taken for f in files if f.startswith(folder)), folder
+    # Every file "Reproducing This Guide" names goes in.
+    named = re.findall(r"`(?:python3 )?((?:code|scripts|research)/[\w./]+\.(?:py|json))`",
+                       (ROOT / "guide" / "99_sources.md").read_text(encoding="utf-8"))
+    assert named and all(n in taken for n in named), named
+    assert "research/SOURCES.csv" in taken and any(f.startswith("research/PAGE_CHECKS_") for f in taken)
+    left = set(files) - taken
+    assert all(f.startswith(("docs/", ".github/")) or f in {"README.md", ".gitignore"}
+               or f.startswith(("research/BLIND_READ", "research/NICK_READ")) for f in left), sorted(left)

@@ -14,9 +14,13 @@ the evidence; and answers, open assignments and further reading.
 **Status:** version 1.0, DOI
 [10.5281/zenodo.25515496](https://doi.org/10.5281/zenodo.25515496).
 All fourteen modules (0–13) and the front and back pages are checked
-(`guide.json` says what "checked" means); the PDF, the web (HTML)
-edition and a copy of this repository at the tag `v1.0` are in the
-Zenodo record. `docs/RELEASE.md` is the release procedure.
+(`guide.json` says what "checked" means). The Zenodo record holds the
+PDF, the web (HTML) edition, and the data and code: a file built from the
+tag `v1.0` by `scripts/release_zip.py` with what "Reproducing This Guide"
+promises (data, programs, text and layout sources, and the records of
+the checks). This repository keeps the rest: the history, the blind-read
+records and the working notes in `docs/`. `docs/RELEASE.md` is the
+release procedure.
 
 **Taking part:** errors in the guide go to this repository's Issues.
 Discussion of the schools of thought, and of how widely each is taught

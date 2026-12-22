@@ -2,6 +2,7 @@
 # make all      numbers, checks (R too, if installed), PDF and HTML
 # make r-check  run the R programs and update research/R_CHECK.json
 # make release-check   what is left before v1.0 (fails while a draft)
+# make release-zip     the release file for Zenodo, from the tag of guide.json's version
 #
 # R runs on this machine only. CI never installs R; it checks that
 # research/R_CHECK.json matches the numbers and R code being pushed.
@@ -16,7 +17,7 @@ MATHML := $(shell $(PANDOC) --help 2>/dev/null | grep -q -- '--math-method' && e
 PANDOC_COMMON := build/guide.md --from=markdown --toc --toc-depth=1 \
 	--lua-filter=latex/further.lua
 
-.PHONY: all numbers render check pdf html release-check r-check clean
+.PHONY: all numbers render check pdf html release-check release-zip r-check clean
 
 all: check pdf html
 
@@ -53,6 +54,9 @@ r-check: numbers
 
 release-check:
 	$(PY) scripts/release_check.py
+
+release-zip:
+	$(PY) scripts/release_zip.py
 
 clean:
 	rm -rf build
