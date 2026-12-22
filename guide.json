@@ -143,8 +143,8 @@
    "note": "Done in G7b (21 December 2026). GPT-6 Sol (extra high), reading without notes on authorship, found a lean toward public backstop in its first two reads (fd6332a, 78/100; 0eab701, 68/100) and no favored school in its third (3cebcca); every row answered in research/BLIND_READ_FIXES.md. Nick, the author, read the guide on 21 December and finds no lean; his read is not blind and is not counted as one. Evidence, not proof: readers are invited to say where the guide falls short."
   },
   "site_accessible_link": {
-   "status": "pending",
-   "note": "The sources page and the Zenodo record send readers to the web (HTML) edition 'linked from nekpress.ca/fed-guide'. W2 adds 'Read online (accessible edition)' on that page, pointing to the release HTML, which shows its version and links the DOI. Mark done when the link is live."
+   "status": "done",
+   "note": "The sources page and the Zenodo record send readers to the web (HTML) edition 'linked from nekpress.ca/fed-guide'. W2 adds 'Read online (accessible edition)' on that page, pointing to the release HTML, which shows its version and links the DOI. Mark done when the link is live. Done 2026-12-22: nekpress.ca/fed-guide links the v1.0 web edition"
   }
  },
  "checked_means": "For version 1.0 (21 December 2026), 'checked' means: read by Nick on 21 December and three times blind by GPT-6 Sol, with every row answered in research/BLIND_READ_FIXES.md; every number computed in Python and matched in R (research/R_CHECK.json); every source registered in research/SOURCES.csv; every quotation of five words or more recorded in a research/PAGE_CHECKS file or listed as exempt; the schools page checked against its works (research/PAGE_CHECKS_G7b.md). It does not mean free of error: readers' corrections go to the repository's Issues."
